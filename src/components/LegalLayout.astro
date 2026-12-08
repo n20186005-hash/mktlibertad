@@ -2,20 +2,36 @@
 import BaseHead from './BaseHead.astro';
 import Footer from './Footer.astro';
 import '../styles/global.css';
-interface Props { title: string; description: string; path: string; }
-const { title, description, path } = Astro.props;
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  alternate: string;
+  lang?: 'es' | 'en';
+}
+const { title, description, path, alternate, lang = 'es' } = Astro.props;
+const en = lang === 'en';
+const home = en ? '/en/' : '/';
+const esPath = en ? alternate : path;
+const enPath = en ? path : alternate;
+const alternates = [
+  { lang: 'es-MX', href: new URL(esPath, Astro.site).href },
+  { lang: 'en', href: new URL(enPath, Astro.site).href },
+  { lang: 'x-default', href: new URL(esPath, Astro.site).href },
+];
 ---
-<!doctype html><html lang="es-MX"><head><BaseHead title={title} description={description} path={path} /></head>
+<!doctype html><html lang={en ? 'en' : 'es-MX'}><head><BaseHead title={title} description={description} path={path} ogLocale={en ? 'en_US' : 'es_MX'} alternates={alternates} /></head>
 <body>
-<a class="skip-link" href="#main">Saltar al contenido</a>
+<a class="skip-link" href="#main">{en ? 'Skip to content' : 'Saltar al contenido'}</a>
 <header class="border-b border-[#d7c9b5] bg-[#fff9ef]">
   <div class="mx-auto flex max-w-5xl items-center justify-between gap-5 px-5 py-4">
-    <a href="/" aria-label="Volver al inicio" class="focus-ring"><img src="/logo.svg" alt="Guía Mercado Libertad" class="h-12 w-auto" /></a>
-    <a href="/" class="focus-ring rounded-full border border-[#9f3f2d] px-4 py-2 text-sm font-bold text-[#632719]">Volver a la guía</a>
+    <a href={home} aria-label={en ? 'Back to home' : 'Volver al inicio'} class="focus-ring"><img src="/logo.svg" alt="Guía Mercado Libertad" class="h-12 w-auto" /></a>
+    <a href={home} class="focus-ring rounded-full border border-[#9f3f2d] px-4 py-2 text-sm font-bold text-[#632719]">{en ? 'Back to the guide' : 'Volver a la guía'}</a>
+    <a href={alternate} lang={en ? 'es' : 'en'} hreflang={en ? 'es-MX' : 'en'} class="focus-ring">{en ? 'Español' : 'English'}</a>
   </div>
 </header>
 <main id="main" class="legal mx-auto max-w-3xl px-5 py-12 md:py-16">
   <slot />
 </main>
-<Footer />
+<Footer lang={lang} />
 </body></html>

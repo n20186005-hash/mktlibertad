@@ -1,0 +1,19 @@
+---
+import LegalLayout from '../../components/LegalLayout.astro';
+---
+<LegalLayout lang="en" title="Cookie settings | Mercado Libertad Guide" description="Allow or reject optional analytics in the Mercado Libertad Guide." path="/en/cookies/" alternate="/cookies/">
+  <h1>Cookie settings</h1>
+  <p>Updated October 20, 2026</p>
+  <div class="prose-policy">
+    <p>The guide works without Google Analytics. The strictly necessary preference is saved in this browser. There are no marketing cookies. External links do not load maps inside this page.</p>
+    <form id="cookie-settings">
+      <label for="analytics"><input id="analytics" type="checkbox" /> Allow Google Analytics (optional)</label>
+      <button type="submit">Save choice</button>
+      <button type="button" data-cookie-reject>Reject analytics</button>
+      <p data-consent-status role="status" aria-live="polite"></p>
+    </form>
+    <h2>If storage is unavailable</h2>
+    <p>Rejecting analytics turns it off immediately without reloading. If the permanent choice cannot be saved, the site tries to keep analytics off in this tab during navigation and refresh. If session storage also fails, analytics is off only on the current page. The message describes which setting was applied. Clear the site’s data in your browser to remove stored permission before continuing. If stored permission cannot be withdrawn or removed, it may remain in other tabs. The checkbox and message reflect the setting in effect. Granting permission requires verifying that it can be read back and removing the refusal saved for the tab. This choice cannot be transferred to another browser or device.</p>
+    <p>See the <a href="/en/privacy/">privacy policy</a> for more details.</p>
+  </div>
+</LegalLayout>

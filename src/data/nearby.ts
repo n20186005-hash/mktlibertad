@@ -51,7 +51,9 @@ export interface Place {
   en: VisitGuide;
   next: string | null;
   managementSource: string;
-  rating: { value: number; count: number; month: string; source: string } | null;
+  rating: ({ value: number; count: number; source: string } & (
+    { checkedOn: string; month?: never } | { month: string; checkedOn?: never }
+  )) | null;
 }
 
 export const places: Place[] = entries;

@@ -178,7 +178,12 @@
       },
       "practical": "Several stretches are exposed to the sun. Step to the sides of the promenade when you stop."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 10338,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=3908792297104610855"
+    },
     "next": "cabanas",
     "managementSource": "https://guadalajara.gob.mx/",
     "detailPhoto": {
@@ -465,7 +470,12 @@
       },
       "practical": "During civic events, follow pedestrian detours around the garden."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 3482,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8266882096748239071"
+    },
     "next": "palacio-de-gobierno",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "15–25",
@@ -549,7 +559,12 @@
       },
       "practical": "If a stage is set up, use the designated side passages to reach the theater."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 14468,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=5844459635663973043"
+    },
     "next": "teatro-degollado",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "15–25",
@@ -633,7 +648,12 @@
       },
       "practical": "Use the garden paths to circle the monument before heading toward Calle Liceo."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 9339,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=2384337431999020599"
+    },
     "next": "museo-regional",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "15–25",
@@ -717,7 +737,12 @@
       },
       "practical": "When stalls or events occupy the square, keep the route between the cathedral facade and the fountain clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 8885,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=15629824444558845771"
+    },
     "next": "catedral",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "10–20",
@@ -801,7 +826,12 @@
       },
       "practical": "The building still has public functions. Use the visitor entrance and leave the stair flights clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 637,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=618268980228986493"
+    },
     "next": "plaza-de-armas",
     "managementSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno",
     "minutes": "35–60",
@@ -886,7 +916,12 @@
       },
       "practical": "On a short family visit, choose two galleries and leave the remaining collections for another visit."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.5,
+      "count": 2821,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=11254466086452507752"
+    },
     "next": "rotonda",
     "managementSource": "https://www.inah.gob.mx/",
     "minutes": "60–90",
@@ -1057,7 +1092,12 @@
       },
       "practical": "When viewing the doorway from Morelos, keep the doors of the church and neighboring venues clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 432,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8797559041123853464"
+    },
     "next": "teatro-degollado",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "15–25",
@@ -1142,7 +1182,12 @@
       },
       "practical": "For an interior visit, allow time between services and use the garden as your group’s meeting point."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 115,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=12821581477525867337"
+    },
     "next": "aranzazu",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "20–35",
@@ -1228,7 +1273,12 @@
       },
       "practical": "Sound carries in the small space. Give worshippers priority when choosing where to stop."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.3,
+      "count": 3399,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=11651081003380906292"
+    },
     "next": "san-francisco",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "15–25",
@@ -1313,7 +1363,12 @@
       },
       "practical": "Avoid gathering in front of the door as worshippers leave."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 1234,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=6148365504517157459"
+    },
     "next": "museo-periodismo",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "15–25",
@@ -1397,7 +1452,12 @@
       },
       "practical": "Stay on the sidewalk when looking for a frontal view of the ensemble."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 315,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=16320834416013798962"
+    },
     "next": "plaza-de-armas",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "10–20",
@@ -1482,7 +1542,12 @@
       },
       "practical": "Allow time to read the display labels and leave room for visitors to move between cases."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 1524,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=2199062749133789335"
+    },
     "next": "santa-monica",
     "managementSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024",
     "minutes": "45–75",
@@ -1569,7 +1634,12 @@
       },
       "practical": "The courtyard layout makes it easy to split the visit and pause between permanent and temporary galleries."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 1725,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=1834121689569139227"
+    },
     "next": "santa-monica",
     "managementSource": "https://guadalajara.gob.mx/",
     "detailPhoto": {
@@ -1664,7 +1734,12 @@
       },
       "practical": "Wear sturdy footwear on paths between tombs and follow the guide’s directions."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.4,
+      "count": 1268,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=13092184749526515163"
+    },
     "next": "santuario-guadalupe",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "60–90",
@@ -1750,7 +1825,12 @@
       },
       "practical": "On celebration days, wait in the forecourt and leave the main church approach clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 2147,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8479735153564051274"
+    },
     "next": "panteon-belen",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "20–35"
@@ -1832,7 +1912,12 @@
       },
       "practical": "Use the marked Calzada crossings to come and go, particularly when traveling with children."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.1,
+      "count": 23237,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=1245844297988567482"
+    },
     "next": "plaza-tapatia",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "25–45",
@@ -1916,7 +2001,12 @@
       },
       "practical": "Activities in the square and worship inside follow different schedules. Keep the entrance steps clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.8,
+      "count": 19501,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=2529244053974787662"
+    },
     "next": "musa",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "detailPhoto": {
@@ -2009,7 +2099,12 @@
       },
       "practical": "Ask reception about the route through the auditorium and photography rules for temporary exhibitions."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.8,
+      "count": 10596,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=6601097841276500165"
+    },
     "next": "expiatorio",
     "managementSource": "https://www.musaudg.mx/",
     "minutes": "60–90",
@@ -2092,7 +2187,12 @@
       },
       "practical": "When leaving the station, get your bearings before crossing and use the park sidewalk as a reference."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.3,
+      "count": 57964,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8415589648331942713"
+    },
     "next": "expiatorio",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "15–25"
@@ -2174,7 +2274,12 @@
       },
       "practical": "Where restaurants have outdoor seating, keep the passage between tables and sidewalks clear."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.9,
+      "count": 16,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=1452627786894247557"
+    },
     "next": "san-francisco",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "15–30",
@@ -2256,7 +2361,12 @@
       },
       "practical": "Step to the side of aisles when checking purchases, prices or directions."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.4,
+      "count": 161,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=14341569302349334407"
+    },
     "next": "plaza-guadalajara",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "30–60",
@@ -2339,7 +2449,12 @@
       },
       "practical": "View the lake from the path and keep your group together where paths branch near the shore."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.5,
+      "count": 14127,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=4154568104396086609"
+    },
     "next": "santuario-guadalupe",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "30–60",
@@ -2424,7 +2539,12 @@
       },
       "practical": "Choose a viewing side before arriving to avoid unnecessary avenue crossings."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 22368,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=24303136085402126"
+    },
     "next": "arcos",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "10–20",
@@ -2509,7 +2629,12 @@
       },
       "practical": "Take the wide shot from the sidewalk: traffic continues to pass through the monument."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.8,
+      "count": 913,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=11994117360812394476"
+    },
     "next": "glorieta-minerva",
     "managementSource": "https://transparencia.guadalajara.gob.mx/sites/default/files/anexodependencias.pdf#page=45",
     "minutes": "10–20"
@@ -2591,7 +2716,12 @@
       },
       "practical": "Trails vary in surface and grade. Bring water and leave time to return to the same entrance."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.8,
+      "count": 31364,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=7447379587739497157"
+    },
     "next": null,
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "60–120",
@@ -2676,7 +2806,12 @@
       },
       "practical": "Stay behind the railings and keep away from edges outside the viewpoints."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 15749,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=12602298592008682361"
+    },
     "next": "zoologico",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "35–60",
@@ -2848,7 +2983,12 @@
       },
       "practical": "For a canyon visit, choose Parque Mirador Independencia. To see the animal habitats, select Guadalajara Zoo."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.1,
+      "count": 13957,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=5125021644267904879"
+    },
     "next": "zoologico",
     "managementSource": "https://www.selvamagica.com.mx/",
     "minutes": null,
@@ -2934,7 +3074,12 @@
       },
       "practical": "During the Romería and other celebrations, allow more time to arrive and follow the designated pedestrian route."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.8,
+      "count": 27382,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=10244105099034225821"
+    },
     "next": "museo-zapopan",
     "managementSource": "https://tequiero.guadalajara.gob.mx/lugares/la-basilica-de-nuestra-senora-de-zapopan",
     "minutes": "25–45",
@@ -3019,7 +3164,12 @@
       },
       "practical": "Check each location’s hours separately if you plan to visit both."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.5,
+      "count": 2440,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=6820373061750585233"
+    },
     "next": "basilica-zapopan",
     "managementSource": "https://www.zapopan.gob.mx/",
     "minutes": "45–75",
@@ -3105,7 +3255,12 @@
       },
       "practical": "The suggested time is an arrival buffer. The organizer sets event duration and the rules for items you may bring."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.6,
+      "count": 26602,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8641569319474379749"
+    },
     "next": null,
     "managementSource": "https://estadiojalisco.com.mx/",
     "minutes": "30–60",
@@ -3190,7 +3345,12 @@
       },
       "practical": "During services, view the facade without blocking the approach to the entrance."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 352,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=8268827960536653706"
+    },
     "next": "santa-monica",
     "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
     "minutes": "15–25",
@@ -3277,7 +3437,12 @@
       },
       "practical": "Keep voices low near reading rooms and check the rules before taking photographs indoors."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.7,
+      "count": 518,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=15633498065751273448"
+    },
     "next": "nueve-esquinas",
     "managementSource": "https://www.udg.mx/",
     "minutes": "20–40",
@@ -3364,7 +3529,12 @@
       },
       "practical": "If a gallery contains an installation, follow the marked route before approaching the work."
     },
-    "rating": null,
+    "rating": {
+      "value": 4.5,
+      "count": 827,
+      "checkedOn": "2026-12-08",
+      "source": "https://www.google.com/maps?cid=6648044667035081966"
+    },
     "next": "expiatorio",
     "managementSource": "https://guadalajara.gob.mx/",
     "minutes": "45–75",

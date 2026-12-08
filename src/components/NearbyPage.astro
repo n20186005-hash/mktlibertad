@@ -34,8 +34,13 @@ const detailPhoto = place?.detailPhoto;
 const rating = place?.rating;
 const number = new Intl.NumberFormat(en ? 'en-US' : 'es-MX');
 const ratingDate = rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-MX', {
-  month: 'long', year: 'numeric', timeZone: 'UTC',
-}).format(new Date(rating.month + '-01T00:00:00Z'));
+  month: 'long', year: 'numeric', ...(rating.checkedOn && { day: 'numeric' }),
+  timeZone: 'UTC',
+}).format(new Date((rating.checkedOn ?? rating.month + '-01') + 'T00:00:00Z'));
+const ratingDateLabel = rating?.checkedOn
+  ? copy('Consulta del', 'Checked') + ' ' + ratingDate
+  : ratingDate;
+const ratingSourceLabel = rating?.checkedOn ? 'Google Maps' : 'Do Try Visit';
 const related = place && places.filter(p => p.slug !== place.slug && p.group === place.group).slice(0, 4);
 const groups = [
   ['centro', copy('Centro Histórico', 'Historic Center')],
@@ -100,7 +105,7 @@ const schema = place ? {
         <p class="intro">{t?.tagline ?? description}</p>
         {place && t && <>
           <p><strong>{copy('Horario', 'Hours')}</strong> · {t.hours}</p>
-          <p>{rating ? <>★ {number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas', 'reviews')} · {ratingDate}</> : <a href="#opiniones">{copy('Valoraciones de visitantes', 'Visitor ratings')}</a>}</p>
+          <p>{rating ? <>★ {number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas', 'reviews')} · {ratingDateLabel}</> : <a href="#opiniones">{copy('Valoraciones de visitantes', 'Visitor ratings')}</a>}</p>
           <a class="button" href={map}>{copy('Mapa de', 'Map for')} {place.name}</a>
           <figure class="nearby-photo">
             <img src={photo} width={place.photo.width} height={place.photo.height} alt={place.name} fetchpriority="high" />
@@ -196,7 +201,7 @@ const schema = place ? {
         </section>
         <section id="opiniones">
           <h2>{copy('Valoraciones de visitantes', 'Visitor ratings and reviews')}</h2>
-          {rating && <p>{number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas de Google Maps', 'Google Maps reviews')} · {ratingDate} · <a href={rating.source}>Do Try Visit</a></p>}
+          {rating && <p>{number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas de Google Maps', 'Google Maps reviews')} · {ratingDateLabel} · <a href={rating.source}>{ratingSourceLabel}</a></p>}
           <p><a href={place.map}>{copy('Consultar la ficha y las reseñas', 'Open the place listing and reviews')} · {place.name}</a></p>
         </section>
         <section id="mapa">

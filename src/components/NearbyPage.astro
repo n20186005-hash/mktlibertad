@@ -17,9 +17,12 @@ const description = place?.[lang].intro ?? copy(
   'Explore Guadalajara’s squares, museums and parks from Mercado Libertad, with photographs and maps for each stop.',
 );
 const canon = (route: string) => new URL(route, Astro.site).href;
-const map = place?.map;
+const map = place && 'https://www.google.com/maps/search/?api=1&query='
+  + encodeURIComponent([place.name, place.address, place.city, 'Jalisco, México'].join(', '));
+const next = place?.next && places.find(candidate => candidate.slug === place.next);
 const photo = place && `/images/nearby/${place.slug}.webp`;
 const t = place?.[lang];
+const detailPhoto = place?.detailPhoto;
 const rating = place?.rating;
 const number = new Intl.NumberFormat(en ? 'en-US' : 'es-MX');
 const ratingDate = rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-MX', {
@@ -39,7 +42,8 @@ const faq = t && [
   [copy('¿Cómo se llega desde el Mercado Libertad?', 'How do I get there from Mercado Libertad?'), t.transit],
   [copy('¿Qué horario debo consultar?', 'Which opening hours should I check?'), t.hours],
   [copy('¿Qué debo saber sobre la entrada?', 'What should I know about admission?'), t.cost],
-  [copy('¿Desde dónde puedo hacer una foto?', 'Where can I take a photo?'), t.photo],
+  [copy('¿Desde dónde puedo hacer una foto?', 'Where can I take a photo?'), t.photoSpot],
+  [copy('¿Por dónde empiezo el recorrido a pie?', 'Where should I start on foot?'), t.approach],
 ];
 const schema = place ? {
   '@context': 'https://schema.org', '@type': 'WebPage', url: canon(path), name: title,
@@ -87,7 +91,7 @@ const schema = place ? {
         {place && t && <>
           <p><strong>{copy('Horario', 'Hours')}</strong> · {t.hours}</p>
           {rating && <p>★ {number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas', 'reviews')}</p>}
-          <a class="button" href="#mapa">{copy('Ver ubicación', 'See location')}</a>
+          <a class="button" href={map}>{copy('Mapa de', 'Map for')} {place.name}</a>
           <figure class="nearby-photo">
             <img src={photo} width={place.photo.width} height={place.photo.height} alt={place.name} fetchpriority="high" />
             <figcaption>{place.name} · <a href={place.photo.source}>{place.photo.label}</a></figcaption>
@@ -97,10 +101,14 @@ const schema = place ? {
     </section>
     <div class="wrap content">
       {place && t ? <>
+        <section id="gestion">
+          <h2>{copy('Acerca de', 'About')} {place.name}</h2>
+          <p class="note"><strong>{copy('Gestión del lugar', 'Site management')}</strong> · <a href={place.managementSource}>{t.manager}</a></p>
+          <p>{t.features}</p>
+        </section>
         <section id="visita">
           <h2>{copy('Consejos para la visita', 'Visiting tips')}</h2>
-          <p>{t.tip}</p>
-          {t.manager && <p class="note"><strong>{copy('Gestión del recinto', 'Site operator')}</strong> · {t.manager}</p>}
+          <p>{t.visitNote}</p>
         </section>
         <section id="datos">
           <h2>{copy('Datos básicos', 'At a glance')}</h2>
@@ -112,16 +120,30 @@ const schema = place ? {
           </tbody></table>
         </section>
         <section id="entrada"><h2>{copy('Horarios y entradas', 'Opening hours and admission')}</h2><p>{t.hours}</p><p>{t.cost}</p><p><a href={place.sources[0]}>{copy('Consultar información del lugar', 'Check venue information')}</a></p></section>
-        <section id="transporte"><h2>{copy('Cómo llegar desde el mercado', 'Getting there from the market')}</h2><p>{t.transit}</p><p><a href={train}>{copy('Red y avisos de SITEUR', 'SITEUR network and service notices')}</a></p></section>
-        <section id="historia"><h2>{copy('Qué ver y por qué importa', 'What to see and why it matters')}</h2><p>{t.story}</p></section>
-        <section id="recorrido"><h2>{copy('Recorrido sugerido', 'Suggested route')}</h2><ol class="nearby-steps">{t.route.map(step => <li>{step}</li>)}</ol></section>
-        <section id="fotos"><h2>{copy('Dónde tomar fotografías', 'Where to take photos')}</h2><p>{t.photo}</p></section>
+        <section id="transporte"><h2>{copy('Cómo llegar desde el mercado', 'Getting there from the market')}</h2><p>{t.transit}</p><p>{t.approach}</p><p><a href={train}>{copy('Red y avisos de SITEUR', 'SITEUR network and service notices')}</a></p></section>
+        <section id="historia">
+          <h2>{copy('Qué ver y por qué importa', 'What to see and why it matters')}</h2>
+          <p>{t.story}</p>
+          {detailPhoto && <figure class="nearby-photo">
+            <img src={`/images/nearby/${detailPhoto.file}`} width={detailPhoto.width} height={detailPhoto.height} alt={detailPhoto[lang]} loading="lazy" />
+            <figcaption>{detailPhoto[lang]} · <a href={detailPhoto.source}>Turismo Guadalajara</a></figcaption>
+          </figure>}
+        </section>
+        <section id="recorrido"><h2>{copy('Recorrido sugerido', 'Suggested route')}</h2><ol class="nearby-steps">
+          <li>{t.approach}</li>
+          <li>{t.tip}</li>
+          {next
+            ? <li>{copy('Para continuar, consulta el acceso de', 'To continue, see the approach to')} <a href={nearbyPath(lang, next.slug)}>{next.name}</a> {copy('antes de salir.', 'before leaving.')}</li>
+            : <li>{t.route[2]}</li>}
+        </ol></section>
+        <section id="fotos"><h2>{copy('Dónde tomar fotografías', 'Where to take photos')}</h2><p>{t.photoSpot}</p>{t.photo !== t.tip && t.photo !== t.photoSpot && <p>{t.photo}</p>}</section>
         <section id="alojamiento"><h2>{copy('Dónde alojarse para esta visita', 'Where to stay for this visit')}</h2><p>{t.stay}</p></section>
         <section id="mapa">
           <h2>{copy('Dirección, mapa y opiniones', 'Address, map and visitor reviews')}</h2>
           <p>{place.address}, {place.city}, Jalisco, México</p>
           {rating && <p>{number.format(rating.value)}/5 · {number.format(rating.count)} {copy('reseñas de Google Maps', 'Google Maps reviews')} · {ratingDate} · <a href={rating.source}>Do Try Visit</a></p>}
-          <a class="button" href={map}>{copy('Abrir ubicación y opiniones en Google Maps', 'Open location and visitor reviews on Google Maps')}</a>
+          <a class="button" href={map}>{copy('Buscar en Google Maps', 'Find on Google Maps')} · {place.name}</a>
+          <p><a href={place.map}>{copy('Consultar la ficha y las reseñas', 'Open the place listing and reviews')} · {place.name}</a></p>
         </section>
         <section id="faq"><h2>{copy('Preguntas frecuentes', 'Frequently asked questions')}</h2>{faq?.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</section>
         <section id="cerca">

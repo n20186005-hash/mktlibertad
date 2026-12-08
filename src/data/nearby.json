@@ -16,7 +16,8 @@
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-cabanas",
       "https://museocabanas.jalisco.gob.mx/",
-      "https://whc.unesco.org/en/list/815/"
+      "https://whc.unesco.org/en/list/815/",
+      "https://congresoweb.congresojal.gob.mx/bibliotecavirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20Org%C3%A1nica%20del%20Instituto%20Cultural%20Caba%C3%B1as-100323.pdf#page=1"
     ],
     "es": {
       "intro": "Los murales de José Clemente Orozco ocupan la antigua capilla del Hospicio Cabañas.",
@@ -33,7 +34,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Camina por la Plaza Tapatía hacia la explanada del museo."
+      "transit": "Camina por la Plaza Tapatía hacia la explanada del museo.",
+      "approach": "Cruza la explanada desde el Paseo Hospicio y entra por el acceso principal de Calle Cabañas.",
+      "features": "En la capilla, compara el mural de la cúpula con las escenas de las bóvedas. Después recorre un patio para apreciar la escala del antiguo hospicio.",
+      "photoSpot": "En la explanada, alinea la portada con el eje del Paseo Hospicio. En la capilla, consulta las reglas de fotografía antes de sacar la cámara.",
+      "visitNote": "Detente bajo la cúpula para observar El hombre de fuego y luego compara la escala de la capilla con los patios."
     },
     "en": {
       "intro": "José Clemente Orozco’s murals fill the former chapel of Hospicio Cabañas.",
@@ -50,13 +55,27 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "Walk along Plaza Tapatía toward the museum forecourt."
+      "transit": "Walk along Plaza Tapatía toward the museum forecourt.",
+      "approach": "Cross the forecourt from Paseo Hospicio and enter at the main entrance on Calle Cabañas.",
+      "features": "In the chapel, compare the dome mural with the scenes in the vaults. Then walk through a courtyard to take in the scale of the former hospice.",
+      "photoSpot": "On the forecourt, line up the entrance with the axis of Paseo Hospicio. In the chapel, check the photography rules before taking out your camera.",
+      "visitNote": "Pause beneath the dome to see The Man of Fire, then compare the scale of the chapel with the courtyards."
     },
     "rating": {
       "value": 4.8,
       "count": 28781,
       "month": "2026-11",
       "source": "https://dotryvisit.com/guadalajara/p/cabanas-museum-q0r4"
+    },
+    "next": "plaza-tapatia",
+    "managementSource": "https://congresoweb.congresojal.gob.mx/bibliotecavirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20Org%C3%A1nica%20del%20Instituto%20Cultural%20Caba%C3%B1as-100323.pdf#page=1",
+    "detailPhoto": {
+      "file": "cabanas-detalle.webp",
+      "width": 900,
+      "height": 600,
+      "es": "Interior de la capilla del Hospicio Cabañas",
+      "en": "Interior of the Hospicio Cabañas chapel",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/museo-cabanas"
     }
   },
   {
@@ -95,7 +114,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el mercado, busca el acceso a la plaza junto al corredor peatonal de Cabañas."
+      "transit": "Desde el mercado, busca el acceso a la plaza junto al corredor peatonal de Cabañas.",
+      "approach": "Desde el mercado, cruza por los pasos señalizados hacia el corredor peatonal del Hospicio.",
+      "features": "El paseo se abrió paso entre antiguas manzanas. Busca cómo el conjunto de Víctor Manuel Contreras cambia de perfil al recorrer el eje entre el teatro y Cabañas.",
+      "photoSpot": "Colócate en un extremo de la fuente y alinea el conjunto escultórico con el paseo, dejando libre el corredor peatonal.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "The pedestrian promenade connects the Teatro Degollado area with Museo Cabañas.",
@@ -112,9 +135,23 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From the market, find the entrance to the plaza by the Cabañas pedestrian corridor."
+      "transit": "From the market, find the entrance to the plaza by the Cabañas pedestrian corridor.",
+      "approach": "From the market, use marked crossings toward the pedestrian corridor leading to the Hospicio.",
+      "features": "The promenade was cut through former city blocks. Watch how Víctor Manuel Contreras’s sculpture changes profile as you follow the axis between the theater and Cabañas.",
+      "photoSpot": "Stand at one end of the fountain and frame the sculpture along the promenade, keeping the pedestrian corridor clear.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "cabanas",
+    "managementSource": "https://guadalajara.gob.mx/",
+    "detailPhoto": {
+      "file": "plaza-tapatia-detalle.webp",
+      "width": 900,
+      "height": 599,
+      "es": "Conjunto escultórico Inmolación de Quetzalcóatl",
+      "en": "Immolation of Quetzalcóatl sculpture group",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/plaza-tapatia"
+    }
   },
   {
     "slug": "teatro-degollado",
@@ -149,7 +186,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Acércate desde el lado oriental de Plaza de la Liberación para ver el pórtico completo antes de subir al acceso.",
+      "features": "Jacobo Gálvez proyectó el teatro neoclásico, inaugurado en 1866 con una ópera cantada por Ángela Peralta. Si tienes acceso a la sala, compara su organización en niveles con la simetría del pórtico.",
+      "photoSpot": "Fotografía el frontón desde la mitad de Plaza de la Liberación para incluir las columnas completas.",
+      "visitNote": "Mira el relieve del frontón desde la plaza y consulta la cartelera si quieres entrar a una función."
     },
     "en": {
       "intro": "The columned portico and pediment of Teatro Degollado dominate the east side of Plaza de la Liberación.",
@@ -166,13 +207,27 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Approach from the eastern side of Plaza de la Liberación to see the full portico before going up to the entrance.",
+      "features": "Jacobo Gálvez designed the Neoclassical theater, which opened in 1866 with an opera featuring Ángela Peralta. If you enter the auditorium, compare its tiers with the symmetry of the portico.",
+      "photoSpot": "Photograph the pediment from the middle of Plaza de la Liberación to include the full height of the columns.",
+      "visitNote": "Look up at the pediment relief from the square and check the program if you want to attend a performance."
     },
     "rating": {
       "value": 4.8,
       "count": 12985,
       "month": "2026-11",
       "source": "https://dotryvisit.com/guadalajara/p/teatro-degollado-16nf"
+    },
+    "next": "plaza-liberacion",
+    "managementSource": "https://sc.jalisco.gob.mx/",
+    "detailPhoto": {
+      "file": "teatro-degollado-detalle.webp",
+      "width": 900,
+      "height": 476,
+      "es": "Pórtico del Teatro Degollado iluminado de noche",
+      "en": "Teatro Degollado portico lit up at night",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/teatro-degollado"
     }
   },
   {
@@ -193,7 +248,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/catedral-metropolitana-de-guadalajara"
+      "https://tequiero.guadalajara.gob.mx/lugares/catedral-metropolitana-de-guadalajara",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "Las torres de agujas amarillas de la Catedral de Guadalajara identifican el corazón del Centro Histórico.",
@@ -202,7 +258,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes–Domingo: 8:00 AM – 8:00 PM",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Av. Fray Antonio Alcalde 10, Centro.",
@@ -210,7 +266,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Comienza frente a las puertas principales sobre Plaza Guadalajara. La salida hacia la Rotonda permite comparar otro perfil de las torres.",
+      "features": "La construcción comenzó en el siglo XVI y se prolongó durante generaciones. Distingue las agujas de perfil neogótico de las proporciones renacentistas de la fachada inferior.",
+      "photoSpot": "Desde el lado de la fuente en Plaza Guadalajara, encuadra las dos torres y ajusta el ángulo para evitar tapar el acceso principal.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The yellow spires of Guadalajara Cathedral mark the heart of the historic center.",
@@ -219,7 +279,7 @@
       "kind": "Active place of worship",
       "hours": "Mon–Sun: 8:00 AM – 8:00 PM",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Av. Fray Antonio Alcalde 10, Centro.",
@@ -227,13 +287,27 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Start opposite the main doors on Plaza Guadalajara. The side toward the Rotonda gives you a different view of the spires.",
+      "features": "Construction began in the sixteenth century and continued for generations. Compare the Gothic Revival outline of the spires with the Renaissance proportions of the lower facade.",
+      "photoSpot": "From the fountain side of Plaza Guadalajara, frame both towers and adjust your position to keep the main entrance clear.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
     "rating": {
       "value": 4.8,
       "count": 48640,
       "month": "2026-11",
       "source": "https://dotryvisit.com/guadalajara/p/guadalajara-s-cathedral-xz53"
+    },
+    "next": "plaza-guadalajara",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "detailPhoto": {
+      "file": "catedral-detalle.webp",
+      "width": 900,
+      "height": 675,
+      "es": "Torres de la Catedral vistas desde Plaza Guadalajara",
+      "en": "Cathedral spires seen from Plaza Guadalajara",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/catedral-metropolitana-de-guadalajara"
     }
   },
   {
@@ -272,7 +346,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Entra a la plaza por Calle Morelos, entre el costado de la Catedral y el Palacio de Gobierno.",
+      "features": "El jardín cívico contrasta con las explanadas abiertas del centro. Fíjate en cómo el kiosco y los caminos arbolados organizan el espacio entre las dos fachadas históricas.",
+      "photoSpot": "Desde el sendero del kiosco, busca un encuadre lateral con el palacio entre el arbolado.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "Plaza de Armas brings together the bandstand, the side of the cathedral and the Government Palace facade.",
@@ -289,9 +367,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Enter the square from Calle Morelos, between the side of the cathedral and the Government Palace.",
+      "features": "This civic garden contrasts with downtown’s open squares. Notice how the bandstand and shaded paths organize the space between the two historic facades.",
+      "photoSpot": "From the bandstand path, look for a side view with the palace framed by trees.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "palacio-de-gobierno",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "plaza-liberacion",
@@ -329,7 +413,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Entra desde el costado de la Catedral y atraviesa la plaza en dirección al Teatro Degollado.",
+      "features": "Terminada en 1953 como parte de la Cruz de Plazas, se conoce como Dos de Copas por sus dos fuentes. Compara el eje de las fuentes con el pórtico y busca el monumento a Hidalgo.",
+      "photoSpot": "Ponte junto a una fuente para incluir el teatro al este. Gira hacia el oeste para ver la parte posterior de la Catedral.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "Plaza de la Liberación opens up a view between the rear of the cathedral and Teatro Degollado.",
@@ -346,9 +434,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Enter from the cathedral side and cross toward Teatro Degollado.",
+      "features": "Completed in 1953 as part of the Cross of Squares, the plaza is nicknamed Two Cups for its fountains. Compare their axis with the portico and look for the Hidalgo monument.",
+      "photoSpot": "Stand by one fountain to include the theater to the east. Turn west to see the back of the cathedral.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "teatro-degollado",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "rotonda",
@@ -386,7 +480,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Llega desde Paseo Alcalde y rodea el monumento por el jardín antes de cruzar hacia Calle Liceo.",
+      "features": "Vicente Mendiola proyectó la Rotonda, terminada en 1952. Contrasta el anillo de columnas con las estatuas que, a ras de jardín, identifican a personas de la historia jalisciense.",
+      "photoSpot": "Encuadra las columnas desde el perímetro del jardín; desde el costado de Hidalgo, busca también las torres de la Catedral.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "The ring of columns commemorates figures in Jalisco’s history and culture.",
@@ -403,9 +501,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Approach from Paseo Alcalde and circle the monument through the garden before crossing toward Calle Liceo.",
+      "features": "Vicente Mendiola designed the Rotonda, completed in 1952. Compare its ring of columns with the statues at garden level that identify figures from Jalisco’s history.",
+      "photoSpot": "Frame the columns from the garden perimeter. Try the Hidalgo side to include the cathedral spires.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "museo-regional",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "plaza-guadalajara",
@@ -443,7 +547,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Entra por el Paseo Alcalde y recorre la plaza desde el Palacio Municipal hacia las puertas de la Catedral.",
+      "features": "Antes llamada Plaza de los Laureles, esta apertura transformó las manzanas situadas frente a la Catedral. Hoy la fuente marca el eje entre el Ayuntamiento y la fachada del templo.",
+      "photoSpot": "Desde el lado del Palacio Municipal, usa la fuente como primer plano para fotografiar la Catedral.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "Plaza Guadalajara offers a head-on view of the cathedral, with the fountain in the foreground.",
@@ -460,9 +568,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Enter from Paseo Alcalde and walk from the municipal palace side toward the cathedral doors.",
+      "features": "Formerly Plaza de los Laureles, the opening of this public space reshaped the blocks facing the cathedral. Today the fountain marks the axis between city hall and the church facade.",
+      "photoSpot": "From the city hall side, use the fountain as foreground for a photo of the cathedral.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "catedral",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "palacio-de-gobierno",
@@ -482,7 +596,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/palacio-de-gobierno-de-jalisco"
+      "https://tequiero.guadalajara.gob.mx/lugares/palacio-de-gobierno-de-jalisco",
+      "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno"
     ],
     "es": {
       "intro": "El Palacio de Gobierno conserva arquitectura barroca y un mural de Orozco en la escalera principal.",
@@ -491,7 +606,7 @@
       "kind": "Recinto cultural",
       "hours": "Consulta el horario de las salas o del recorrido del día.",
       "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
-      "manager": "",
+      "manager": "Gobierno de Jalisco · Museo de Sitio en la red de la Secretaría de Cultura",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Av. Ramón Corona 31, Centro.",
@@ -499,7 +614,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Plaza de Armas, identifica el acceso del museo de sitio sobre Ramón Corona y sigue las indicaciones del personal.",
+      "features": "La cantera y los patios remiten al edificio de gobierno del siglo XVIII. En la escalera, el mural de Orozco reinterpreta a Miguel Hidalgo con una antorcha y aprovecha la altura del recinto.",
+      "photoSpot": "Para una toma exterior con contexto, encuadra la fachada desde Plaza de Armas. Si se permite fotografiar el mural, usa los descansos sin bloquear la escalera.",
+      "visitNote": "Empieza por la fachada de Plaza de Armas. Si hay acceso al museo de sitio, mira el mural desde los puntos permitidos de la escalera."
     },
     "en": {
       "intro": "The Jalisco Government Palace preserves Baroque architecture and an Orozco mural on its main staircase.",
@@ -508,7 +627,7 @@
       "kind": "Cultural venue",
       "hours": "Check the hours for the galleries or tour on your visiting date.",
       "cost": "Check the venue’s admission fee and guided-tour terms.",
-      "manager": "",
+      "manager": "Government of Jalisco · Site museum in the Jalisco Ministry of Culture network",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Av. Ramón Corona 31, Centro.",
@@ -516,9 +635,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Plaza de Armas, locate the site museum entrance on Ramón Corona and follow staff directions.",
+      "features": "The stonework and courtyards recall the eighteenth-century government building. In the stairwell, Orozco’s torch-bearing Hidalgo makes use of the height of the space.",
+      "photoSpot": "For an exterior view with context, frame the facade from Plaza de Armas. If mural photography is permitted, use a landing and keep the staircase clear.",
+      "visitNote": "Start with the facade on Plaza de Armas. If the site museum is open, look at the mural from permitted points on the staircase."
     },
-    "rating": null
+    "rating": null,
+    "next": "plaza-de-armas",
+    "managementSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno"
   },
   {
     "slug": "museo-regional",
@@ -553,7 +678,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Cruza desde la Rotonda hacia Calle Liceo y busca la portada del antiguo seminario.",
+      "features": "Las salas reúnen fósiles, piezas arqueológicas y colecciones virreinales. Empieza con el mamut, luego cambia de escala y mira los materiales y formas de la cerámica del occidente de México.",
+      "photoSpot": "En Calle Liceo, aléjate lo suficiente para encuadrar la portada de cantera con los vanos superiores.",
+      "visitNote": "Tras ubicar el patio, busca la sala del mamut y continúa con las vitrinas de arqueología."
     },
     "en": {
       "intro": "Natural history and archaeology collections occupy a former seminary at Guadalajara’s Regional Museum.",
@@ -570,9 +699,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Cross from the Rotonda toward Calle Liceo and look for the former seminary’s entrance.",
+      "features": "The galleries bring together fossils, archaeological objects and colonial collections. Start with the mammoth, then change scale and look at the materials and forms of western Mexican ceramics.",
+      "photoSpot": "On Calle Liceo, step back far enough to frame the stone entrance and the upper openings together.",
+      "visitNote": "After locating the courtyard, find the mammoth gallery and continue to the archaeological cases."
     },
-    "rating": null
+    "rating": null,
+    "next": "rotonda",
+    "managementSource": "https://www.inah.gob.mx/"
   },
   {
     "slug": "plaza-fundadores",
@@ -607,7 +742,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Rodea el Teatro Degollado por el exterior hasta su fachada posterior, sobre el eje del Paseo Hospicio.",
+      "features": "El relieve de Rafael Zamarripa, realizado en 1982, narra la fundación de Guadalajara. Léelo de cerca para distinguir las figuras y después retrocede para ver cómo ocupa el muro del teatro.",
+      "photoSpot": "Desde la explanada, toma primero una foto frontal del relieve y después un detalle lateral donde la luz marque el volumen.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "The plaza behind Teatro Degollado commemorates the founding of Guadalajara.",
@@ -624,9 +763,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Walk around Teatro Degollado to its rear facade on the Paseo Hospicio axis.",
+      "features": "Rafael Zamarripa’s 1982 relief depicts Guadalajara’s founding. Look closely at the figures, then step back to see how the relief occupies the theater wall.",
+      "photoSpot": "From the square, take a head-on photo of the relief, then try a side detail where the light brings out its depth.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "plaza-tapatia",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "san-agustin",
@@ -643,7 +788,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-agustin"
+      "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-agustin",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "El templo de San Agustín forma parte del conjunto histórico vecino al Teatro Degollado.",
@@ -652,7 +798,7 @@
       "kind": "Templo en uso",
       "hours": "Organiza la visita interior en torno a los horarios de culto.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle Morelos, Centro.",
@@ -660,7 +806,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Plaza de la Liberación, rodea el teatro por Calle Morelos y sitúa la puerta del templo junto al antiguo conjunto conventual.",
+      "features": "El convento agustino se fundó en 1573. Parte de su estructura se reutilizó y el antiguo claustro cumple una función educativa; la iglesia sigue siendo el punto de referencia religioso del conjunto.",
+      "photoSpot": "Desde la acera opuesta, encuadra la portada y la torre; incluye el costado del teatro para mostrar la proximidad de ambos recintos.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The church of San Agustín forms part of the historic ensemble beside Teatro Degollado.",
@@ -669,7 +819,7 @@
       "kind": "Active place of worship",
       "hours": "Plan an interior visit around service times.",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle Morelos, Centro.",
@@ -677,9 +827,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Plaza de la Liberación, go around the theater along Calle Morelos and locate the church door beside the former convent complex.",
+      "features": "The Augustinian convent was founded in 1573. Part of its structure was reused and the former cloister now serves an educational purpose, while the church remains the complex’s religious landmark.",
+      "photoSpot": "From the opposite sidewalk, frame the entrance and tower, including the side of the theater to show how close the two sites are.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "teatro-degollado",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "san-francisco",
@@ -696,7 +852,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/templo-san-francisco-de-asis"
+      "https://tequiero.guadalajara.gob.mx/lugares/templo-san-francisco-de-asis",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "El templo franciscano y el jardín vecino recuerdan la presencia del antiguo convento en esta parte del centro.",
@@ -705,7 +862,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes–Viernes: 9:00–13:00, 16:00–18:00 · Sábado: 9:00–13:00 · Domingo: 7:00–14:00, 17:00–19:00",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro.",
@@ -713,7 +870,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Plaza de Armas, sigue hacia el sur por el centro hasta el Jardín de San Francisco y aborda la iglesia desde el espacio peatonal.",
+      "features": "La fachada de piedra labrada conserva columnas salomónicas. El jardín actual permite apreciar el volumen del templo en el lugar que ocupaban dependencias del conjunto franciscano.",
+      "photoSpot": "Desde el jardín, haz una toma lateral para ver el volumen completo y otra frontal para destacar las columnas talladas.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The Franciscan church and the adjoining garden recall the former convent in this part of downtown.",
@@ -722,7 +883,7 @@
       "kind": "Active place of worship",
       "hours": "Mon–Fri: 9:00–13:00, 16:00–18:00 · Sat: 9:00–13:00 · Sun: 7:00–14:00, 17:00–19:00",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro.",
@@ -730,9 +891,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Plaza de Armas, head south through downtown to Jardín de San Francisco and approach the church from the pedestrian area.",
+      "features": "The carved stone facade retains its spiral columns. The present garden lets you take in the full volume of the church from the area once occupied by parts of the Franciscan complex.",
+      "photoSpot": "From the garden, take an angled view of the building and a straight-on shot to show the carved columns.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "aranzazu",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "aranzazu",
@@ -752,7 +919,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/capilla-de-nuestra-senora-de-aranzazu"
+      "https://tequiero.guadalajara.gob.mx/lugares/capilla-de-nuestra-senora-de-aranzazu",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "Aránzazu conserva retablos dorados en una iglesia de escala íntima junto a San Francisco.",
@@ -761,7 +929,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes–Miércoles: 9:00–13:00, 16:00–18:00 · Jueves: 4:00–18:00 · Viernes: 9:00–13:00, 16:00–18:00 · Sábado: 9:00–13:00 · Domingo: Cerrado",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro.",
@@ -769,7 +937,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Busca la capilla desde el Jardín de San Francisco y usa la entrada propia de Aránzazu.",
+      "features": "La capilla virreinal se incorporó al conjunto franciscano a mediados del siglo XVIII. Su exterior sobrio prepara el contraste con los retablos dorados del interior.",
+      "photoSpot": "Encuadra la portada desde el jardín. Reserva el interior para visita silenciosa y fotografía solo donde lo indiquen las normas del templo.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "Aránzazu preserves gilded altarpieces in an intimate church next to San Francisco.",
@@ -778,7 +950,7 @@
       "kind": "Active place of worship",
       "hours": "Mon–Wed: 9:00–13:00, 16:00–18:00 · Thu: 4:00–18:00 · Fri: 9:00–13:00, 16:00–18:00 · Sat: 9:00–13:00 · Sun: Closed",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro.",
@@ -786,9 +958,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Find the chapel from Jardín de San Francisco and use Aránzazu’s own entrance.",
+      "features": "This colonial chapel joined the Franciscan complex in the mid-eighteenth century. Its restrained exterior sets up a contrast with the gilded altarpieces inside.",
+      "photoSpot": "Frame the doorway from the garden. Keep noise down inside and photograph only where church rules permit it.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "san-francisco",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "santa-monica",
@@ -805,7 +983,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/templo-de-santa-monica"
+      "https://tequiero.guadalajara.gob.mx/lugares/templo-de-santa-monica",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "La piedra labrada de Santa Mónica destaca entre las calles del antiguo barrio conventual.",
@@ -814,7 +993,7 @@
       "kind": "Templo en uso",
       "hours": "Organiza la visita interior en torno a los horarios de culto.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle San Felipe y Calle Santa Mónica, Centro.",
@@ -822,7 +1001,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Paseo Alcalde, toma Calle San Felipe hacia Calle Santa Mónica y observa la portada desde la acera de enfrente.",
+      "features": "La fachada de cantera conserva la ornamentación barroca del antiguo templo conventual. Mira la talla alrededor de los vanos antes de centrarte en la escala del edificio completo.",
+      "photoSpot": "Usa un encuadre vertical desde la acera opuesta; con luz lateral se leen mejor los relieves de cantera.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "Santa Mónica’s carved stone stands out among the streets of the former convent district.",
@@ -831,7 +1014,7 @@
       "kind": "Active place of worship",
       "hours": "Plan an interior visit around service times.",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle San Felipe y Calle Santa Mónica, Centro.",
@@ -839,9 +1022,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Paseo Alcalde, take Calle San Felipe toward Calle Santa Mónica and look at the doorway from the opposite sidewalk.",
+      "features": "The stone facade preserves the Baroque ornament of the former convent church. Look at the carving around its openings before stepping back to see the building as a whole.",
+      "photoSpot": "Use a vertical composition from the opposite sidewalk. Side light makes the carved details easier to see.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "museo-periodismo",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "santa-teresa",
@@ -858,7 +1047,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/templo-de-santa-teresa-de-jesus"
+      "https://tequiero.guadalajara.gob.mx/lugares/templo-de-santa-teresa-de-jesus",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "Santa Teresa de Jesús se inserta en la trama de conventos e iglesias del centro de Guadalajara.",
@@ -867,7 +1057,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes–Domingo: 10:00–18:00",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle Morelos y Calle Donato Guerra, Centro.",
@@ -875,7 +1065,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Sigue Calle Morelos hacia Donato Guerra desde el centro y detente primero frente al pequeño atrio.",
+      "features": "El conjunto carmelita de finales del siglo XVII tiene dos portadas paralelas a la calle. Las puertas del atrio repiten su alineación y ayudan a leer la organización de la fachada.",
+      "photoSpot": "Desde enfrente, encuadra las dos puertas en una sola toma horizontal y evita invadir la calzada.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "Santa Teresa de Jesús is part of the network of convents and churches in central Guadalajara.",
@@ -884,7 +1078,7 @@
       "kind": "Active place of worship",
       "hours": "Mon–Sun: 10:00–18:00",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle Morelos y Calle Donato Guerra, Centro.",
@@ -892,9 +1086,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Follow Calle Morelos toward Donato Guerra from downtown and stop first opposite the small forecourt.",
+      "features": "The late seventeenth-century Carmelite complex has two doorways parallel to the street. The forecourt gates repeat their alignment and help explain the layout of the facade.",
+      "photoSpot": "From across the street, frame both doorways in one horizontal shot and stay out of the roadway.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "plaza-de-armas",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "museo-periodismo",
@@ -911,16 +1111,17 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/museo-del-periodismo-y-las-artes-graficas-la-casa-de-los-perros"
+      "https://tequiero.guadalajara.gob.mx/lugares/museo-del-periodismo-y-las-artes-graficas-la-casa-de-los-perros",
+      "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024"
     ],
     "es": {
       "intro": "La Casa de los Perros vincula la historia de la imprenta con un edificio singular del Paseo Alcalde.",
       "story": "Busca las figuras de perros sobre la fachada antes de pasar a las salas dedicadas a la prensa.",
       "tip": "Busca las figuras de perros sobre la fachada antes de pasar a las salas dedicadas a la prensa.",
       "kind": "Recinto cultural",
-      "hours": "Lunes: Cerrado · Martes–Sábado: 10:00 – 17:30 · Domingo: Cerrado",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
-      "manager": "",
+      "hours": "Martes a domingo, 10:00–18:00.",
+      "cost": "General: $20 MXN. Estudiantes y docentes con credencial e INAPAM: $10 MXN. Domingo: entrada libre.",
+      "manager": "Ayuntamiento de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Paseo Fray Antonio Alcalde 225, Centro.",
@@ -928,16 +1129,20 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Sigue Paseo Alcalde hacia el norte desde la Catedral y busca en el número 225 las esculturas que dan nombre a la casa.",
+      "features": "El solar se vincula a la primera imprenta de la Nueva Galicia y al periódico insurgente El Despertador Americano. Dentro, observa cómo las herramientas de impresión explican el paso del texto a la página.",
+      "photoSpot": "Desde Paseo Alcalde, levanta el encuadre hacia las esculturas de los perros sobre la cornisa.",
+      "visitNote": "Busca las figuras de perros sobre la fachada antes de pasar a las salas dedicadas a la prensa."
     },
     "en": {
       "intro": "The House of the Dogs connects the history of printing with a distinctive building on Paseo Alcalde.",
       "story": "Find the dog figures above the facade before heading to the galleries devoted to the press.",
       "tip": "Find the dog figures above the facade before heading to the galleries devoted to the press.",
       "kind": "Cultural venue",
-      "hours": "Mon: Closed · Tue–Sat: 10:00 – 17:30 · Sun: Closed",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
-      "manager": "",
+      "hours": "Tuesday to Sunday, 10:00–18:00.",
+      "cost": "General admission: MXN 20. Students and teachers with ID and INAPAM holders: MXN 10. Free on Sunday.",
+      "manager": "Guadalajara City Council",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Paseo Fray Antonio Alcalde 225, Centro.",
@@ -945,9 +1150,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Follow Paseo Alcalde north from the cathedral and look for the sculptures at No. 225 that give the house its name.",
+      "features": "The site is associated with Nueva Galicia’s first printing press and the insurgent newspaper El Despertador Americano. Inside, see how printing tools explain the journey from text to page.",
+      "photoSpot": "From Paseo Alcalde, tilt the frame up to include the dog sculptures above the cornice.",
+      "visitNote": "Find the dog figures above the facade before heading to the galleries devoted to the press."
     },
-    "rating": null
+    "rating": null,
+    "next": "santa-monica",
+    "managementSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024"
   },
   {
     "slug": "museo-ciudad",
@@ -985,7 +1196,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Toma la Línea 2 de San Juan de Dios hacia Juárez o camina por el centro; sitúa la entrada sobre Calle Independencia."
+      "transit": "Toma la Línea 2 de San Juan de Dios hacia Juárez o camina por el centro; sitúa la entrada sobre Calle Independencia.",
+      "approach": "Localiza el acceso por Calle Independencia y entra al patio antes de elegir las salas en planta baja.",
+      "features": "Abierto como museo en 1992, ocupa parte del antiguo convento de las Capuchinas. Recorre sus salas históricas leyendo cómo cambiaron las calles y las formas de habitar Guadalajara.",
+      "photoSpot": "Si el museo permite fotografiar el patio, enmarca los corredores desde una esquina para mostrar su profundidad.",
+      "visitNote": "Dedica la primera parte a las salas de planta baja y reserva el patio para una pausa entre exhibiciones."
     },
     "en": {
       "intro": "The City Museum occupies part of a former Capuchin convent and traces Guadalajara’s urban development.",
@@ -1002,9 +1217,23 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "Take Line 2 from San Juan de Dios toward Juárez or walk through downtown; look for the entrance on Calle Independencia."
+      "transit": "Take Line 2 from San Juan de Dios toward Juárez or walk through downtown; look for the entrance on Calle Independencia.",
+      "approach": "Find the entrance on Calle Independencia and enter the courtyard before choosing ground-floor galleries.",
+      "features": "Opened as a museum in 1992, it occupies part of the former Capuchin convent. In the history galleries, trace how Guadalajara’s streets and ways of living changed.",
+      "photoSpot": "If courtyard photography is allowed, frame the corridors from a corner to show their depth.",
+      "visitNote": "Start in the ground-floor galleries and save the courtyard for a pause between exhibits."
     },
-    "rating": null
+    "rating": null,
+    "next": "santa-monica",
+    "managementSource": "https://guadalajara.gob.mx/",
+    "detailPhoto": {
+      "file": "museo-ciudad-detalle.webp",
+      "width": 900,
+      "height": 568,
+      "es": "Arquerías del patio del Museo de la Ciudad",
+      "en": "Courtyard arcades at the City Museum",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/museo-de-la-ciudad-de-guadalajara"
+    }
   },
   {
     "slug": "panteon-belen",
@@ -1039,7 +1268,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Llega por Calle Belén y ubica el acceso del recorrido del museo, junto al antiguo conjunto hospitalario.",
+      "features": "El panteón del siglo XIX permite comparar mausoleos y criptas. Mira los cambios de material, escala y ornamentación entre monumentos sin tocar las piezas ni salir del recorrido.",
+      "photoSpot": "Pregunta al guía dónde puedes fotografiar y usa el eje de un sendero para mostrar varias siluetas de mausoleos.",
+      "visitNote": "Consulta las modalidades de recorrido antes de salir y sigue las indicaciones del guía entre las tumbas."
     },
     "en": {
       "intro": "The mausoleums at Panteón de Belén show Guadalajara’s nineteenth-century funerary architecture.",
@@ -1056,9 +1289,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Approach along Calle Belén and find the museum tour entrance near the old hospital complex.",
+      "features": "The nineteenth-century cemetery offers a comparison of mausoleums and crypts. Look for differences in material, scale and ornament without touching the structures or leaving the route.",
+      "photoSpot": "Ask the guide where photography is allowed and use the line of a path to capture several mausoleum silhouettes.",
+      "visitNote": "Check tour options before leaving and follow the guide’s directions among the tombs."
     },
-    "rating": null
+    "rating": null,
+    "next": "santuario-guadalupe",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "santuario-guadalupe",
@@ -1078,7 +1317,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/santuario-de-nuestra-senora-de-guadalupe"
+      "https://tequiero.guadalajara.gob.mx/lugares/santuario-de-nuestra-senora-de-guadalupe",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "El Santuario de Guadalupe es un hito del barrio ligado a Fray Antonio Alcalde.",
@@ -1087,7 +1327,7 @@
       "kind": "Templo en uso",
       "hours": "Organiza la visita interior en torno a los horarios de culto.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Paseo Alcalde y Calle Manuel Acuña, El Santuario.",
@@ -1095,7 +1335,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Sigue Paseo Alcalde hacia Manuel Acuña y entra a la explanada antes de acercarte a la puerta.",
+      "features": "Fray Antonio Alcalde impulsó la construcción del templo entre 1777 y 1781. La fachada barroca y los altares neoclásicos del interior muestran dos etapas del gusto religioso.",
+      "photoSpot": "Desde la explanada, centra la fachada entre los bordes de la plaza. Si buscas un detalle, encuadra la cantera desde un costado.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The Guadalupe sanctuary is a landmark in the neighborhood associated with Fray Antonio Alcalde.",
@@ -1104,7 +1348,7 @@
       "kind": "Active place of worship",
       "hours": "Plan an interior visit around service times.",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Paseo Alcalde y Calle Manuel Acuña, El Santuario.",
@@ -1112,9 +1356,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "Follow Paseo Alcalde toward Manuel Acuña and enter the forecourt before approaching the door.",
+      "features": "Friar Antonio Alcalde promoted construction between 1777 and 1781. The Baroque facade and Neoclassical altars inside show two stages in religious design.",
+      "photoSpot": "From the forecourt, center the facade between the edges of the square. For a detail, frame the stonework from one side.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "panteon-belen",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "parque-morelos",
@@ -1149,7 +1399,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde el mercado, sigue Calzada Independencia Norte y usa los cruces señalizados para llegar a los senderos.",
+      "features": "El parque conserva la memoria de una alameda junto al antiguo río San Juan de Dios. Observa cómo la sombra y los senderos interiores cambian la relación con la avenida actual.",
+      "photoSpot": "Desde un sendero interior, usa la arboleda para enmarcar la perspectiva del paseo sin acercarte al tránsito de la Calzada.",
+      "visitNote": "Elige los senderos interiores y utiliza los cruces señalizados al salir hacia la Calzada."
     },
     "en": {
       "intro": "Parque Morelos offers a tree-lined walk north of San Juan de Dios between the market and El Retiro.",
@@ -1166,9 +1420,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From the market, follow Calzada Independencia Norte and use marked crossings to reach the park paths.",
+      "features": "The park recalls a former tree-lined promenade by the San Juan de Dios River. Notice how shade and interior paths change your relationship to today’s avenue.",
+      "photoSpot": "From an interior path, use the trees to frame the promenade without approaching traffic on the Calzada.",
+      "visitNote": "Choose the interior paths and use marked crossings when heading back to the Calzada."
     },
-    "rating": null
+    "rating": null,
+    "next": "plaza-tapatia",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "expiatorio",
@@ -1188,7 +1448,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/expiatorio-del-santisimo-sacramento"
+      "https://tequiero.guadalajara.gob.mx/lugares/expiatorio-del-santisimo-sacramento",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "El Expiatorio destaca por su fachada neogótica, sus arcos apuntados y los vitrales.",
@@ -1197,7 +1458,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes–Miércoles: 06:00 – 17:00 · Jueves: 06:00 – 05:00 · Viernes–Sábado: 06:00 – 17:00 · Domingo: Cerrado",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle Manuel López Cotilla 935, Americana.",
@@ -1205,7 +1466,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Toma Línea 2 hasta Juárez y sigue a pie hacia la plaza del Expiatorio."
+      "transit": "Toma Línea 2 hasta Juárez y sigue a pie hacia la plaza del Expiatorio.",
+      "approach": "Sal de la estación Juárez hacia Avenida Juárez y continúa a pie hacia la plaza del Expiatorio.",
+      "features": "La obra neogótica de Adamo Boari comenzó en 1897. Sigue con la mirada los arcos apuntados desde las puertas hasta la torre y observa cómo cambia la luz al pasar por los vitrales.",
+      "photoSpot": "Desde el borde opuesto de la plaza, usa un encuadre vertical para la torre. Acércate al final para fotografiar los detalles de las portadas.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The Expiatorio stands out for its Gothic Revival facade, pointed arches and stained glass.",
@@ -1214,7 +1479,7 @@
       "kind": "Active place of worship",
       "hours": "Mon–Wed: 06:00 – 17:00 · Thu: 06:00 – 05:00 · Fri–Sat: 06:00 – 17:00 · Sun: Closed",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle Manuel López Cotilla 935, Americana.",
@@ -1222,9 +1487,23 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 to Juárez and continue on foot to the Expiatorio square."
+      "transit": "Take Line 2 to Juárez and continue on foot to the Expiatorio square.",
+      "approach": "Leave Juárez station toward Avenida Juárez and continue on foot to the Expiatorio square.",
+      "features": "Work on Adamo Boari’s Gothic Revival design began in 1897. Follow the pointed arches from the doors up to the tower and see how the stained glass changes the light inside.",
+      "photoSpot": "Use a vertical frame from the opposite edge of the square for the tower. Move closer afterward for doorway details.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "musa",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "detailPhoto": {
+      "file": "expiatorio-detalle.webp",
+      "width": 900,
+      "height": 600,
+      "es": "Bóvedas y vitrales del Expiatorio",
+      "en": "Vaults and stained glass at the Expiatorio",
+      "source": "https://tequiero.guadalajara.gob.mx/lugares/expiatorio-del-santisimo-sacramento"
+    }
   },
   {
     "slug": "musa",
@@ -1259,7 +1538,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Desde la estación Juárez, continúa hacia el poniente por Avenida Juárez hasta el acceso del museo.",
+      "features": "En el Paraninfo hay dos obras de Orozco: una ocupa la cúpula y la otra el estrado. Mira ambas desde posiciones distintas para entender cómo aprovechan el espacio.",
+      "photoSpot": "Desde la acera, encuadra el volumen del edificio universitario; pregunta en sala por las reglas de fotografía de cada exposición.",
+      "visitNote": "Organiza la visita alrededor del acceso al Paraninfo y continúa con las exposiciones del día."
     },
     "en": {
       "intro": "MUSA combines art exhibitions with Orozco’s murals in the university auditorium.",
@@ -1276,9 +1559,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "From Juárez station, head west along Avenida Juárez to the museum entrance.",
+      "features": "The Paraninfo has two works by Orozco, one in the dome and the other at the dais. View them from different positions to see how each uses the space.",
+      "photoSpot": "From the sidewalk, frame the university building as a whole. Ask inside about photography rules for each exhibition.",
+      "visitNote": "Plan the visit around access to the Paraninfo, then continue with the current exhibitions."
     },
-    "rating": null
+    "rating": null,
+    "next": "expiatorio",
+    "managementSource": "https://www.musaudg.mx/"
   },
   {
     "slug": "parque-revolucion",
@@ -1313,7 +1602,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Sal a la superficie en Juárez y ubica los dos sectores del parque separados por el corredor vial.",
+      "features": "El parque de los hermanos Barragán se inauguró en 1935 en terrenos de la antigua Penitenciaría de Escobedo. Busca el mobiliario rojo y compara las perspectivas de ambos sectores.",
+      "photoSpot": "Fotografía el mobiliario con una toma baja desde el sendero y cruza únicamente por los pasos señalizados.",
+      "visitNote": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo."
     },
     "en": {
       "intro": "Parque Revolución, known as Parque Rojo, links the Juárez corridor with the edge of Americana.",
@@ -1330,9 +1623,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "Come up at Juárez station and locate the two halves of the park across the road corridor.",
+      "features": "The Barragán brothers’ park opened in 1935 on the former Escobedo penitentiary site. Look for the red street furniture and compare the views from both halves.",
+      "photoSpot": "Photograph the red furniture from a low angle on the path and cross only at marked crossings.",
+      "visitNote": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture."
     },
-    "rating": null
+    "rating": null,
+    "next": "expiatorio",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "nueve-esquinas",
@@ -1367,7 +1666,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde el Jardín de San Francisco, sigue hacia el sur por el centro hasta el cruce de Colón y Leandro Valle.",
+      "features": "La plaza creció como cruce comercial. Observa cómo se abren las calles alrededor de la fuente y cómo los locales ocupan esquinas de ángulos distintos.",
+      "photoSpot": "Desde junto a la fuente, gira hasta que entren dos calles en el mismo encuadre para mostrar la forma del cruce.",
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
     },
     "en": {
       "intro": "Plaza de las Nueve Esquinas retains the character of a traditional crossroads south of the historic center.",
@@ -1384,9 +1687,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Jardín de San Francisco, head south through downtown to Colón and Leandro Valle.",
+      "features": "The square grew as a commercial crossroads. See how streets fan out around the fountain and how storefronts occupy corners at different angles.",
+      "photoSpot": "Stand near the fountain and turn until two streets fit in the same frame, showing the shape of the crossroads.",
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "san-francisco",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "mercado-corona",
@@ -1421,7 +1730,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Plaza Guadalajara, camina hacia Miguel Hidalgo y Costilla y elige un acceso del Mercado Corona en esa avenida.",
+      "features": "El mercado mantiene el comercio de abasto y la comida preparada en el corazón del centro. Recorre los pasillos antes de sentarte para distinguir el ritmo de compra del de las cocinas.",
+      "photoSpot": "Fotografía la fachada desde la acera. Dentro, pide permiso antes de encuadrar un puesto o a las personas que lo atienden.",
+      "visitNote": "Recorre un nivel antes de elegir un puesto y acuerda el precio con el vendedor al comprar."
     },
     "en": {
       "intro": "Mercado Corona serves as a working everyday market a few streets from the cathedral.",
@@ -1438,9 +1751,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Plaza Guadalajara, walk toward Miguel Hidalgo y Costilla and choose an entrance on that avenue.",
+      "features": "The market keeps everyday shopping and prepared food in the heart of downtown. Walk the aisles before sitting down to see how the shops and kitchens use the building differently.",
+      "photoSpot": "Photograph the facade from the sidewalk. Indoors, ask before photographing a stall or the people who run it.",
+      "visitNote": "Walk one level before choosing a stall and confirm the price with the vendor when buying."
     },
-    "rating": null
+    "rating": null,
+    "next": "plaza-guadalajara",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "parque-alcalde",
@@ -1475,7 +1794,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Usa Línea 3 hasta La Normal y traza el tramo a pie hasta el acceso de Calle Jesús García."
+      "transit": "Usa Línea 3 hasta La Normal y traza el tramo a pie hasta el acceso de Calle Jesús García.",
+      "approach": "Desde La Normal, camina al acceso de Jesús García y elige el sendero junto al lago.",
+      "features": "El parque se planeó a mediados del siglo XX para dar espacio al recreo familiar. La orilla del lago ofrece un recorrido más fácil de orientar que los caminos que se abren hacia otras áreas.",
+      "photoSpot": "Busca un encuadre desde el sendero que incluya agua y árboles de la orilla opuesta; mantén distancia del borde.",
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
     },
     "en": {
       "intro": "Parque Alcalde’s lake and pathways make for a family outing north of downtown.",
@@ -1492,9 +1815,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "Take Line 3 to La Normal and plan the walk to the Calle Jesús García entrance."
+      "transit": "Take Line 3 to La Normal and plan the walk to the Calle Jesús García entrance.",
+      "approach": "From La Normal, walk to the Jesús García entrance and choose the path by the lake.",
+      "features": "The park was planned in the mid-twentieth century for family recreation. Following the lakeshore makes it easier to stay oriented than taking the paths branching toward other areas.",
+      "photoSpot": "From the path, frame the water and the trees on the opposite bank. Keep back from the edge.",
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
     },
-    "rating": null
+    "rating": null,
+    "next": "santuario-guadalupe",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "glorieta-minerva",
@@ -1511,7 +1840,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/glorieta-de-la-minerva"
+      "https://tequiero.guadalajara.gob.mx/lugares/glorieta-de-la-minerva",
+      "https://guadalajara.gob.mx/"
     ],
     "es": {
       "intro": "La estatua de Minerva se alza sobre una fuente en el cruce de Vallarta y López Mateos.",
@@ -1520,7 +1850,7 @@
       "kind": "Monumento urbano",
       "hours": "Visita de día desde las aceras exteriores.",
       "cost": "Vista desde la vía pública, sin boleto.",
-      "manager": "",
+      "manager": "Gobierno de Guadalajara, para el espacio público y su entorno",
       "photo": "Contempla la glorieta desde la acera exterior y utiliza el zoom para ver la escultura entre el tránsito.",
       "route": [
         "Empieza en Av. Vallarta y Av. Adolfo López Mateos, Guadalajara.",
@@ -1528,7 +1858,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Desciende del transporte en el corredor Vallarta y elige una acera exterior con vista al monumento.",
+      "features": "Inaugurada en 1956, la figura de Minerva combina casco, lanza y escudo en una composición que funciona como hito urbano a escala de avenida.",
+      "photoSpot": "Usa el zoom desde la acera exterior para captar los atributos de la figura sin cruzar los carriles de la glorieta.",
+      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida."
     },
     "en": {
       "intro": "The Minerva statue rises over a fountain where Vallarta and López Mateos meet.",
@@ -1537,7 +1871,7 @@
       "kind": "City landmark",
       "hours": "Visit in daylight from the surrounding sidewalks.",
       "cost": "View from the public street with no ticket.",
-      "manager": "",
+      "manager": "City of Guadalajara, for the public space and its surroundings",
       "photo": "View the roundabout from the outer sidewalk and use zoom to see the sculpture across the traffic.",
       "route": [
         "Start at Av. Vallarta y Av. Adolfo López Mateos, Guadalajara.",
@@ -1545,9 +1879,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "Get off along the Vallarta corridor and choose an outer sidewalk with a view of the monument.",
+      "features": "Unveiled in 1956, the figure of Minerva combines helmet, spear and shield in a composition designed to read at avenue scale.",
+      "photoSpot": "Use zoom from the outer sidewalk to capture the statue’s attributes without crossing the roundabout lanes.",
+      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes."
     },
-    "rating": null
+    "rating": null,
+    "next": "arcos",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "arcos",
@@ -1567,7 +1907,9 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/arcos-de-guadalajara"
+      "https://tequiero.guadalajara.gob.mx/lugares/arcos-de-guadalajara",
+      "https://guadalajara.gob.mx/",
+      "https://transparencia.guadalajara.gob.mx/sites/default/files/anexodependencias.pdf#page=45"
     ],
     "es": {
       "intro": "Los Arcos marcan el antiguo acceso poniente por avenida Vallarta.",
@@ -1576,7 +1918,7 @@
       "kind": "Monumento urbano",
       "hours": "Visita de día desde las aceras exteriores.",
       "cost": "Vista desde la vía pública, sin boleto.",
-      "manager": "",
+      "manager": "Gobierno de Guadalajara, para el espacio público y su entorno",
       "photo": "Busca una vista frontal desde la acera y recorre el lateral sin detenerte en el carril de circulación.",
       "route": [
         "Empieza en Av. Vallarta, cerca de la Glorieta Minerva.",
@@ -1584,7 +1926,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Desde las aceras exteriores de la Minerva, sigue Avenida Vallarta por el corredor peatonal hasta los Arcos.",
+      "features": "Aurelio Aceves proyectó este acceso monumental, inaugurado en 1942. Busca los azulejos y el escudo municipal para distinguir la decoración de cerca tras ver la simetría del conjunto.",
+      "photoSpot": "Encuadra los dos vanos desde una acera de Vallarta. Para leer los azulejos, cambia a un encuadre cerrado desde el lateral.",
+      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida."
     },
     "en": {
       "intro": "The Arches mark the former western entrance along Avenida Vallarta.",
@@ -1593,7 +1939,7 @@
       "kind": "City landmark",
       "hours": "Visit in daylight from the surrounding sidewalks.",
       "cost": "View from the public street with no ticket.",
-      "manager": "",
+      "manager": "City of Guadalajara, for the public space and its surroundings",
       "photo": "Find a front view from the sidewalk and walk along the side without stopping in the traffic lane.",
       "route": [
         "Start at Av. Vallarta, cerca de la Glorieta Minerva.",
@@ -1601,9 +1947,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "From the outer sidewalks at Minerva, follow Avenida Vallarta on foot to the Arches.",
+      "features": "Aurelio Aceves designed this monumental gateway, inaugurated in 1942. After taking in the symmetry, look for the tiles and municipal coat of arms.",
+      "photoSpot": "Frame both openings from a Vallarta sidewalk. Switch to a close side view to pick out the tiles.",
+      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes."
     },
-    "rating": null
+    "rating": null,
+    "next": "glorieta-minerva",
+    "managementSource": "https://transparencia.guadalajara.gob.mx/sites/default/files/anexodependencias.pdf#page=45"
   },
   {
     "slug": "colomos",
@@ -1638,7 +1990,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Usa el acceso de El Chaco y revisa el plano del bosque para elegir el ramal hacia el Jardín Japonés.",
+      "features": "El Castillo recuerda el papel del lugar en la administración del agua. Compáralo con la escala íntima de los senderos y estanques del Jardín Japonés.",
+      "photoSpot": "Desde un sendero autorizado, incorpora la orilla y el reflejo del jardín en el mismo encuadre; deja espacio para que otros pasen.",
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
     },
     "en": {
       "intro": "Los Colomos combines wooded trails with a visit to the Japanese garden.",
@@ -1655,9 +2011,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "Use the El Chaco entrance and check the park map for the trail toward the Japanese Garden.",
+      "features": "The Castillo recalls the site’s role in water administration. Compare its proportions with the intimate paths and ponds of the Japanese Garden.",
+      "photoSpot": "From an authorized path, include the bank and the garden’s reflection in one frame. Leave room for others to pass.",
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
     },
-    "rating": null
+    "rating": null,
+    "next": null,
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "parque-mirador",
@@ -1695,7 +2057,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa."
+      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
+      "approach": "Viaja hacia el extremo norte de Calzada Independencia y entra al parque urbano por el acceso indicado en el mapa.",
+      "features": "La barranca permite leer la diferencia entre la meseta urbana y el valle excavado por el río. Alterna puntos de vista desde los balcones públicos para entender la profundidad del paisaje.",
+      "photoSpot": "Fotografía desde detrás del barandal e incluye una ladera cercana delante del valle para mostrar la profundidad.",
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
     },
     "en": {
       "intro": "The park overlooks Huentitán Canyon from the northern end of Calzada Independencia.",
@@ -1712,9 +2078,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map."
+      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
+      "approach": "Travel to the north end of Calzada Independencia and enter the city park at the entrance shown on the map.",
+      "features": "The canyon reveals the contrast between the urban plateau and the river-cut valley. Compare views from the public terraces to get a sense of the landscape’s depth.",
+      "photoSpot": "Photograph from behind the railing and include a near hillside in front of the valley to show depth.",
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
     },
-    "rating": null
+    "rating": null,
+    "next": "zoologico",
+    "managementSource": "https://guadalajara.gob.mx/"
   },
   {
     "slug": "zoologico",
@@ -1749,7 +2121,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa."
+      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
+      "approach": "Llega al acceso del zoológico en Paseo del Zoológico y consulta el plano antes de bajar hacia los recintos.",
+      "features": "La ubicación junto a la barranca da pendiente al recorrido. Agrupa los hábitats por sector y compara cómo el trazado y las barreras ordenan la observación desde cada sendero.",
+      "photoSpot": "Desde los puntos habilitados, usa zoom para fotografiar animales y evita flash y golpes en los cristales.",
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
     },
     "en": {
       "intro": "Guadalajara Zoo occupies an extensive site beside Huentitán Canyon.",
@@ -1766,14 +2142,20 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map."
+      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
+      "approach": "Find the zoo entrance on Paseo del Zoológico and consult the map before heading down to the exhibits.",
+      "features": "The canyon-side location gives the zoo a sloping layout. Group habitats by area and notice how paths and barriers shape the view from each route.",
+      "photoSpot": "Use zoom from designated viewing points and avoid flash or tapping on the glass.",
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
     },
     "rating": {
       "value": 4.7,
       "count": 68502,
       "month": "2026-11",
       "source": "https://dotryvisit.com/guadalajara/p/zoologico-guadalajara-sqsu"
-    }
+    },
+    "next": "selva-magica",
+    "managementSource": "https://www.zooguadalajara.com.mx/"
   },
   {
     "slug": "selva-magica",
@@ -1811,7 +2193,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa."
+      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
+      "approach": "Ve a la entrada de Selva Mágica sobre Paseo del Zoológico y comprueba qué atracciones incluye el pase de tu grupo.",
+      "features": "El parque abrió en la década de 1980. Su organización alterna atracciones altas, visibles desde los corredores, con juegos de menor escala; elige el circuito a partir de la estatura y ritmo del grupo.",
+      "photoSpot": "Encuadra las estructuras elevadas desde una zona de espera o desde el paseo. Guarda el equipo en las atracciones cuando te lo indique el operador.",
+      "visitNote": "Antes de elegir un pase, compara las restricciones de estatura con las atracciones que interesan al grupo."
     },
     "en": {
       "intro": "Selva Mágica is an amusement park with its own entrance next to the zoo.",
@@ -1828,9 +2214,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map."
+      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
+      "approach": "Go to the Selva Mágica entrance on Paseo del Zoológico and check which rides your group’s pass includes.",
+      "features": "The park opened in the 1980s. High rides visible from the paths alternate with smaller-scale attractions. Plan the circuit around your group’s height requirements and pace.",
+      "photoSpot": "Frame elevated structures from a waiting area or walkway. Stow your equipment on rides whenever staff ask you to.",
+      "visitNote": "Before choosing a pass, compare height restrictions with the rides your group wants to try."
     },
-    "rating": null
+    "rating": null,
+    "next": "zoologico",
+    "managementSource": "https://www.selvamagica.com.mx/"
   },
   {
     "slug": "basilica-zapopan",
@@ -1856,7 +2248,7 @@
       "kind": "Templo en uso",
       "hours": "Organiza la visita interior en torno a los horarios de culto.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Comunidad franciscana de la Basílica de Zapopan",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle Eva Briseño 152, Centro.",
@@ -1864,7 +2256,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "El centro de Zapopan funciona como base si quieres recorrer el atrio, los andadores y el museo sin volver a Guadalajara entre paradas.",
-      "transit": "Desde el mercado, enlaza con la Línea 3 en Guadalajara Centro hacia Zapopan Centro y continúa a pie hacia el recinto."
+      "transit": "Desde el mercado, enlaza con la Línea 3 en Guadalajara Centro hacia Zapopan Centro y continúa a pie hacia el recinto.",
+      "approach": "Desde Zapopan Centro, sigue el andador 20 de Noviembre hasta el atrio de la Basílica.",
+      "features": "El santuario franciscano comenzó a levantarse en el siglo XVII. Recorre los bordes del atrio para apreciar cómo el espacio recibe a los fieles de la Romería y conduce a la portada.",
+      "photoSpot": "Desde el borde del atrio, encuadra la fachada con espacio para mostrar la explanada y deja libre el paso al templo.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "The Basilica of Zapopan houses the Marian image at the center of the annual Romería pilgrimage.",
@@ -1873,7 +2269,7 @@
       "kind": "Active place of worship",
       "hours": "Plan an interior visit around service times.",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Franciscan community of the Basilica of Zapopan",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle Eva Briseño 152, Centro.",
@@ -1881,9 +2277,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Central Zapopan is a good base for the forecourt, pedestrian streets and museum without returning to Guadalajara between stops.",
-      "transit": "From the market, connect with Line 3 at Guadalajara Centro toward Zapopan Centro and continue on foot to the venue."
+      "transit": "From the market, connect with Line 3 at Guadalajara Centro toward Zapopan Centro and continue on foot to the venue.",
+      "approach": "From Zapopan Centro, follow the 20 de Noviembre pedestrian street to the basilica’s forecourt.",
+      "features": "Construction of the Franciscan sanctuary began in the seventeenth century. Walk along the edges of the forecourt to see how it gathers Romería pilgrims and leads them to the entrance.",
+      "photoSpot": "From the edge of the forecourt, leave enough room in the frame to show the open space and keep the entrance route clear.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "museo-zapopan",
+    "managementSource": "https://tequiero.guadalajara.gob.mx/lugares/la-basilica-de-nuestra-senora-de-zapopan"
   },
   {
     "slug": "museo-zapopan",
@@ -1918,7 +2320,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "El centro de Zapopan funciona como base si quieres recorrer el atrio, los andadores y el museo sin volver a Guadalajara entre paradas.",
-      "transit": "Desde el mercado, enlaza con la Línea 3 en Guadalajara Centro hacia Zapopan Centro y continúa a pie hacia el recinto."
+      "transit": "Desde el mercado, enlaza con la Línea 3 en Guadalajara Centro hacia Zapopan Centro y continúa a pie hacia el recinto.",
+      "approach": "Desde el atrio de la Basílica, vuelve al andador 20 de Noviembre y busca el acceso del MAZ antes de continuar hacia la estación.",
+      "features": "El museo municipal abrió en 2002 con un edificio de María Emilia Orendáin y Enrique Toussaint. Compara su volumen contemporáneo con los edificios históricos del andador y deja tiempo para leer las cédulas de sala.",
+      "photoSpot": "Desde el andador, un encuadre oblicuo muestra los volúmenes del museo. Consulta en recepción las reglas de foto de la muestra vigente.",
+      "visitNote": "Consulta qué salas están abiertas y presta atención a los textos de sala para entrar en cada propuesta."
     },
     "en": {
       "intro": "MAZ presents contemporary art a short walk from the Basilica of Zapopan.",
@@ -1935,9 +2341,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Central Zapopan is a good base for the forecourt, pedestrian streets and museum without returning to Guadalajara between stops.",
-      "transit": "From the market, connect with Line 3 at Guadalajara Centro toward Zapopan Centro and continue on foot to the venue."
+      "transit": "From the market, connect with Line 3 at Guadalajara Centro toward Zapopan Centro and continue on foot to the venue.",
+      "approach": "From the basilica forecourt, return to the 20 de Noviembre walkway and find MAZ before continuing toward the station.",
+      "features": "The municipal museum opened in 2002 in a building by María Emilia Orendáin and Enrique Toussaint. Compare its contemporary volume with the historic buildings along the walkway and allow time for the gallery labels.",
+      "photoSpot": "From the walkway, an angled shot shows the museum’s volumes. Ask reception about photography rules for the current exhibition.",
+      "visitNote": "Check which galleries are open and read the wall texts for context on each exhibition."
     },
-    "rating": null
+    "rating": null,
+    "next": "basilica-zapopan",
+    "managementSource": "https://www.zapopan.gob.mx/"
   },
   {
     "slug": "estadio-jalisco",
@@ -1972,7 +2384,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa."
+      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
+      "approach": "Desde Calzada Independencia, traza el último tramo por el barrio hasta la puerta indicada en el boleto.",
+      "features": "Inaugurado en 1960, el recinto nació para responder a la demanda de los clásicos tapatíos y recibió partidos mundialistas. Desde la grada, observa cómo los anillos rodean el campo y ubica tu salida antes del final.",
+      "photoSpot": "Para una toma amplia, fotografía desde tu localidad antes del inicio si lo permiten las reglas del evento. Mantén libres los pasillos de grada.",
+      "visitNote": "En día de partido, identifica la puerta de tu boleto antes de llegar a las calles que rodean el estadio."
     },
     "en": {
       "intro": "Estadio Jalisco is a historic football venue in Guadalajara and hosted World Cup matches.",
@@ -1989,9 +2405,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map."
+      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
+      "approach": "From Calzada Independencia, plan the last stretch through the neighborhood to the gate named on your ticket.",
+      "features": "Opened in 1960, the venue was built to meet demand for Guadalajara derbies and went on to host World Cup matches. From your seat, look at how the tiers wrap around the pitch and locate your exit before the end.",
+      "photoSpot": "For a wide shot, photograph from your seat before kickoff if event rules allow it. Keep the seating aisles clear.",
+      "visitNote": "On match day, identify the gate printed on your ticket before reaching the streets around the stadium."
     },
-    "rating": null
+    "rating": null,
+    "next": null,
+    "managementSource": "https://estadiojalisco.com.mx/"
   },
   {
     "slug": "san-felipe",
@@ -2008,7 +2430,8 @@
       "label": "Turismo Guadalajara"
     },
     "sources": [
-      "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-felipe-neri"
+      "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-felipe-neri",
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
     ],
     "es": {
       "intro": "El templo de San Felipe Neri aporta una portada barroca al corredor religioso del centro.",
@@ -2017,7 +2440,7 @@
       "kind": "Templo en uso",
       "hours": "Lunes: 10:00–14:00, 16:00–18:00 · Martes: 16:00–18:00, 22:00–24:00 · Miércoles: 0:00–14:00 · Jueves–Viernes: 10:00–14:00, 16:00–18:00 · Sábado: 10:00–14:00, 16:00–19:00 · Domingo: 10:00–14:00, 16:00–18:00",
       "cost": "El recorrido exterior se hace desde la vía pública.",
-      "manager": "",
+      "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
         "Empieza en Calle San Felipe y Calle Pino Suárez, Centro.",
@@ -2025,7 +2448,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde Paseo Alcalde, camina por Calle San Felipe hacia Pino Suárez y detente frente a la portada.",
+      "features": "El templo del siglo XVIII nació con la Congregación del Oratorio. Su planta de cruz latina contrasta con una portada de apariencia retablística: mira cómo se superponen las figuras en el frente.",
+      "photoSpot": "Fotografía desde la acera de enfrente para enmarcar torre y portada, y haz un segundo encuadre de las tallas de cantera.",
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
     },
     "en": {
       "intro": "San Felipe Neri adds a Baroque doorway to downtown Guadalajara’s religious architecture.",
@@ -2034,7 +2461,7 @@
       "kind": "Active place of worship",
       "hours": "Mon: 10:00–14:00, 16:00–18:00 · Tue: 16:00–18:00, 22:00–24:00 · Wed: 0:00–14:00 · Thu–Fri: 10:00–14:00, 16:00–18:00 · Sat: 10:00–14:00, 16:00–19:00 · Sun: 10:00–14:00, 16:00–18:00",
       "cost": "View the exterior from the public street.",
-      "manager": "",
+      "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
         "Start at Calle San Felipe y Calle Pino Suárez, Centro.",
@@ -2042,9 +2469,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From Paseo Alcalde, walk along Calle San Felipe toward Pino Suárez and stop opposite the facade.",
+      "features": "The eighteenth-century church originated with the Congregation of the Oratory. Its Latin-cross plan contrasts with an altarpiece-like facade. Look at how figures are stacked on the front.",
+      "photoSpot": "Photograph from the opposite sidewalk to frame the tower and doorway, then take a closer view of the stone carvings.",
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
     },
-    "rating": null
+    "rating": null,
+    "next": "santa-monica",
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
   },
   {
     "slug": "biblioteca-iberoamericana",
@@ -2079,7 +2512,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
-      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3)."
+      "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
+      "approach": "Desde la Catedral, sigue hacia Calle Pedro Moreno y busca la portada en la esquina con Colón.",
+      "features": "La historia del edificio se relaciona con la Real Universidad, inaugurada en 1792. La biblioteca abrió en 1991: compara la portada histórica con la función actual de las salas de lectura.",
+      "photoSpot": "Desde la esquina opuesta, encuadra la portada de cantera. Dentro, prioriza el silencio y sigue las reglas de fotografía de la biblioteca.",
+      "visitNote": "Comienza por la fachada y consulta las normas de acceso si quieres usar las salas de lectura."
     },
     "en": {
       "intro": "The Ibero-American Library uses the historic Santo Tomás building for its collections and reading rooms.",
@@ -2096,9 +2533,15 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
-      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point."
+      "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
+      "approach": "From the cathedral, head toward Calle Pedro Moreno and find the entrance at the corner with Colón.",
+      "features": "The building is linked to the Royal University, inaugurated in 1792. The library opened in 1991. Compare the historic entrance with the present use of the reading rooms.",
+      "photoSpot": "From the opposite corner, frame the stone entrance. Inside, keep noise down and follow the library’s photography rules.",
+      "visitNote": "Start with the facade and check access rules if you want to use the reading rooms."
     },
-    "rating": null
+    "rating": null,
+    "next": "nueve-esquinas",
+    "managementSource": "https://www.udg.mx/"
   },
   {
     "slug": "museo-raul",
@@ -2133,7 +2576,11 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Americana es una base para combinar el poniente y el centro en visitas separadas.",
-      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada."
+      "transit": "Sal de San Juan de Dios hacia Juárez en la Línea 2 si la parada está sobre el corredor Juárez. Para las visitas más al poniente, enlaza desde allí con transporte de superficie hasta la entrada.",
+      "approach": "Dirígete al barrio de la Moderna y ubica el acceso de Avenida Mariano Otero antes de combinar el museo con Americana.",
+      "features": "El MURA abrió en 2003 y conserva obra de Raúl Anguiano junto con la Colección Ciudad Guadalajara. Empieza por identificar qué parte del acervo está expuesta y compara las técnicas presentes en la muestra.",
+      "photoSpot": "Toma la fachada desde la acera de Mariano Otero. Dentro, pregunta qué piezas o instalaciones de la exposición pueden fotografiarse.",
+      "visitNote": "Consulta la exposición en curso y dedica tiempo a comparar las obras y sus cédulas en cada sala."
     },
     "en": {
       "intro": "MURA presents visual arts exhibitions in the Moderna neighborhood.",
@@ -2150,8 +2597,14 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "Americana is a base for separate trips to western Guadalajara and downtown.",
-      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance."
+      "transit": "Take Line 2 from San Juan de Dios to Juárez for stops along the Juárez corridor. For places farther west, connect there to surface transport to the entrance.",
+      "approach": "Head to the Moderna neighborhood and locate the Avenida Mariano Otero entrance before pairing the museum with Americana.",
+      "features": "MURA opened in 2003 and holds work by Raúl Anguiano alongside the Ciudad Guadalajara collection. Start by identifying which part of the collection is on view and compare the techniques shown.",
+      "photoSpot": "Photograph the facade from the Mariano Otero sidewalk. Inside, ask which works or installations may be photographed.",
+      "visitNote": "Check the current exhibition and spend time comparing the works and their labels in each gallery."
     },
-    "rating": null
+    "rating": null,
+    "next": "expiatorio",
+    "managementSource": "https://guadalajara.gob.mx/"
   }
 ]

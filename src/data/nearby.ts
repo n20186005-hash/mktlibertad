@@ -18,6 +18,10 @@ interface VisitGuide {
   features: string;
   photoSpot: string;
   visitNote: string;
+  tagline: string;
+  plan: string;
+  practical: string;
+  faq: { question: string; answer: string };
 }
 
 interface PhotoSize {
@@ -34,6 +38,12 @@ export interface Place {
   city: string;
   map: string;
   geo: { lat: number; lon: number } | null;
+  googlePlaceId?: string;
+  postalCode?: string;
+  minutes: string | null;
+  hoursSource?: string;
+  admissionsSource?: string;
+  closed?: boolean;
   photo: PhotoSize & { label: string };
   detailPhoto?: PhotoSize & { file: string; es: string; en: string };
   sources: string[];

@@ -3,10 +3,13 @@
     "slug": "cabanas",
     "name": "Museo Cabañas",
     "group": "centro",
-    "address": "Calle Cabañas 8, San Juan de Dios",
+    "address": "Calle Cabañas 8, Las Fresas",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=5197980866120828450",
-    "geo": null,
+    "geo": {
+      "lat": 20.67655749999999,
+      "lon": -103.3382462
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -17,15 +20,16 @@
       "https://tequiero.guadalajara.gob.mx/lugares/museo-cabanas",
       "https://museocabanas.jalisco.gob.mx/",
       "https://whc.unesco.org/en/list/815/",
-      "https://congresoweb.congresojal.gob.mx/bibliotecavirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20Org%C3%A1nica%20del%20Instituto%20Cultural%20Caba%C3%B1as-100323.pdf#page=1"
+      "https://congresoweb.congresojal.gob.mx/bibliotecavirtual/legislacion/Leyes/Documentos_PDF-Leyes/Ley%20Org%C3%A1nica%20del%20Instituto%20Cultural%20Caba%C3%B1as-100323.pdf#page=1",
+      "https://museocabanas.jalisco.gob.mx/actividades/"
     ],
     "es": {
       "intro": "Los murales de José Clemente Orozco ocupan la antigua capilla del Hospicio Cabañas.",
       "story": "Manuel Tolsá diseñó el antiguo hospicio para una institución de asistencia. Recorre el patio y la capilla para leer juntos el trazado neoclásico y los murales del siglo XX.",
       "tip": "Detente bajo la cúpula para observar El hombre de fuego y luego compara la escala de la capilla con los patios.",
       "kind": "Recinto cultural",
-      "hours": "Lunes: Cerrado · Martes–Domingo: 10:00 – 17:00",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Martes a domingo, 10:00–17:00. Lunes cerrado.",
+      "cost": "Tarifa general: $160 MXN. Con identificación nacional: $135 MXN. Tarifa preferencial de $110 MXN para los grupos indicados por el museo. El martes la entrada es libre.",
       "manager": "Instituto Cultural Cabañas",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -38,15 +42,22 @@
       "approach": "Cruza la explanada desde el Paseo Hospicio y entra por el acceso principal de Calle Cabañas.",
       "features": "En la capilla, compara el mural de la cúpula con las escenas de las bóvedas. Después recorre un patio para apreciar la escala del antiguo hospicio.",
       "photoSpot": "En la explanada, alinea la portada con el eje del Paseo Hospicio. En la capilla, consulta las reglas de fotografía antes de sacar la cámara.",
-      "visitNote": "Detente bajo la cúpula para observar El hombre de fuego y luego compara la escala de la capilla con los patios."
+      "visitNote": "Detente bajo la cúpula para observar El hombre de fuego y luego compara la escala de la capilla con los patios.",
+      "tagline": "Murales de Orozco bajo la cúpula y patios del antiguo hospicio",
+      "plan": "La capilla merece el primer tramo. Después elige un patio y una exposición temporal, y deja tiempo para volver al eje central.",
+      "faq": {
+        "question": "¿Qué veo si solo puedo visitar una parte del museo?",
+        "answer": "Elige la capilla: desde el centro puedes relacionar El hombre de fuego con las escenas que la rodean."
+      },
+      "practical": "Consulta si la capilla tiene un horario de acceso distinto al de las salas que quieres visitar."
     },
     "en": {
       "intro": "José Clemente Orozco’s murals fill the former chapel of Hospicio Cabañas.",
       "story": "Manuel Tolsá designed the former hospice for a charitable institution. Visit the courtyard and chapel to see how the neoclassical plan and twentieth-century murals share the same building.",
       "tip": "Pause beneath the dome to see The Man of Fire, then compare the scale of the chapel with the courtyards.",
       "kind": "Cultural venue",
-      "hours": "Mon: Closed · Tue–Sun: 10:00 – 17:00",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Tuesday to Sunday, 10:00–17:00. Closed Monday.",
+      "cost": "General admission: MXN 160. With Mexican ID: MXN 135. The museum lists an MXN 110 concession for eligible visitors. Admission is free on Tuesdays.",
       "manager": "Cabañas Cultural Institute",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -59,7 +70,14 @@
       "approach": "Cross the forecourt from Paseo Hospicio and enter at the main entrance on Calle Cabañas.",
       "features": "In the chapel, compare the dome mural with the scenes in the vaults. Then walk through a courtyard to take in the scale of the former hospice.",
       "photoSpot": "On the forecourt, line up the entrance with the axis of Paseo Hospicio. In the chapel, check the photography rules before taking out your camera.",
-      "visitNote": "Pause beneath the dome to see The Man of Fire, then compare the scale of the chapel with the courtyards."
+      "visitNote": "Pause beneath the dome to see The Man of Fire, then compare the scale of the chapel with the courtyards.",
+      "tagline": "Orozco murals beneath the dome and courtyards of the former hospice",
+      "plan": "Give the chapel the first part of your visit. Then choose a courtyard and a temporary exhibition, leaving time to return to the central axis.",
+      "faq": {
+        "question": "What should I see if I have time for only one part of the museum?",
+        "answer": "Choose the chapel: from the center you can see The Man of Fire in relation to the surrounding scenes."
+      },
+      "practical": "Check whether the chapel has separate access hours from the galleries you want to visit."
     },
     "rating": {
       "value": 4.8,
@@ -76,7 +94,12 @@
       "es": "Interior de la capilla del Hospicio Cabañas",
       "en": "Interior of the Hospicio Cabañas chapel",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/museo-cabanas"
-    }
+    },
+    "minutes": "75–120",
+    "googlePlaceId": "ChIJu-9mjfKxKIQRIsZowg7wIkg",
+    "postalCode": "44360",
+    "hoursSource": "https://museocabanas.jalisco.gob.mx/actividades/",
+    "admissionsSource": "https://museocabanas.jalisco.gob.mx/"
   },
   {
     "slug": "plaza-tapatia",
@@ -86,8 +109,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?q=Plaza+Tapat%C3%ADa&ftid=0x8428b1f21bd164f3:0x3b19de9bab9647e8",
     "geo": {
-      "lat": 20.677,
-      "lon": -103.3409
+      "lat": 20.6769862,
+      "lon": -103.3408608
     },
     "photo": {
       "width": 1000,
@@ -104,7 +127,7 @@
       "story": "Busca el conjunto Inmolación de Quetzalcóatl de Víctor Manuel Contreras. Su composición vertical contrasta con el largo eje peatonal del paseo.",
       "tip": "Sigue el eje de las fuentes y deja la explanada del museo para el final del paseo.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Sigue el eje de las fuentes y deja la explanada del museo para el final del paseo.",
@@ -118,14 +141,21 @@
       "approach": "Desde el mercado, cruza por los pasos señalizados hacia el corredor peatonal del Hospicio.",
       "features": "El paseo se abrió paso entre antiguas manzanas. Busca cómo el conjunto de Víctor Manuel Contreras cambia de perfil al recorrer el eje entre el teatro y Cabañas.",
       "photoSpot": "Colócate en un extremo de la fuente y alinea el conjunto escultórico con el paseo, dejando libre el corredor peatonal.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "Un paseo de fuentes y esculturas entre Degollado y Cabañas",
+      "plan": "Haz el paseo en un solo sentido: empieza detrás del Teatro Degollado y termina en la explanada de Cabañas. Así ves cómo se abre el corredor a medida que avanzas.",
+      "faq": {
+        "question": "¿Dónde está la Inmolación de Quetzalcóatl?",
+        "answer": "Búscala en el eje peatonal de Plaza Tapatía. La pieza central se distingue por su forma vertical entre las figuras que emergen de la fuente."
+      },
+      "practical": "El paseo queda expuesto al sol en varios tramos; haz las pausas a los lados del eje de circulación."
     },
     "en": {
       "intro": "The pedestrian promenade connects the Teatro Degollado area with Museo Cabañas.",
       "story": "Look for Víctor Manuel Contreras’s Immolation of Quetzalcóatl. Its vertical composition contrasts with the long pedestrian axis of the promenade.",
       "tip": "Follow the line of fountains and save the museum forecourt for the end of the walk.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Follow the line of fountains and save the museum forecourt for the end of the walk.",
@@ -139,7 +169,14 @@
       "approach": "From the market, use marked crossings toward the pedestrian corridor leading to the Hospicio.",
       "features": "The promenade was cut through former city blocks. Watch how Víctor Manuel Contreras’s sculpture changes profile as you follow the axis between the theater and Cabañas.",
       "photoSpot": "Stand at one end of the fountain and frame the sculpture along the promenade, keeping the pedestrian corridor clear.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "A promenade of fountains and sculptures between Degollado and Cabañas",
+      "plan": "Walk the promenade in one direction, starting behind Teatro Degollado and finishing at the Cabañas forecourt. That way you can see how the corridor opens up as you advance.",
+      "faq": {
+        "question": "Where is the Immolation of Quetzalcóatl sculpture?",
+        "answer": "Look for it on Plaza Tapatía’s pedestrian axis. The tall central piece stands out among the figures rising from the fountain."
+      },
+      "practical": "Several stretches are exposed to the sun. Step to the sides of the promenade when you stop."
     },
     "rating": null,
     "next": "cabanas",
@@ -151,16 +188,21 @@
       "es": "Conjunto escultórico Inmolación de Quetzalcóatl",
       "en": "Immolation of Quetzalcóatl sculpture group",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/plaza-tapatia"
-    }
+    },
+    "minutes": "25–45",
+    "googlePlaceId": "ChIJ82TRG_KxKIQR6EeWq5veGTs"
   },
   {
     "slug": "teatro-degollado",
     "name": "Teatro Degollado",
     "group": "centro",
-    "address": "Calle Belén s/n, Centro",
+    "address": "Calle Degollado s/n, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=214354815553067850",
-    "geo": null,
+    "geo": {
+      "lat": 20.6769963,
+      "lon": -103.34477
+    },
     "photo": {
       "width": 1000,
       "height": 669,
@@ -177,7 +219,7 @@
       "tip": "Mira el relieve del frontón desde la plaza y consulta la cartelera si quieres entrar a una función.",
       "kind": "Recinto de espectáculos",
       "hours": "Lunes–Domingo: 10:00–15:00, 16:00–20:00",
-      "cost": "El precio y la zona de acceso dependen del evento.",
+      "cost": "La explanada y la vista exterior son gratuitas. Para funciones, consulta el precio y la zona de acceso del evento.",
       "manager": "Secretaría de Cultura de Jalisco",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -190,7 +232,14 @@
       "approach": "Acércate desde el lado oriental de Plaza de la Liberación para ver el pórtico completo antes de subir al acceso.",
       "features": "Jacobo Gálvez proyectó el teatro neoclásico, inaugurado en 1866 con una ópera cantada por Ángela Peralta. Si tienes acceso a la sala, compara su organización en niveles con la simetría del pórtico.",
       "photoSpot": "Fotografía el frontón desde la mitad de Plaza de la Liberación para incluir las columnas completas.",
-      "visitNote": "Mira el relieve del frontón desde la plaza y consulta la cartelera si quieres entrar a una función."
+      "visitNote": "Mira el relieve del frontón desde la plaza y consulta la cartelera si quieres entrar a una función.",
+      "tagline": "Un pórtico neoclásico frente a la Plaza de la Liberación",
+      "plan": "Antes de subir al pórtico, toma distancia en la plaza para ver la relación entre las columnas y el frontón. Para una función, programa la visita exterior antes de la apertura de puertas.",
+      "faq": {
+        "question": "¿Puedo ver el teatro sin comprar un boleto?",
+        "answer": "La plaza ofrece vista abierta al pórtico. Para entrar a la sala, consulta el acceso correspondiente a la función o visita programada."
+      },
+      "practical": "Revisa el recinto que figura en la cartelera y la hora de acceso del evento antes de salir."
     },
     "en": {
       "intro": "The columned portico and pediment of Teatro Degollado dominate the east side of Plaza de la Liberación.",
@@ -198,7 +247,7 @@
       "tip": "Look up at the pediment relief from the square and check the program if you want to attend a performance.",
       "kind": "Performance venue",
       "hours": "Mon–Sun: 10:00–15:00, 16:00–20:00",
-      "cost": "Price and entrance depend on the event.",
+      "cost": "The square and exterior view are free. For performances, check the event’s ticket price and entrance.",
       "manager": "Jalisco Ministry of Culture",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -211,7 +260,14 @@
       "approach": "Approach from the eastern side of Plaza de la Liberación to see the full portico before going up to the entrance.",
       "features": "Jacobo Gálvez designed the Neoclassical theater, which opened in 1866 with an opera featuring Ángela Peralta. If you enter the auditorium, compare its tiers with the symmetry of the portico.",
       "photoSpot": "Photograph the pediment from the middle of Plaza de la Liberación to include the full height of the columns.",
-      "visitNote": "Look up at the pediment relief from the square and check the program if you want to attend a performance."
+      "visitNote": "Look up at the pediment relief from the square and check the program if you want to attend a performance.",
+      "tagline": "A Neoclassical portico facing Plaza de la Liberación",
+      "plan": "Before approaching the portico, step back into the square to see the relationship between the columns and pediment. If you have a ticket, plan your exterior visit before the doors open.",
+      "faq": {
+        "question": "Can I see the theater without buying a ticket?",
+        "answer": "The square has an open view of the portico. To enter the auditorium, check the admission arrangements for a performance or scheduled visit."
+      },
+      "practical": "Check the venue listed on the program and the event’s admission time before leaving."
     },
     "rating": {
       "value": 4.8,
@@ -228,7 +284,11 @@
       "es": "Pórtico del Teatro Degollado iluminado de noche",
       "en": "Teatro Degollado portico lit up at night",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/teatro-degollado"
-    }
+    },
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJGSPdMhiuKIQRSlvvrJGK-QI",
+    "postalCode": "44100",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/teatro-degollado"
   },
   {
     "slug": "catedral",
@@ -238,8 +298,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=2728252070687697178",
     "geo": {
-      "lat": 20.67723,
-      "lon": -103.34699
+      "lat": 20.677034,
+      "lon": -103.346984
     },
     "photo": {
       "width": 1000,
@@ -256,7 +316,7 @@
       "story": "Compara la fachada desde Plaza Guadalajara con el perfil de las torres desde la Rotonda.",
       "tip": "Compara la fachada desde Plaza Guadalajara con el perfil de las torres desde la Rotonda.",
       "kind": "Templo en uso",
-      "hours": "Lunes–Domingo: 8:00 AM – 8:00 PM",
+      "hours": "Lunes–Domingo: 08:00–20:00",
       "cost": "El recorrido exterior se hace desde la vía pública.",
       "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
@@ -270,7 +330,14 @@
       "approach": "Comienza frente a las puertas principales sobre Plaza Guadalajara. La salida hacia la Rotonda permite comparar otro perfil de las torres.",
       "features": "La construcción comenzó en el siglo XVI y se prolongó durante generaciones. Distingue las agujas de perfil neogótico de las proporciones renacentistas de la fachada inferior.",
       "photoSpot": "Desde el lado de la fuente en Plaza Guadalajara, encuadra las dos torres y ajusta el ángulo para evitar tapar el acceso principal.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Dos torres de agujas sobre la Cruz de Plazas",
+      "plan": "Compara la fachada desde Plaza Guadalajara y el perfil desde la Rotonda. Dentro, sigue el eje de la nave solo cuando el culto permita el acceso de visitantes.",
+      "faq": {
+        "question": "¿Desde qué plaza veo la fachada de frente?",
+        "answer": "Plaza Guadalajara, del lado del Palacio Municipal. Desde Plaza de Armas se aprecia el costado del templo."
+      },
+      "practical": "Para fotografiar durante la visita interior, respeta las indicaciones del templo y deja libre el paso de los fieles."
     },
     "en": {
       "intro": "The yellow spires of Guadalajara Cathedral mark the heart of the historic center.",
@@ -291,7 +358,14 @@
       "approach": "Start opposite the main doors on Plaza Guadalajara. The side toward the Rotonda gives you a different view of the spires.",
       "features": "Construction began in the sixteenth century and continued for generations. Compare the Gothic Revival outline of the spires with the Renaissance proportions of the lower facade.",
       "photoSpot": "From the fountain side of Plaza Guadalajara, frame both towers and adjust your position to keep the main entrance clear.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Twin spires above Guadalajara’s Cross of Squares",
+      "plan": "Compare the facade from Plaza Guadalajara with the outline from the Rotonda. Inside, follow the nave only when visitors are admitted around services.",
+      "faq": {
+        "question": "Which square has the head-on view of the facade?",
+        "answer": "Plaza Guadalajara, on the city hall side. Plaza de Armas gives you a side view of the church."
+      },
+      "practical": "For indoor photography, follow church instructions and leave room for worshippers."
     },
     "rating": {
       "value": 4.8,
@@ -308,7 +382,11 @@
       "es": "Torres de la Catedral vistas desde Plaza Guadalajara",
       "en": "Cathedral spires seen from Plaza Guadalajara",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/catedral-metropolitana-de-guadalajara"
-    }
+    },
+    "minutes": "25–45",
+    "googlePlaceId": "ChIJP_YoqfqxKIQRGmkQq82y3CU",
+    "postalCode": "44100",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/catedral-metropolitana-de-guadalajara"
   },
   {
     "slug": "plaza-de-armas",
@@ -318,8 +396,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?q=Plaza+de+Armas&ftid=0x8428b1faa1a63199:0xb665cfcb83535bba",
     "geo": {
-      "lat": 20.67625,
-      "lon": -103.34694444
+      "lat": 20.6762354,
+      "lon": -103.3469823
     },
     "photo": {
       "width": 1000,
@@ -336,7 +414,7 @@
       "story": "Rodea el kiosco para encuadrar el Palacio de Gobierno entre el arbolado.",
       "tip": "Rodea el kiosco para encuadrar el Palacio de Gobierno entre el arbolado.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Rodea el kiosco para encuadrar el Palacio de Gobierno entre el arbolado.",
@@ -350,14 +428,21 @@
       "approach": "Entra a la plaza por Calle Morelos, entre el costado de la Catedral y el Palacio de Gobierno.",
       "features": "El jardín cívico contrasta con las explanadas abiertas del centro. Fíjate en cómo el kiosco y los caminos arbolados organizan el espacio entre las dos fachadas históricas.",
       "photoSpot": "Desde el sendero del kiosco, busca un encuadre lateral con el palacio entre el arbolado.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "Un kiosco arbolado entre el Palacio de Gobierno y la Catedral",
+      "plan": "Recorre primero los andadores exteriores. Desde dos esquinas distintas cambia el fondo del kiosco: en una domina el palacio y en la otra el costado de la Catedral.",
+      "faq": {
+        "question": "¿La entrada al palacio es parte del paseo por la plaza?",
+        "answer": "La plaza es de paso libre. Para entrar al palacio, busca el acceso del museo de sitio sobre Ramón Corona y consulta su propio horario."
+      },
+      "practical": "En actos cívicos, sigue los desvíos peatonales en torno al jardín."
     },
     "en": {
       "intro": "Plaza de Armas brings together the bandstand, the side of the cathedral and the Government Palace facade.",
       "story": "Circle the bandstand to frame the Government Palace between the trees.",
       "tip": "Circle the bandstand to frame the Government Palace between the trees.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Circle the bandstand to frame the Government Palace between the trees.",
@@ -371,11 +456,21 @@
       "approach": "Enter the square from Calle Morelos, between the side of the cathedral and the Government Palace.",
       "features": "This civic garden contrasts with downtown’s open squares. Notice how the bandstand and shaded paths organize the space between the two historic facades.",
       "photoSpot": "From the bandstand path, look for a side view with the palace framed by trees.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "A shaded bandstand between the Government Palace and cathedral",
+      "plan": "Start with the outer paths. From two different corners the bandstand has a different backdrop: the palace in one view and the side of the cathedral in the other.",
+      "faq": {
+        "question": "Is the palace entrance part of a walk through the square?",
+        "answer": "The square is open to pedestrians. For the palace, find the site museum entrance on Ramón Corona and check its own hours."
+      },
+      "practical": "During civic events, follow pedestrian detours around the garden."
     },
     "rating": null,
     "next": "palacio-de-gobierno",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJmTGmofqxKIQRultTg8vPZbY",
+    "postalCode": "44100"
   },
   {
     "slug": "plaza-liberacion",
@@ -385,8 +480,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?q=Plaza+de+la+Liberaci%C3%B3n&ftid=0x8428b1f01a094767:0xe0279ab80fbe8628",
     "geo": {
-      "lat": 20.677,
-      "lon": -103.3458
+      "lat": 20.6769553,
+      "lon": -103.3459141
     },
     "photo": {
       "width": 1000,
@@ -403,7 +498,7 @@
       "story": "Párate junto a una de las fuentes y gira para comparar el teatro, la catedral y los edificios laterales.",
       "tip": "Párate junto a una de las fuentes y gira para comparar el teatro, la catedral y los edificios laterales.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Párate junto a una de las fuentes y gira para comparar el teatro, la catedral y los edificios laterales.",
@@ -417,14 +512,21 @@
       "approach": "Entra desde el costado de la Catedral y atraviesa la plaza en dirección al Teatro Degollado.",
       "features": "Terminada en 1953 como parte de la Cruz de Plazas, se conoce como Dos de Copas por sus dos fuentes. Compara el eje de las fuentes con el pórtico y busca el monumento a Hidalgo.",
       "photoSpot": "Ponte junto a una fuente para incluir el teatro al este. Gira hacia el oeste para ver la parte posterior de la Catedral.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "De las fuentes de Dos de Copas al Teatro Degollado",
+      "plan": "Haz una parada junto a cada fuente y compara la perspectiva hacia el teatro con la vista posterior de la Catedral. Reserva un momento para la escultura de Hidalgo.",
+      "faq": {
+        "question": "¿Por qué la llaman Dos de Copas?",
+        "answer": "El apodo viene de las dos grandes fuentes que marcan la explanada. Úsalas para orientarte entre la Catedral y el teatro."
+      },
+      "practical": "Si se instala un escenario, conserva la conexión con el teatro por los pasos laterales habilitados."
     },
     "en": {
       "intro": "Plaza de la Liberación opens up a view between the rear of the cathedral and Teatro Degollado.",
       "story": "Stop by one of the fountains and turn to compare the theater, cathedral and buildings along the square.",
       "tip": "Stop by one of the fountains and turn to compare the theater, cathedral and buildings along the square.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Stop by one of the fountains and turn to compare the theater, cathedral and buildings along the square.",
@@ -438,11 +540,21 @@
       "approach": "Enter from the cathedral side and cross toward Teatro Degollado.",
       "features": "Completed in 1953 as part of the Cross of Squares, the plaza is nicknamed Two Cups for its fountains. Compare their axis with the portico and look for the Hidalgo monument.",
       "photoSpot": "Stand by one fountain to include the theater to the east. Turn west to see the back of the cathedral.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "From the Two Cups fountains to Teatro Degollado",
+      "plan": "Stop by each fountain and compare the view toward the theater with the rear of the cathedral. Allow a moment for the Hidalgo sculpture.",
+      "faq": {
+        "question": "Why is the square known as Two Cups?",
+        "answer": "The nickname comes from the two large fountains that mark the square. Use them to orient yourself between the cathedral and theater."
+      },
+      "practical": "If a stage is set up, use the designated side passages to reach the theater."
     },
     "rating": null,
     "next": "teatro-degollado",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJZ0cJGvCxKIQRKIa-D7iaJ-A",
+    "postalCode": "44100"
   },
   {
     "slug": "rotonda",
@@ -452,8 +564,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=2384337431999020599",
     "geo": {
-      "lat": 20.67777778,
-      "lon": -103.34694444
+      "lat": 20.6778865,
+      "lon": -103.3470261
     },
     "photo": {
       "width": 1000,
@@ -470,7 +582,7 @@
       "story": "Lee los nombres de las estatuas que rodean la estructura y busca el ángulo con las torres de la Catedral.",
       "tip": "Lee los nombres de las estatuas que rodean la estructura y busca el ángulo con las torres de la Catedral.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Lee los nombres de las estatuas que rodean la estructura y busca el ángulo con las torres de la Catedral.",
@@ -484,14 +596,21 @@
       "approach": "Llega desde Paseo Alcalde y rodea el monumento por el jardín antes de cruzar hacia Calle Liceo.",
       "features": "Vicente Mendiola proyectó la Rotonda, terminada en 1952. Contrasta el anillo de columnas con las estatuas que, a ras de jardín, identifican a personas de la historia jalisciense.",
       "photoSpot": "Encuadra las columnas desde el perímetro del jardín; desde el costado de Hidalgo, busca también las torres de la Catedral.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "Columnas y estatuas en el jardín de los Jaliscienses Ilustres",
+      "plan": "Empieza por las figuras del jardín en lugar de cruzar directamente al centro. Lee algunas placas y vuelve a mirar las columnas desde el lado de Avenida Hidalgo.",
+      "faq": {
+        "question": "¿Qué puedo ver si el anillo central está cerrado?",
+        "answer": "Los recorridos exteriores permiten ver las columnas y leer los nombres de las estatuas del jardín."
+      },
+      "practical": "Usa los senderos del jardín para rodear el monumento antes de ir hacia Calle Liceo."
     },
     "en": {
       "intro": "The ring of columns commemorates figures in Jalisco’s history and culture.",
       "story": "Read the names on the statues around the structure and look for the angle that includes the cathedral towers.",
       "tip": "Read the names on the statues around the structure and look for the angle that includes the cathedral towers.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Read the names on the statues around the structure and look for the angle that includes the cathedral towers.",
@@ -505,11 +624,21 @@
       "approach": "Approach from Paseo Alcalde and circle the monument through the garden before crossing toward Calle Liceo.",
       "features": "Vicente Mendiola designed the Rotonda, completed in 1952. Compare its ring of columns with the statues at garden level that identify figures from Jalisco’s history.",
       "photoSpot": "Frame the columns from the garden perimeter. Try the Hidalgo side to include the cathedral spires.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "Columns and statues in a garden honoring notable people of Jalisco",
+      "plan": "Start with the figures in the garden before heading straight to the center. Read a few plaques and look back at the columns from the Avenida Hidalgo side.",
+      "faq": {
+        "question": "What can I see if the central ring is closed?",
+        "answer": "The outer paths offer views of the columns and access to the names on the garden statues."
+      },
+      "practical": "Use the garden paths to circle the monument before heading toward Calle Liceo."
     },
     "rating": null,
     "next": "museo-regional",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJmyot_--xKIQRN_73-kLeFiE",
+    "postalCode": "44100"
   },
   {
     "slug": "plaza-guadalajara",
@@ -519,8 +648,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=15629824444558845771",
     "geo": {
-      "lat": 20.677,
-      "lon": -103.3478
+      "lat": 20.6770171,
+      "lon": -103.3477421
     },
     "photo": {
       "width": 1000,
@@ -537,7 +666,7 @@
       "story": "Colócate frente al acceso principal de la Catedral para ver el conjunto de las dos torres.",
       "tip": "Colócate frente al acceso principal de la Catedral para ver el conjunto de las dos torres.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Colócate frente al acceso principal de la Catedral para ver el conjunto de las dos torres.",
@@ -551,14 +680,21 @@
       "approach": "Entra por el Paseo Alcalde y recorre la plaza desde el Palacio Municipal hacia las puertas de la Catedral.",
       "features": "Antes llamada Plaza de los Laureles, esta apertura transformó las manzanas situadas frente a la Catedral. Hoy la fuente marca el eje entre el Ayuntamiento y la fachada del templo.",
       "photoSpot": "Desde el lado del Palacio Municipal, usa la fuente como primer plano para fotografiar la Catedral.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "La vista frontal de la Catedral desde el eje de la fuente",
+      "plan": "Pasa primero por el borde de Paseo Alcalde y luego colócate a la altura de la fuente. Es una parada breve para entender la relación entre Catedral y Ayuntamiento.",
+      "faq": {
+        "question": "¿Es lo mismo que la Plaza de la Liberación?",
+        "answer": "Plaza Guadalajara queda frente a la entrada principal de la Catedral; para Plaza de la Liberación sigue hacia la parte posterior del templo."
+      },
+      "practical": "Cuando hay puestos o actividades, mantén libre el paso entre la fachada de la Catedral y la fuente."
     },
     "en": {
       "intro": "Plaza Guadalajara offers a head-on view of the cathedral, with the fountain in the foreground.",
       "story": "Stand opposite the cathedral’s main entrance for a view of both towers together.",
       "tip": "Stand opposite the cathedral’s main entrance for a view of both towers together.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Stand opposite the cathedral’s main entrance for a view of both towers together.",
@@ -572,11 +708,21 @@
       "approach": "Enter from Paseo Alcalde and walk from the municipal palace side toward the cathedral doors.",
       "features": "Formerly Plaza de los Laureles, the opening of this public space reshaped the blocks facing the cathedral. Today the fountain marks the axis between city hall and the church facade.",
       "photoSpot": "From the city hall side, use the fountain as foreground for a photo of the cathedral.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "The head-on cathedral view along the fountain axis",
+      "plan": "Start at the edge of Paseo Alcalde, then move to the level of the fountain. It is a short stop for understanding the relationship between the cathedral and city hall.",
+      "faq": {
+        "question": "Is this the same square as Plaza de la Liberación?",
+        "answer": "Plaza Guadalajara faces the cathedral’s main entrance. For Plaza de la Liberación, continue around to the back of the church."
+      },
+      "practical": "When stalls or events occupy the square, keep the route between the cathedral facade and the fountain clear."
     },
     "rating": null,
     "next": "catedral",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "10–20",
+    "googlePlaceId": "ChIJIQS5rfqxKIQRS6eln4VK6Ng",
+    "postalCode": "44100"
   },
   {
     "slug": "palacio-de-gobierno",
@@ -604,8 +750,8 @@
       "story": "Empieza por la fachada de Plaza de Armas. Si hay acceso al museo de sitio, mira el mural desde los puntos permitidos de la escalera.",
       "tip": "Empieza por la fachada de Plaza de Armas. Si hay acceso al museo de sitio, mira el mural desde los puntos permitidos de la escalera.",
       "kind": "Recinto cultural",
-      "hours": "Consulta el horario de las salas o del recorrido del día.",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Recorridos guiados de martes a sábado a las 11:00, 12:00, 13:00 y 15:00.",
+      "cost": "El acceso al Museo de Sitio se realiza en recorrido guiado. Consulta la ficha de Cultura Jalisco para organizar la entrada.",
       "manager": "Gobierno de Jalisco · Museo de Sitio en la red de la Secretaría de Cultura",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -618,15 +764,22 @@
       "approach": "Desde Plaza de Armas, identifica el acceso del museo de sitio sobre Ramón Corona y sigue las indicaciones del personal.",
       "features": "La cantera y los patios remiten al edificio de gobierno del siglo XVIII. En la escalera, el mural de Orozco reinterpreta a Miguel Hidalgo con una antorcha y aprovecha la altura del recinto.",
       "photoSpot": "Para una toma exterior con contexto, encuadra la fachada desde Plaza de Armas. Si se permite fotografiar el mural, usa los descansos sin bloquear la escalera.",
-      "visitNote": "Empieza por la fachada de Plaza de Armas. Si hay acceso al museo de sitio, mira el mural desde los puntos permitidos de la escalera."
+      "visitNote": "Empieza por la fachada de Plaza de Armas. Si hay acceso al museo de sitio, mira el mural desde los puntos permitidos de la escalera.",
+      "tagline": "Patios de cantera y el Hidalgo de Orozco en la escalera",
+      "plan": "Haz la lectura del edificio en dos tiempos: observa la fachada desde Plaza de Armas y después cambia la mirada a la escala interior del patio y la escalera.",
+      "faq": {
+        "question": "¿Dónde se ve el mural de Hidalgo?",
+        "answer": "Dentro del palacio, en la escalera principal. Durante la visita al museo de sitio, sigue el itinerario abierto y usa los descansos para observarlo."
+      },
+      "practical": "El inmueble conserva funciones públicas. Entra por el acceso para visitantes y deja libres los tramos de escalera."
     },
     "en": {
       "intro": "The Jalisco Government Palace preserves Baroque architecture and an Orozco mural on its main staircase.",
       "story": "Start with the facade on Plaza de Armas. If the site museum is open, look at the mural from permitted points on the staircase.",
       "tip": "Start with the facade on Plaza de Armas. If the site museum is open, look at the mural from permitted points on the staircase.",
       "kind": "Cultural venue",
-      "hours": "Check the hours for the galleries or tour on your visiting date.",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Guided tours run Tuesday to Saturday at 11:00, 12:00, 13:00 and 15:00.",
+      "cost": "Entry to the site museum is by guided tour. Use the Jalisco Ministry of Culture listing to plan admission.",
       "manager": "Government of Jalisco · Site museum in the Jalisco Ministry of Culture network",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -639,11 +792,21 @@
       "approach": "From Plaza de Armas, locate the site museum entrance on Ramón Corona and follow staff directions.",
       "features": "The stonework and courtyards recall the eighteenth-century government building. In the stairwell, Orozco’s torch-bearing Hidalgo makes use of the height of the space.",
       "photoSpot": "For an exterior view with context, frame the facade from Plaza de Armas. If mural photography is permitted, use a landing and keep the staircase clear.",
-      "visitNote": "Start with the facade on Plaza de Armas. If the site museum is open, look at the mural from permitted points on the staircase."
+      "visitNote": "Start with the facade on Plaza de Armas. If the site museum is open, look at the mural from permitted points on the staircase.",
+      "tagline": "Stone courtyards and Orozco’s Hidalgo in the stairwell",
+      "plan": "Read the building in two stages: see the facade from Plaza de Armas, then shift your attention to the interior scale of the courtyard and stairwell.",
+      "faq": {
+        "question": "Where can I see the Hidalgo mural?",
+        "answer": "Inside the palace, in the main stairwell. During a site museum visit, follow the open route and use the landings to look at it."
+      },
+      "practical": "The building still has public functions. Use the visitor entrance and leave the stair flights clear."
     },
     "rating": null,
     "next": "plaza-de-armas",
-    "managementSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno"
+    "managementSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno",
+    "minutes": "35–60",
+    "hoursSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno",
+    "admissionsSource": "https://sc.jalisco.gob.mx/patrimonio/museos/museo-de-sitio-de-palacio-de-gobierno"
   },
   {
     "slug": "museo-regional",
@@ -652,7 +815,10 @@
     "address": "Calle Liceo 60, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=11254466086452507752",
-    "geo": null,
+    "geo": {
+      "lat": 20.6776318,
+      "lon": -103.346431
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -661,15 +827,16 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-regional-de-guadalajara",
-      "https://www.inah.gob.mx/"
+      "https://www.inah.gob.mx/",
+      "https://lugares.inah.gob.mx/es/node/4247"
     ],
     "es": {
       "intro": "En el Museo Regional, las colecciones de historia natural y arqueología ocupan un antiguo seminario.",
       "story": "Tras ubicar el patio, busca la sala del mamut y continúa con las vitrinas de arqueología.",
       "tip": "Tras ubicar el patio, busca la sala del mamut y continúa con las vitrinas de arqueología.",
       "kind": "Recinto cultural",
-      "hours": "Lunes: Cerrado · Martes–Sábado: 09:00 – 18:00 · Domingo: 09:00 – 16:00",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Martes a sábado, 09:00–18:00. Domingo, 09:00–16:00. Lunes cerrado.",
+      "cost": "INAH publica $105 MXN para visitantes nacionales y $210 MXN para visitantes extranjeros.",
       "manager": "Instituto Nacional de Antropología e Historia (INAH)",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -682,15 +849,22 @@
       "approach": "Cruza desde la Rotonda hacia Calle Liceo y busca la portada del antiguo seminario.",
       "features": "Las salas reúnen fósiles, piezas arqueológicas y colecciones virreinales. Empieza con el mamut, luego cambia de escala y mira los materiales y formas de la cerámica del occidente de México.",
       "photoSpot": "En Calle Liceo, aléjate lo suficiente para encuadrar la portada de cantera con los vanos superiores.",
-      "visitNote": "Tras ubicar el patio, busca la sala del mamut y continúa con las vitrinas de arqueología."
+      "visitNote": "Tras ubicar el patio, busca la sala del mamut y continúa con las vitrinas de arqueología.",
+      "tagline": "Del mamut a las colecciones del occidente de México",
+      "plan": "Traza el recorrido por el patio: toma el mamut como primer punto y continúa hacia las colecciones arqueológicas. Elige una sala adicional si quieres concentrarte en el periodo virreinal.",
+      "faq": {
+        "question": "¿El mamut y las piezas arqueológicas se ven en la misma visita?",
+        "answer": "Ambos forman parte del museo. Reserva tiempo para salas distintas y usa el patio como referencia entre ellas."
+      },
+      "practical": "Para una visita familiar breve, elige dos salas y evita intentar recorrer todas las colecciones en una sola pasada."
     },
     "en": {
       "intro": "Natural history and archaeology collections occupy a former seminary at Guadalajara’s Regional Museum.",
       "story": "After locating the courtyard, find the mammoth gallery and continue to the archaeological cases.",
       "tip": "After locating the courtyard, find the mammoth gallery and continue to the archaeological cases.",
       "kind": "Cultural venue",
-      "hours": "Mon: Closed · Tue–Sat: 09:00 – 18:00 · Sun: 09:00 – 16:00",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Tuesday to Saturday, 09:00–18:00. Sunday, 09:00–16:00. Closed Monday.",
+      "cost": "INAH lists MXN 105 for domestic visitors and MXN 210 for international visitors.",
       "manager": "National Institute of Anthropology and History (INAH)",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -703,11 +877,23 @@
       "approach": "Cross from the Rotonda toward Calle Liceo and look for the former seminary’s entrance.",
       "features": "The galleries bring together fossils, archaeological objects and colonial collections. Start with the mammoth, then change scale and look at the materials and forms of western Mexican ceramics.",
       "photoSpot": "On Calle Liceo, step back far enough to frame the stone entrance and the upper openings together.",
-      "visitNote": "After locating the courtyard, find the mammoth gallery and continue to the archaeological cases."
+      "visitNote": "After locating the courtyard, find the mammoth gallery and continue to the archaeological cases.",
+      "tagline": "From the mammoth to the collections of western Mexico",
+      "plan": "Use the courtyard to orient yourself: start with the mammoth, then continue to the archaeological collections. Pick one more gallery if you want to focus on the colonial period.",
+      "faq": {
+        "question": "Can I see the mammoth and archaeological objects on the same visit?",
+        "answer": "Both are part of the museum. Allow time for separate galleries and use the courtyard as your reference between them."
+      },
+      "practical": "On a short family visit, choose two galleries and leave the remaining collections for another visit."
     },
     "rating": null,
     "next": "rotonda",
-    "managementSource": "https://www.inah.gob.mx/"
+    "managementSource": "https://www.inah.gob.mx/",
+    "minutes": "60–90",
+    "googlePlaceId": "ChIJO15p---xKIQRaLSu40blL5w",
+    "postalCode": "44100",
+    "hoursSource": "https://lugares.inah.gob.mx/es/node/4247",
+    "admissionsSource": "https://lugares.inah.gob.mx/es/node/4247"
   },
   {
     "slug": "plaza-fundadores",
@@ -716,7 +902,10 @@
     "address": "Paseo Hospicio, detrás del Teatro Degollado",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?q=Plaza+Fundadores&ftid=0x8428b1f1ce29cbbd:0xbea4029f3bd59d0b",
-    "geo": null,
+    "geo": {
+      "lat": 20.6770267,
+      "lon": -103.3438386
+    },
     "photo": {
       "width": 1000,
       "height": 660,
@@ -732,7 +921,7 @@
       "story": "Busca el relieve conmemorativo y camina hasta el extremo del teatro para verlo en relación con la plaza.",
       "tip": "Busca el relieve conmemorativo y camina hasta el extremo del teatro para verlo en relación con la plaza.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Busca el relieve conmemorativo y camina hasta el extremo del teatro para verlo en relación con la plaza.",
@@ -746,14 +935,21 @@
       "approach": "Rodea el Teatro Degollado por el exterior hasta su fachada posterior, sobre el eje del Paseo Hospicio.",
       "features": "El relieve de Rafael Zamarripa, realizado en 1982, narra la fundación de Guadalajara. Léelo de cerca para distinguir las figuras y después retrocede para ver cómo ocupa el muro del teatro.",
       "photoSpot": "Desde la explanada, toma primero una foto frontal del relieve y después un detalle lateral donde la luz marque el volumen.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "La fundación de Guadalajara narrada en un relieve",
+      "plan": "Ve primero el conjunto desde el lado de Paseo Hospicio. Acércate después para seguir la escena del relieve y reconocer cómo se integra al muro posterior del teatro.",
+      "faq": {
+        "question": "¿Está delante o detrás del Teatro Degollado?",
+        "answer": "Detrás del teatro. Rodea el edificio desde Plaza de la Liberación hasta el lado de Paseo Hospicio."
+      },
+      "practical": "Para leer el relieve de cerca, sal del corredor principal del paseo y deja paso a quienes van hacia Cabañas."
     },
     "en": {
       "intro": "The plaza behind Teatro Degollado commemorates the founding of Guadalajara.",
       "story": "Find the commemorative relief and walk to the end of the theater to see it in relation to the square.",
       "tip": "Find the commemorative relief and walk to the end of the theater to see it in relation to the square.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Find the commemorative relief and walk to the end of the theater to see it in relation to the square.",
@@ -767,20 +963,33 @@
       "approach": "Walk around Teatro Degollado to its rear facade on the Paseo Hospicio axis.",
       "features": "Rafael Zamarripa’s 1982 relief depicts Guadalajara’s founding. Look closely at the figures, then step back to see how the relief occupies the theater wall.",
       "photoSpot": "From the square, take a head-on photo of the relief, then try a side detail where the light brings out its depth.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "Guadalajara’s founding told in a large relief",
+      "plan": "First take in the ensemble from the Paseo Hospicio side. Then walk closer to follow the scenes in the relief and see how it fits into the theater’s rear wall.",
+      "faq": {
+        "question": "Is the square in front of or behind Teatro Degollado?",
+        "answer": "Behind the theater. Walk around the building from Plaza de la Liberación to the Paseo Hospicio side."
+      },
+      "practical": "To view the relief close up, step out of the main promenade corridor and let people heading toward Cabañas pass."
     },
     "rating": null,
     "next": "plaza-tapatia",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "10–20",
+    "googlePlaceId": "ChIJvcspzvGxKIQRC53VO58CpL4",
+    "postalCode": "44100"
   },
   {
     "slug": "san-agustin",
     "name": "Templo de San Agustín",
     "group": "centro",
-    "address": "Calle Morelos, Centro",
+    "address": "Calle José María Morelos 202, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=8797559041123853464",
-    "geo": null,
+    "geo": {
+      "lat": 20.67639,
+      "lon": -103.3447573
+    },
     "photo": {
       "width": 644,
       "height": 850,
@@ -789,14 +998,15 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-agustin",
-      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+      "https://www.arquidiocesisgdl.org/horario.php"
     ],
     "es": {
       "intro": "El templo de San Agustín forma parte del conjunto histórico vecino al Teatro Degollado.",
       "story": "Observa la portada desde la calle y deja libre el acceso mientras enmarcas el edificio.",
       "tip": "Observa la portada desde la calle y deja libre el acceso mientras enmarcas el edificio.",
       "kind": "Templo en uso",
-      "hours": "Organiza la visita interior en torno a los horarios de culto.",
+      "hours": "La Arquidiócesis publica misas dominicales. Consulta sus franjas para organizar la visita interior.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
       "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
@@ -810,14 +1020,21 @@
       "approach": "Desde Plaza de la Liberación, rodea el teatro por Calle Morelos y sitúa la puerta del templo junto al antiguo conjunto conventual.",
       "features": "El convento agustino se fundó en 1573. Parte de su estructura se reutilizó y el antiguo claustro cumple una función educativa; la iglesia sigue siendo el punto de referencia religioso del conjunto.",
       "photoSpot": "Desde la acera opuesta, encuadra la portada y la torre; incluye el costado del teatro para mostrar la proximidad de ambos recintos.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "El rastro del convento agustino junto al Teatro Degollado",
+      "plan": "Empieza con el conjunto exterior y separa visualmente la iglesia de la parte reutilizada del convento. Luego mira la portada desde Calle Morelos.",
+      "faq": {
+        "question": "¿El claustro es parte de la visita al templo?",
+        "answer": "Planea la visita alrededor de la iglesia y su portada. El claustro conserva un uso educativo separado."
+      },
+      "practical": "Al mirar la portada desde Morelos, mantén libres las puertas de la iglesia y de los recintos vecinos."
     },
     "en": {
       "intro": "The church of San Agustín forms part of the historic ensemble beside Teatro Degollado.",
       "story": "Look at the doorway from the street and keep the entrance clear while framing the building.",
       "tip": "Look at the doorway from the street and keep the entrance clear while framing the building.",
       "kind": "Active place of worship",
-      "hours": "Plan an interior visit around service times.",
+      "hours": "The Archdiocese publishes Sunday Mass times. Use its schedule to plan an interior visit.",
       "cost": "View the exterior from the public street.",
       "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
@@ -831,11 +1048,22 @@
       "approach": "From Plaza de la Liberación, go around the theater along Calle Morelos and locate the church door beside the former convent complex.",
       "features": "The Augustinian convent was founded in 1573. Part of its structure was reused and the former cloister now serves an educational purpose, while the church remains the complex’s religious landmark.",
       "photoSpot": "From the opposite sidewalk, frame the entrance and tower, including the side of the theater to show how close the two sites are.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Traces of the Augustinian convent beside Teatro Degollado",
+      "plan": "Begin with the exterior ensemble and pick out the church from the reused part of the convent. Then look at the doorway from Calle Morelos.",
+      "faq": {
+        "question": "Is the cloister included in a church visit?",
+        "answer": "Plan around the church and its doorway. The cloister has a separate educational use."
+      },
+      "practical": "When viewing the doorway from Morelos, keep the doors of the church and neighboring venues clear."
     },
     "rating": null,
     "next": "teatro-degollado",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJc8kzMfCxKIQRmKS2IFY1F3o",
+    "postalCode": "44100",
+    "hoursSource": "https://www.arquidiocesisgdl.org/horario.php"
   },
   {
     "slug": "san-francisco",
@@ -844,7 +1072,10 @@
     "address": "Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=12821581477525867337",
-    "geo": null,
+    "geo": {
+      "lat": 20.6722948,
+      "lon": -103.346949
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -874,7 +1105,14 @@
       "approach": "Desde Plaza de Armas, sigue hacia el sur por el centro hasta el Jardín de San Francisco y aborda la iglesia desde el espacio peatonal.",
       "features": "La fachada de piedra labrada conserva columnas salomónicas. El jardín actual permite apreciar el volumen del templo en el lugar que ocupaban dependencias del conjunto franciscano.",
       "photoSpot": "Desde el jardín, haz una toma lateral para ver el volumen completo y otra frontal para destacar las columnas talladas.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Cantera barroca y memoria del antiguo convento",
+      "plan": "En el jardín, compara primero la iglesia principal y la capilla de Aránzazu. Vuelve a la portada franciscana para seguir las columnas en espiral desde su base.",
+      "faq": {
+        "question": "¿Cuál es la mejor forma de combinar San Francisco con Aránzazu?",
+        "answer": "Empieza en el jardín para distinguir los dos edificios y después usa la entrada propia de cada templo."
+      },
+      "practical": "Para ver el interior, deja margen entre servicios y conserva el jardín como punto de encuentro del grupo."
     },
     "en": {
       "intro": "The Franciscan church and the adjoining garden recall the former convent in this part of downtown.",
@@ -895,22 +1133,33 @@
       "approach": "From Plaza de Armas, head south through downtown to Jardín de San Francisco and approach the church from the pedestrian area.",
       "features": "The carved stone facade retains its spiral columns. The present garden lets you take in the full volume of the church from the area once occupied by parts of the Franciscan complex.",
       "photoSpot": "From the garden, take an angled view of the building and a straight-on shot to show the carved columns.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Baroque stonework and traces of the former convent",
+      "plan": "From the garden, first compare the main church with the Aránzazu chapel. Return to the Franciscan facade to trace the spiral columns up from their bases.",
+      "faq": {
+        "question": "How should I pair San Francisco with Aránzazu?",
+        "answer": "Start in the garden to distinguish the two buildings, then use each church’s own entrance."
+      },
+      "practical": "For an interior visit, allow time between services and use the garden as your group’s meeting point."
     },
     "rating": null,
     "next": "aranzazu",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "20–35",
+    "googlePlaceId": "ChIJX28TqfCxKIQRSUuoEmxo77E",
+    "postalCode": "44100",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/templo-san-francisco-de-asis"
   },
   {
     "slug": "aranzazu",
     "name": "Templo de Nuestra Señora de Aránzazu",
     "group": "centro",
-    "address": "Av. 16 de Septiembre y Calle Prisciliano Sánchez, Centro",
+    "address": "Av. 16 de Septiembre 260, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=11651081003380906292",
     "geo": {
-      "lat": 20.6721,
-      "lon": -103.3476
+      "lat": 20.6720809,
+      "lon": -103.3475638
     },
     "photo": {
       "width": 1000,
@@ -920,14 +1169,15 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/capilla-de-nuestra-senora-de-aranzazu",
-      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+      "https://www.arquidiocesisgdl.org/horario.php"
     ],
     "es": {
       "intro": "Aránzazu conserva retablos dorados en una iglesia de escala íntima junto a San Francisco.",
       "story": "Cuando el acceso esté abierto, mira cómo se distribuyen los retablos y evita interrumpir el culto.",
       "tip": "Cuando el acceso esté abierto, mira cómo se distribuyen los retablos y evita interrumpir el culto.",
       "kind": "Templo en uso",
-      "hours": "Lunes–Miércoles: 9:00–13:00, 16:00–18:00 · Jueves: 4:00–18:00 · Viernes: 9:00–13:00, 16:00–18:00 · Sábado: 9:00–13:00 · Domingo: Cerrado",
+      "hours": "Horario de culto dominical publicado: 11:30–13:30 y 17:30–19:30.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
       "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
@@ -941,14 +1191,21 @@
       "approach": "Busca la capilla desde el Jardín de San Francisco y usa la entrada propia de Aránzazu.",
       "features": "La capilla virreinal se incorporó al conjunto franciscano a mediados del siglo XVIII. Su exterior sobrio prepara el contraste con los retablos dorados del interior.",
       "photoSpot": "Encuadra la portada desde el jardín. Reserva el interior para visita silenciosa y fotografía solo donde lo indiquen las normas del templo.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Retablos dorados en una capilla del siglo XVIII",
+      "plan": "Empieza por el contraste entre la portada sobria y el volumen de la iglesia vecina. En el interior, observa cómo el dorado concentra la luz y la atención en los retablos.",
+      "faq": {
+        "question": "¿Entro por el mismo acceso que San Francisco?",
+        "answer": "Busca la puerta propia de la capilla desde el Jardín de San Francisco. Es una visita aparte, aunque forme parte del conjunto histórico."
+      },
+      "practical": "En el recinto pequeño se nota cualquier ruido. Dale prioridad al culto al escoger dónde detenerte."
     },
     "en": {
       "intro": "Aránzazu preserves gilded altarpieces in an intimate church next to San Francisco.",
       "story": "When the entrance is open, look at the arrangement of the altarpieces and avoid interrupting worship.",
       "tip": "When the entrance is open, look at the arrangement of the altarpieces and avoid interrupting worship.",
       "kind": "Active place of worship",
-      "hours": "Mon–Wed: 9:00–13:00, 16:00–18:00 · Thu: 4:00–18:00 · Fri: 9:00–13:00, 16:00–18:00 · Sat: 9:00–13:00 · Sun: Closed",
+      "hours": "Published Sunday worship hours: 11:30–13:30 and 17:30–19:30.",
       "cost": "View the exterior from the public street.",
       "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
@@ -962,20 +1219,34 @@
       "approach": "Find the chapel from Jardín de San Francisco and use Aránzazu’s own entrance.",
       "features": "This colonial chapel joined the Franciscan complex in the mid-eighteenth century. Its restrained exterior sets up a contrast with the gilded altarpieces inside.",
       "photoSpot": "Frame the doorway from the garden. Keep noise down inside and photograph only where church rules permit it.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Gilded altarpieces in an eighteenth-century chapel",
+      "plan": "Start with the contrast between the restrained facade and the bulk of the neighboring church. Inside, see how gilding catches the light and draws attention to the altarpieces.",
+      "faq": {
+        "question": "Do I use the same entrance as San Francisco?",
+        "answer": "Look for the chapel’s own door from Jardín de San Francisco. It is a separate stop within the historic ensemble."
+      },
+      "practical": "Sound carries in the small space. Give worshippers priority when choosing where to stop."
     },
     "rating": null,
     "next": "san-francisco",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJrYW5B_qxKIQRNBnSR3H0sKE",
+    "postalCode": "44100",
+    "hoursSource": "https://www.arquidiocesisgdl.org/horario.php"
   },
   {
     "slug": "santa-monica",
     "name": "Templo de Santa Mónica",
     "group": "centro",
-    "address": "Calle San Felipe y Calle Santa Mónica, Centro",
+    "address": "Calle Reforma 409, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=6148365504517157459",
-    "geo": null,
+    "geo": {
+      "lat": 20.6799941,
+      "lon": -103.3492411
+    },
     "photo": {
       "width": 1000,
       "height": 559,
@@ -1002,10 +1273,17 @@
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
       "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
-      "approach": "Desde Paseo Alcalde, toma Calle San Felipe hacia Calle Santa Mónica y observa la portada desde la acera de enfrente.",
+      "approach": "Desde Paseo Alcalde, toma Calle Reforma hacia Santa Mónica y observa la portada desde la acera de enfrente.",
       "features": "La fachada de cantera conserva la ornamentación barroca del antiguo templo conventual. Mira la talla alrededor de los vanos antes de centrarte en la escala del edificio completo.",
       "photoSpot": "Usa un encuadre vertical desde la acera opuesta; con luz lateral se leen mejor los relieves de cantera.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Relieves barrocos de cantera en el barrio conventual",
+      "plan": "Mira primero el contorno general de la fachada, y luego deja que los ojos sigan las figuras entre columnas y vanos. Combina la parada con un paseo por Calle San Felipe.",
+      "faq": {
+        "question": "¿Vale la pena si solo puedo ver el exterior?",
+        "answer": "La talla de la portada es el motivo principal de la parada. Puedes dedicarle unos minutos desde la acera opuesta."
+      },
+      "practical": "Evita detenerte frente a la puerta en grupo cuando salen los fieles."
     },
     "en": {
       "intro": "Santa Mónica’s carved stone stands out among the streets of the former convent district.",
@@ -1023,23 +1301,36 @@
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
       "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
-      "approach": "From Paseo Alcalde, take Calle San Felipe toward Calle Santa Mónica and look at the doorway from the opposite sidewalk.",
+      "approach": "From Paseo Alcalde, take Calle Reforma toward Santa Mónica and view the doorway from the opposite sidewalk.",
       "features": "The stone facade preserves the Baroque ornament of the former convent church. Look at the carving around its openings before stepping back to see the building as a whole.",
       "photoSpot": "Use a vertical composition from the opposite sidewalk. Side light makes the carved details easier to see.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Baroque stone reliefs in the former convent district",
+      "plan": "Look first at the overall outline of the facade, then follow the figures between columns and openings. Pair the stop with a walk along Calle San Felipe.",
+      "faq": {
+        "question": "Is it worth stopping if I can only see the exterior?",
+        "answer": "The carved facade is the main reason to stop. You can spend a few minutes looking from the opposite sidewalk."
+      },
+      "practical": "Avoid gathering in front of the door as worshippers leave."
     },
     "rating": null,
     "next": "museo-periodismo",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJ32XoCOWxKIQRU7IC1tlhU1U",
+    "postalCode": "44200"
   },
   {
     "slug": "santa-teresa",
     "name": "Templo de Santa Teresa de Jesús",
     "group": "centro",
-    "address": "Calle Morelos y Calle Donato Guerra, Centro",
+    "address": "Calle José María Morelos 525, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=16320834416013798962",
-    "geo": null,
+    "geo": {
+      "lat": 20.6763506,
+      "lon": -103.3501604
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -1069,7 +1360,14 @@
       "approach": "Sigue Calle Morelos hacia Donato Guerra desde el centro y detente primero frente al pequeño atrio.",
       "features": "El conjunto carmelita de finales del siglo XVII tiene dos portadas paralelas a la calle. Las puertas del atrio repiten su alineación y ayudan a leer la organización de la fachada.",
       "photoSpot": "Desde enfrente, encuadra las dos puertas en una sola toma horizontal y evita invadir la calzada.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Dos portadas alineadas con un pequeño atrio carmelita",
+      "plan": "Empieza junto a la esquina y cambia a la acera de enfrente para ver juntas las dos portadas. Compara sus ejes con las rejas del atrio.",
+      "faq": {
+        "question": "¿Qué detalle distingue la fachada de Santa Teresa?",
+        "answer": "Las dos portadas paralelas a la calle se alinean con las puertas pareadas del atrio. El conjunto se distingue mejor de frente."
+      },
+      "practical": "Mantente en la acera al buscar una vista frontal del conjunto."
     },
     "en": {
       "intro": "Santa Teresa de Jesús is part of the network of convents and churches in central Guadalajara.",
@@ -1090,11 +1388,22 @@
       "approach": "Follow Calle Morelos toward Donato Guerra from downtown and stop first opposite the small forecourt.",
       "features": "The late seventeenth-century Carmelite complex has two doorways parallel to the street. The forecourt gates repeat their alignment and help explain the layout of the facade.",
       "photoSpot": "From across the street, frame both doorways in one horizontal shot and stay out of the roadway.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Twin doorways aligned with a small Carmelite forecourt",
+      "plan": "Start at the corner and move to the opposite sidewalk to see both doorways together. Compare their alignment with the forecourt gates.",
+      "faq": {
+        "question": "What detail sets Santa Teresa’s facade apart?",
+        "answer": "The two street-facing doorways line up with the paired forecourt gates. The arrangement is easiest to see head-on."
+      },
+      "practical": "Stay on the sidewalk when looking for a frontal view of the ensemble."
     },
     "rating": null,
     "next": "plaza-de-armas",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "10–20",
+    "googlePlaceId": "ChIJm40n2PqxKIQRMu54DG5Af-I",
+    "postalCode": "44100",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/templo-de-santa-teresa-de-jesus"
   },
   {
     "slug": "museo-periodismo",
@@ -1103,7 +1412,10 @@
     "address": "Paseo Fray Antonio Alcalde 225, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=2199062749133789335",
-    "geo": null,
+    "geo": {
+      "lat": 20.67995209999999,
+      "lon": -103.3478543
+    },
     "photo": {
       "width": 1000,
       "height": 682,
@@ -1133,7 +1445,14 @@
       "approach": "Sigue Paseo Alcalde hacia el norte desde la Catedral y busca en el número 225 las esculturas que dan nombre a la casa.",
       "features": "El solar se vincula a la primera imprenta de la Nueva Galicia y al periódico insurgente El Despertador Americano. Dentro, observa cómo las herramientas de impresión explican el paso del texto a la página.",
       "photoSpot": "Desde Paseo Alcalde, levanta el encuadre hacia las esculturas de los perros sobre la cornisa.",
-      "visitNote": "Busca las figuras de perros sobre la fachada antes de pasar a las salas dedicadas a la prensa."
+      "visitNote": "Busca las figuras de perros sobre la fachada antes de pasar a las salas dedicadas a la prensa.",
+      "tagline": "Imprenta, periódicos y la fachada de la Casa de los Perros",
+      "plan": "Identifica primero los perros sobre la fachada. Dentro, relaciona una máquina o herramienta de impresión con los periódicos expuestos para entender cómo se producía una página.",
+      "faq": {
+        "question": "¿Qué día es gratuita la entrada al museo?",
+        "answer": "El Sistema de Información Cultural indica entrada libre los domingos. Las credenciales de descuento se presentan en los demás días de apertura."
+      },
+      "practical": "Reserva un momento para leer los textos de las vitrinas y deja que los visitantes circulen entre ellas."
     },
     "en": {
       "intro": "The House of the Dogs connects the history of printing with a distinctive building on Paseo Alcalde.",
@@ -1154,11 +1473,23 @@
       "approach": "Follow Paseo Alcalde north from the cathedral and look for the sculptures at No. 225 that give the house its name.",
       "features": "The site is associated with Nueva Galicia’s first printing press and the insurgent newspaper El Despertador Americano. Inside, see how printing tools explain the journey from text to page.",
       "photoSpot": "From Paseo Alcalde, tilt the frame up to include the dog sculptures above the cornice.",
-      "visitNote": "Find the dog figures above the facade before heading to the galleries devoted to the press."
+      "visitNote": "Find the dog figures above the facade before heading to the galleries devoted to the press.",
+      "tagline": "Printing presses, newspapers and the House of the Dogs facade",
+      "plan": "First pick out the dogs above the facade. Inside, match a press or printing tool with the newspapers on display to understand how a page was produced.",
+      "faq": {
+        "question": "On which day is admission free?",
+        "answer": "The Cultural Information System lists free entry on Sundays. Bring eligibility ID for discounts on other opening days."
+      },
+      "practical": "Allow time to read the display labels and leave room for visitors to move between cases."
     },
     "rating": null,
     "next": "santa-monica",
-    "managementSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024"
+    "managementSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024",
+    "minutes": "45–75",
+    "googlePlaceId": "ChIJZ6vIuDGwKIQRl9jpUOujhB4",
+    "postalCode": "44100",
+    "hoursSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024",
+    "admissionsSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&table=museo&table_id=1024"
   },
   {
     "slug": "museo-ciudad",
@@ -1168,8 +1499,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=1834121689569139227",
     "geo": {
-      "lat": 20.67808,
-      "lon": -103.35212
+      "lat": 20.6781271,
+      "lon": -103.3520607
     },
     "photo": {
       "width": 1000,
@@ -1179,15 +1510,16 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-de-la-ciudad-de-guadalajara",
-      "https://guadalajara.gob.mx/"
+      "https://guadalajara.gob.mx/",
+      "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=museo&table_id=564"
     ],
     "es": {
       "intro": "El Museo de la Ciudad ocupa parte del antiguo convento de las Capuchinas y recorre la evolución urbana de Guadalajara.",
       "story": "El museo dedica parte de su recorrido a la manera en que creció Guadalajara. Las salas históricas permiten comparar los cambios del entorno urbano antes de salir a la calle Independencia.",
       "tip": "Dedica la primera parte a las salas de planta baja y reserva el patio para una pausa entre exhibiciones.",
       "kind": "Recinto cultural",
-      "hours": "Lunes: Cerrado · Martes–Sábado: 10:00 – 17:30 · Domingo: 10:00 – 14:30",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Turismo Guadalajara publica martes a sábado, 10:00–17:30, y domingo, 10:00–14:30. El Sistema de Información Cultural publica martes a sábado, 10:00–15:00. Para una visita dentro de ambas franjas, elige de martes a sábado antes de las 15:00.",
+      "cost": "Entrada libre.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -1200,15 +1532,22 @@
       "approach": "Localiza el acceso por Calle Independencia y entra al patio antes de elegir las salas en planta baja.",
       "features": "Abierto como museo en 1992, ocupa parte del antiguo convento de las Capuchinas. Recorre sus salas históricas leyendo cómo cambiaron las calles y las formas de habitar Guadalajara.",
       "photoSpot": "Si el museo permite fotografiar el patio, enmarca los corredores desde una esquina para mostrar su profundidad.",
-      "visitNote": "Dedica la primera parte a las salas de planta baja y reserva el patio para una pausa entre exhibiciones."
+      "visitNote": "Dedica la primera parte a las salas de planta baja y reserva el patio para una pausa entre exhibiciones.",
+      "tagline": "La evolución de Guadalajara dentro de un antiguo convento",
+      "plan": "Si te interesa el urbanismo, dedica más tiempo a las salas históricas de planta baja. Cruza el patio para cambiar a una exposición temporal y volver a situarte.",
+      "faq": {
+        "question": "¿Por dónde empiezo si vengo a conocer la historia de la ciudad?",
+        "answer": "Entra por Independencia y empieza por las salas de planta baja dedicadas a la historia y el crecimiento urbano."
+      },
+      "practical": "La distribución alrededor del patio permite dividir el recorrido, con una pausa entre las salas permanentes y las temporales."
     },
     "en": {
       "intro": "The City Museum occupies part of a former Capuchin convent and traces Guadalajara’s urban development.",
       "story": "Part of the museum explains how Guadalajara grew. The history galleries offer a way to compare changes in the cityscape before stepping back onto Calle Independencia.",
       "tip": "Start in the ground-floor galleries and save the courtyard for a pause between exhibits.",
       "kind": "Cultural venue",
-      "hours": "Mon: Closed · Tue–Sat: 10:00 – 17:30 · Sun: 10:00 – 14:30",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Guadalajara Tourism lists Tuesday to Saturday, 10:00–17:30, and Sunday, 10:00–14:30. The Cultural Information System lists Tuesday to Saturday, 10:00–15:00. Visit before 15:00 Tuesday to Saturday to use the hours shared by both.",
+      "cost": "Free admission.",
       "manager": "City of Guadalajara",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -1221,7 +1560,14 @@
       "approach": "Find the entrance on Calle Independencia and enter the courtyard before choosing ground-floor galleries.",
       "features": "Opened as a museum in 1992, it occupies part of the former Capuchin convent. In the history galleries, trace how Guadalajara’s streets and ways of living changed.",
       "photoSpot": "If courtyard photography is allowed, frame the corridors from a corner to show their depth.",
-      "visitNote": "Start in the ground-floor galleries and save the courtyard for a pause between exhibits."
+      "visitNote": "Start in the ground-floor galleries and save the courtyard for a pause between exhibits.",
+      "tagline": "Guadalajara’s evolution inside a former convent",
+      "plan": "If you are interested in urban development, spend more time in the ground-floor history galleries. Cross the courtyard to reach a temporary exhibition and regain your bearings.",
+      "faq": {
+        "question": "Where should I start to learn the city’s history?",
+        "answer": "Enter from Independencia and start with the ground-floor galleries devoted to history and urban growth."
+      },
+      "practical": "The courtyard layout makes it easy to split the visit and pause between permanent and temporary galleries."
     },
     "rating": null,
     "next": "santa-monica",
@@ -1233,7 +1579,12 @@
       "es": "Arquerías del patio del Museo de la Ciudad",
       "en": "Courtyard arcades at the City Museum",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/museo-de-la-ciudad-de-guadalajara"
-    }
+    },
+    "minutes": "60–90",
+    "googlePlaceId": "ChIJE_O9u-SxKIQRG5qbhfUbdBk",
+    "postalCode": "44100",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/museo-de-la-ciudad-de-guadalajara",
+    "admissionsSource": "https://sic.cultura.gob.mx/ficha.php?disciplina=&table=museo&table_id=564"
   },
   {
     "slug": "panteon-belen",
@@ -1242,7 +1593,10 @@
     "address": "Calle Belén 684, El Retiro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=13092184749526515163",
-    "geo": null,
+    "geo": {
+      "lat": 20.6874364,
+      "lon": -103.3453356
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -1251,15 +1605,16 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-panteon-de-belen",
-      "https://guadalajara.gob.mx/"
+      "https://guadalajara.gob.mx/",
+      "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1611"
     ],
     "es": {
       "intro": "Los mausoleos del Panteón de Belén muestran la arquitectura funeraria de Guadalajara del siglo XIX.",
       "story": "Consulta las modalidades de recorrido antes de salir y sigue las indicaciones del guía entre las tumbas.",
       "tip": "Consulta las modalidades de recorrido antes de salir y sigue las indicaciones del guía entre las tumbas.",
       "kind": "Recinto cultural",
-      "hours": "Lunes–Martes: Cerrado · Miércoles–Sábado: 20:00 – 00:00 · Domingo: Cerrado",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Recorridos diurnos de martes a sábado a las 10:00, 11:00, 13:00 y 14:00. Los servicios nocturnos se organizan por función.",
+      "cost": "El Sistema de Información Cultural publica $37 MXN por el recorrido general y $18 MXN para los grupos preferentes indicados. Los eventos nocturnos tienen su propia tarifa.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -1272,15 +1627,22 @@
       "approach": "Llega por Calle Belén y ubica el acceso del recorrido del museo, junto al antiguo conjunto hospitalario.",
       "features": "El panteón del siglo XIX permite comparar mausoleos y criptas. Mira los cambios de material, escala y ornamentación entre monumentos sin tocar las piezas ni salir del recorrido.",
       "photoSpot": "Pregunta al guía dónde puedes fotografiar y usa el eje de un sendero para mostrar varias siluetas de mausoleos.",
-      "visitNote": "Consulta las modalidades de recorrido antes de salir y sigue las indicaciones del guía entre las tumbas."
+      "visitNote": "Consulta las modalidades de recorrido antes de salir y sigue las indicaciones del guía entre las tumbas.",
+      "tagline": "Mausoleos y criptas del siglo XIX en el antiguo panteón",
+      "plan": "Identifica el tipo de recorrido que más te interesa. Durante la visita, compara un mausoleo completo con los detalles de talla de otra tumba desde el sendero.",
+      "faq": {
+        "question": "¿Conviene llegar al panteón a cualquier hora?",
+        "answer": "Organiza la llegada alrededor del turno del recorrido que elijas. El acceso al museo y la salida de un grupo son momentos distintos."
+      },
+      "practical": "Usa calzado firme para pasar por los senderos entre sepulturas y respeta las indicaciones del guía."
     },
     "en": {
       "intro": "The mausoleums at Panteón de Belén show Guadalajara’s nineteenth-century funerary architecture.",
       "story": "Check tour options before leaving and follow the guide’s directions among the tombs.",
       "tip": "Check tour options before leaving and follow the guide’s directions among the tombs.",
       "kind": "Cultural venue",
-      "hours": "Mon–Tue: Closed · Wed–Sat: 20:00 – 00:00 · Sun: Closed",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Daytime tours run Tuesday to Saturday at 10:00, 11:00, 13:00 and 14:00. Evening visits follow their own event schedule.",
+      "cost": "The Cultural Information System lists MXN 37 for the general tour and MXN 18 for its listed concession groups. Evening events have their own ticket prices.",
       "manager": "City of Guadalajara",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -1293,11 +1655,23 @@
       "approach": "Approach along Calle Belén and find the museum tour entrance near the old hospital complex.",
       "features": "The nineteenth-century cemetery offers a comparison of mausoleums and crypts. Look for differences in material, scale and ornament without touching the structures or leaving the route.",
       "photoSpot": "Ask the guide where photography is allowed and use the line of a path to capture several mausoleum silhouettes.",
-      "visitNote": "Check tour options before leaving and follow the guide’s directions among the tombs."
+      "visitNote": "Check tour options before leaving and follow the guide’s directions among the tombs.",
+      "tagline": "Nineteenth-century mausoleums and crypts in the former cemetery",
+      "plan": "Choose the type of tour that interests you most. During the visit, compare a whole mausoleum with the carved details of another tomb from the path.",
+      "faq": {
+        "question": "Can I arrive at the cemetery at any time?",
+        "answer": "Plan your arrival around your chosen tour time. Museum opening and group departures are separate things."
+      },
+      "practical": "Wear sturdy footwear on paths between tombs and follow the guide’s directions."
     },
     "rating": null,
     "next": "santuario-guadalupe",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "60–90",
+    "googlePlaceId": "ChIJT-aPQeixKIQR231QEarIsLU",
+    "postalCode": "44100",
+    "hoursSource": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1611",
+    "admissionsSource": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=1611"
   },
   {
     "slug": "santuario-guadalupe",
@@ -1339,7 +1713,14 @@
       "approach": "Sigue Paseo Alcalde hacia Manuel Acuña y entra a la explanada antes de acercarte a la puerta.",
       "features": "Fray Antonio Alcalde impulsó la construcción del templo entre 1777 y 1781. La fachada barroca y los altares neoclásicos del interior muestran dos etapas del gusto religioso.",
       "photoSpot": "Desde la explanada, centra la fachada entre los bordes de la plaza. Si buscas un detalle, encuadra la cantera desde un costado.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Una portada barroca en el paseo de Fray Antonio Alcalde",
+      "plan": "Acércate por la explanada y mira primero la portada en conjunto. Si entras, usa el altar mayor como punto de referencia para comparar la decoración interior y exterior.",
+      "faq": {
+        "question": "¿Es una parada distinta de la Catedral?",
+        "answer": "Sí. Desde la Catedral, sigue el Paseo Alcalde hacia Manuel Acuña hasta la explanada del Santuario de Guadalupe."
+      },
+      "practical": "En días de celebraciones, espera en la explanada y mantén libre el paso principal al templo."
     },
     "en": {
       "intro": "The Guadalupe sanctuary is a landmark in the neighborhood associated with Fray Antonio Alcalde.",
@@ -1360,11 +1741,19 @@
       "approach": "Follow Paseo Alcalde toward Manuel Acuña and enter the forecourt before approaching the door.",
       "features": "Friar Antonio Alcalde promoted construction between 1777 and 1781. The Baroque facade and Neoclassical altars inside show two stages in religious design.",
       "photoSpot": "From the forecourt, center the facade between the edges of the square. For a detail, frame the stonework from one side.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "A Baroque facade on the Fray Antonio Alcalde promenade",
+      "plan": "Approach through the forecourt and take in the whole facade. If you enter, use the high altar as a starting point for comparing the interior and exterior decoration.",
+      "faq": {
+        "question": "Is this a separate stop from the cathedral?",
+        "answer": "Yes. From the cathedral, follow Paseo Alcalde toward Manuel Acuña to the Guadalupe sanctuary forecourt."
+      },
+      "practical": "On celebration days, wait in the forecourt and leave the main church approach clear."
     },
     "rating": null,
     "next": "panteon-belen",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "20–35"
   },
   {
     "slug": "parque-morelos",
@@ -1373,7 +1762,10 @@
     "address": "Calzada Independencia Norte, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=1245844297988567482",
-    "geo": null,
+    "geo": {
+      "lat": 20.6798501,
+      "lon": -103.3400299
+    },
     "photo": {
       "width": 1000,
       "height": 668,
@@ -1403,7 +1795,14 @@
       "approach": "Desde el mercado, sigue Calzada Independencia Norte y usa los cruces señalizados para llegar a los senderos.",
       "features": "El parque conserva la memoria de una alameda junto al antiguo río San Juan de Dios. Observa cómo la sombra y los senderos interiores cambian la relación con la avenida actual.",
       "photoSpot": "Desde un sendero interior, usa la arboleda para enmarcar la perspectiva del paseo sin acercarte al tránsito de la Calzada.",
-      "visitNote": "Elige los senderos interiores y utiliza los cruces señalizados al salir hacia la Calzada."
+      "visitNote": "Elige los senderos interiores y utiliza los cruces señalizados al salir hacia la Calzada.",
+      "tagline": "Senderos arbolados junto al antiguo cauce de San Juan de Dios",
+      "plan": "Desde la Calzada, entra al parque y haz un circuito interior corto. Deja la parada a la sombra para después de identificar el cruce por el que volverás al mercado.",
+      "faq": {
+        "question": "¿Cómo combino el parque con el mercado a pie?",
+        "answer": "Sigue Calzada Independencia hacia el norte y usa un cruce señalizado. Haz el paseo por los senderos interiores antes de volver al corredor del mercado."
+      },
+      "practical": "Usa los pasos de la Calzada para entrar y salir, especialmente si viajas con niños."
     },
     "en": {
       "intro": "Parque Morelos offers a tree-lined walk north of San Juan de Dios between the market and El Retiro.",
@@ -1424,11 +1823,21 @@
       "approach": "From the market, follow Calzada Independencia Norte and use marked crossings to reach the park paths.",
       "features": "The park recalls a former tree-lined promenade by the San Juan de Dios River. Notice how shade and interior paths change your relationship to today’s avenue.",
       "photoSpot": "From an interior path, use the trees to frame the promenade without approaching traffic on the Calzada.",
-      "visitNote": "Choose the interior paths and use marked crossings when heading back to the Calzada."
+      "visitNote": "Choose the interior paths and use marked crossings when heading back to the Calzada.",
+      "tagline": "Tree-lined paths beside the former San Juan de Dios river course",
+      "plan": "Enter from the Calzada and make a short loop inside the park. Save your shaded break until after locating the crossing you will use to return to the market.",
+      "faq": {
+        "question": "How do I pair the park with the market on foot?",
+        "answer": "Follow Calzada Independencia north and use a marked crossing. Walk the interior paths before returning to the market corridor."
+      },
+      "practical": "Use the marked Calzada crossings to come and go, particularly when traveling with children."
     },
     "rating": null,
     "next": "plaza-tapatia",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "25–45",
+    "googlePlaceId": "ChIJCb0oz-2xKIQRuvENy8kgShE",
+    "postalCode": "44280"
   },
   {
     "slug": "expiatorio",
@@ -1438,8 +1847,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=2529244053974787662",
     "geo": {
-      "lat": 20.67361111,
-      "lon": -103.35888889
+      "lat": 20.6736946,
+      "lon": -103.3589671
     },
     "photo": {
       "width": 1000,
@@ -1456,7 +1865,7 @@
       "story": "Empieza en el borde de la plaza para abarcar la verticalidad del templo y acerca el encuadre a las portadas.",
       "tip": "Empieza en el borde de la plaza para abarcar la verticalidad del templo y acerca el encuadre a las portadas.",
       "kind": "Templo en uso",
-      "hours": "Lunes–Miércoles: 06:00 – 17:00 · Jueves: 06:00 – 05:00 · Viernes–Sábado: 06:00 – 17:00 · Domingo: Cerrado",
+      "hours": "La plazoleta se visita desde la vía pública. Para entrar al templo, organiza tu parada en torno al horario de culto.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
       "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
@@ -1470,14 +1879,21 @@
       "approach": "Sal de la estación Juárez hacia Avenida Juárez y continúa a pie hacia la plaza del Expiatorio.",
       "features": "La obra neogótica de Adamo Boari comenzó en 1897. Sigue con la mirada los arcos apuntados desde las puertas hasta la torre y observa cómo cambia la luz al pasar por los vitrales.",
       "photoSpot": "Desde el borde opuesto de la plaza, usa un encuadre vertical para la torre. Acércate al final para fotografiar los detalles de las portadas.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Arcos apuntados y vitrales en la plaza del Expiatorio",
+      "plan": "Desde el borde de la plaza, dedica primero una mirada al conjunto de la torre y la fachada. Entra si el horario de culto lo permite y fíjate en cómo los vitrales iluminan las bóvedas.",
+      "faq": {
+        "question": "¿Qué puedo visitar cerca desde la misma estación?",
+        "answer": "Desde Juárez puedes enlazar a pie el Expiatorio, el MUSA y Parque Revolución sin regresar al mercado entre paradas."
+      },
+      "practical": "Las actividades de la plaza y el culto dentro del templo tienen ritmos distintos; deja libre la escalinata."
     },
     "en": {
       "intro": "The Expiatorio stands out for its Gothic Revival facade, pointed arches and stained glass.",
       "story": "Start at the edge of the plaza to capture the church’s height, then move in for a closer look at the doorways.",
       "tip": "Start at the edge of the plaza to capture the church’s height, then move in for a closer look at the doorways.",
       "kind": "Active place of worship",
-      "hours": "Mon–Wed: 06:00 – 17:00 · Thu: 06:00 – 05:00 · Fri–Sat: 06:00 – 17:00 · Sun: Closed",
+      "hours": "Visit the square from the public street. Plan your stop around service times to go inside the church.",
       "cost": "View the exterior from the public street.",
       "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
@@ -1491,7 +1907,14 @@
       "approach": "Leave Juárez station toward Avenida Juárez and continue on foot to the Expiatorio square.",
       "features": "Work on Adamo Boari’s Gothic Revival design began in 1897. Follow the pointed arches from the doors up to the tower and see how the stained glass changes the light inside.",
       "photoSpot": "Use a vertical frame from the opposite edge of the square for the tower. Move closer afterward for doorway details.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "Pointed arches and stained glass on the Expiatorio square",
+      "plan": "From the edge of the square, take in the tower and facade together. If admitted around services, go inside and look at how the stained glass lights the vaults.",
+      "faq": {
+        "question": "What else can I visit from the same station?",
+        "answer": "From Juárez, you can link the Expiatorio, MUSA and Parque Revolución on foot without returning to the market between stops."
+      },
+      "practical": "Activities in the square and worship inside follow different schedules. Keep the entrance steps clear."
     },
     "rating": null,
     "next": "musa",
@@ -1503,7 +1926,10 @@
       "es": "Bóvedas y vitrales del Expiatorio",
       "en": "Vaults and stained glass at the Expiatorio",
       "source": "https://tequiero.guadalajara.gob.mx/lugares/expiatorio-del-santisimo-sacramento"
-    }
+    },
+    "minutes": "25–45",
+    "googlePlaceId": "ChIJBeHdgwKuKIQRTqZvCxGuGSM",
+    "postalCode": "44160"
   },
   {
     "slug": "musa",
@@ -1512,7 +1938,10 @@
     "address": "Av. Juárez 975, Americana",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=6601097841276500165",
-    "geo": null,
+    "geo": {
+      "lat": 20.6744117,
+      "lon": -103.3590248
+    },
     "photo": {
       "width": 1000,
       "height": 623,
@@ -1521,7 +1950,8 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/musa-museo-de-las-artes",
-      "https://www.musaudg.mx/"
+      "https://www.musaudg.mx/",
+      "https://www.musaudg.mx/visita"
     ],
     "es": {
       "intro": "El MUSA combina exposiciones de arte con los murales de Orozco del Paraninfo universitario.",
@@ -1529,7 +1959,7 @@
       "tip": "Organiza la visita alrededor del acceso al Paraninfo y continúa con las exposiciones del día.",
       "kind": "Recinto cultural",
       "hours": "Lunes: Cerrado · Martes–Sábado: 10:00 – 18:00 · Domingo: 10:00 – 15:00",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "cost": "El MUSA ofrece recorridos gratuitos del Paraninfo. Consulta el programa para planear las salas y los recorridos guiados.",
       "manager": "Universidad de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -1542,7 +1972,14 @@
       "approach": "Desde la estación Juárez, continúa hacia el poniente por Avenida Juárez hasta el acceso del museo.",
       "features": "En el Paraninfo hay dos obras de Orozco: una ocupa la cúpula y la otra el estrado. Mira ambas desde posiciones distintas para entender cómo aprovechan el espacio.",
       "photoSpot": "Desde la acera, encuadra el volumen del edificio universitario; pregunta en sala por las reglas de fotografía de cada exposición.",
-      "visitNote": "Organiza la visita alrededor del acceso al Paraninfo y continúa con las exposiciones del día."
+      "visitNote": "Organiza la visita alrededor del acceso al Paraninfo y continúa con las exposiciones del día.",
+      "tagline": "El Paraninfo de Orozco y exposiciones en la Universidad de Guadalajara",
+      "plan": "Prioriza el Paraninfo si tu interés es Orozco. Luego consulta el programa del día para elegir salas de exposición y deja un momento para ver la fachada desde Avenida Juárez.",
+      "faq": {
+        "question": "¿Dónde están los murales dentro del MUSA?",
+        "answer": "En el Paraninfo universitario. Una obra ocupa la cúpula y otra se sitúa en el estrado; mira hacia arriba y después hacia el frente de la sala."
+      },
+      "practical": "Pregunta en recepción por el circuito del Paraninfo y por las reglas de fotografía de la exposición temporal."
     },
     "en": {
       "intro": "MUSA combines art exhibitions with Orozco’s murals in the university auditorium.",
@@ -1550,7 +1987,7 @@
       "tip": "Plan the visit around access to the Paraninfo, then continue with the current exhibitions.",
       "kind": "Cultural venue",
       "hours": "Mon: Closed · Tue–Sat: 10:00 – 18:00 · Sun: 10:00 – 15:00",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "cost": "MUSA offers free tours of the university auditorium. See the museum program to plan gallery and guided visits.",
       "manager": "University of Guadalajara",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -1563,11 +2000,23 @@
       "approach": "From Juárez station, head west along Avenida Juárez to the museum entrance.",
       "features": "The Paraninfo has two works by Orozco, one in the dome and the other at the dais. View them from different positions to see how each uses the space.",
       "photoSpot": "From the sidewalk, frame the university building as a whole. Ask inside about photography rules for each exhibition.",
-      "visitNote": "Plan the visit around access to the Paraninfo, then continue with the current exhibitions."
+      "visitNote": "Plan the visit around access to the Paraninfo, then continue with the current exhibitions.",
+      "tagline": "Orozco’s university auditorium murals and exhibitions at the University of Guadalajara",
+      "plan": "Prioritize the university auditorium if you are here for Orozco. Then use the day’s program to choose exhibition galleries and leave a moment to view the facade from Avenida Juárez.",
+      "faq": {
+        "question": "Where are the murals inside MUSA?",
+        "answer": "They are in the university auditorium. One occupies the dome and the other is at the dais, so look up and then toward the front of the room."
+      },
+      "practical": "Ask reception about the route through the auditorium and photography rules for temporary exhibitions."
     },
     "rating": null,
     "next": "expiatorio",
-    "managementSource": "https://www.musaudg.mx/"
+    "managementSource": "https://www.musaudg.mx/",
+    "minutes": "60–90",
+    "googlePlaceId": "ChIJDYvqv-SxKIQRxTjiNIPPm1s",
+    "postalCode": "44100",
+    "hoursSource": "https://www.musaudg.mx/",
+    "admissionsSource": "https://www.musaudg.mx/visita"
   },
   {
     "slug": "parque-revolucion",
@@ -1575,7 +2024,7 @@
     "group": "oeste",
     "address": "Av. Juárez y Calzada Federalismo, Centro",
     "city": "Guadalajara",
-    "map": "https://maps.google.com/?cid=17783320504214650081",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Revoluci%C3%B3n+Parque+Rojo%2C+Avenida+Ju%C3%A1rez+y+Federalismo%2C+Guadalajara",
     "geo": null,
     "photo": {
       "width": 1000,
@@ -1592,8 +2041,8 @@
       "story": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo.",
       "tip": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo.",
       "kind": "Parque urbano",
-      "hours": "Consulta el horario del acceso que vas a utilizar.",
-      "cost": "Consulta por separado el acceso al parque y las actividades o recintos dentro del predio.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
+      "cost": "Paseo por los senderos exteriores sin boleto.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo.",
       "route": [
@@ -1606,15 +2055,22 @@
       "approach": "Sal a la superficie en Juárez y ubica los dos sectores del parque separados por el corredor vial.",
       "features": "El parque de los hermanos Barragán se inauguró en 1935 en terrenos de la antigua Penitenciaría de Escobedo. Busca el mobiliario rojo y compara las perspectivas de ambos sectores.",
       "photoSpot": "Fotografía el mobiliario con una toma baja desde el sendero y cruza únicamente por los pasos señalizados.",
-      "visitNote": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo."
+      "visitNote": "Usa el parque como pausa entre el centro y el Expiatorio y fíjate en su mobiliario rojo.",
+      "tagline": "El Parque Rojo de los Barragán a la salida de Juárez",
+      "plan": "Recorre un sector del parque y observa los detalles del mobiliario antes de cruzar al otro. Es una buena pausa entre el corredor de Juárez y el Expiatorio.",
+      "faq": {
+        "question": "¿Puedo recorrer los dos sectores sin cruzar la avenida?",
+        "answer": "El corredor vial divide el parque. Usa el cruce señalizado para comparar los dos sectores."
+      },
+      "practical": "Al salir de la estación, oriéntate antes de entrar al cruce y usa como referencia la acera del parque."
     },
     "en": {
       "intro": "Parque Revolución, known as Parque Rojo, links the Juárez corridor with the edge of Americana.",
       "story": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture.",
       "tip": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture.",
       "kind": "City park",
-      "hours": "Check the hours for the entrance you plan to use.",
-      "cost": "Check park admission and any activities or venues within the grounds separately.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
+      "cost": "Outdoor paths require no admission ticket.",
       "manager": "City of Guadalajara",
       "photo": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture.",
       "route": [
@@ -1627,11 +2083,19 @@
       "approach": "Come up at Juárez station and locate the two halves of the park across the road corridor.",
       "features": "The Barragán brothers’ park opened in 1935 on the former Escobedo penitentiary site. Look for the red street furniture and compare the views from both halves.",
       "photoSpot": "Photograph the red furniture from a low angle on the path and cross only at marked crossings.",
-      "visitNote": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture."
+      "visitNote": "Use the park as a break between downtown and the Expiatorio and look for its red street furniture.",
+      "tagline": "The Barragáns’ Parque Rojo outside Juárez station",
+      "plan": "Walk through one half of the park and look at the street furniture before crossing to the other. It makes a good pause between the Juárez corridor and the Expiatorio.",
+      "faq": {
+        "question": "Can I see both halves without crossing the avenue?",
+        "answer": "The road separates the park’s two halves. Use a marked crossing to see and compare both."
+      },
+      "practical": "When leaving the station, get your bearings before crossing and use the park sidewalk as a reference."
     },
     "rating": null,
     "next": "expiatorio",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "15–25"
   },
   {
     "slug": "nueve-esquinas",
@@ -1640,7 +2104,10 @@
     "address": "Calle Colón y Calle Leandro Valle, Mexicaltzingo",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?q=Plaza+de+las+9+Esquinas&ftid=0x8428b1f9ecea4829:0x99407911af28d40f",
-    "geo": null,
+    "geo": {
+      "lat": 20.6705018,
+      "lon": -103.348486
+    },
     "photo": {
       "width": 850,
       "height": 850,
@@ -1656,7 +2123,7 @@
       "story": "Haz una pausa junto a la fuente y continúa por el barrio de Mexicaltzingo antes o después de comer.",
       "tip": "Haz una pausa junto a la fuente y continúa por el barrio de Mexicaltzingo antes o después de comer.",
       "kind": "Plaza pública",
-      "hours": "Haz la visita de día para apreciar los detalles del entorno.",
+      "hours": "Paseo exterior por espacio público. Para ver la arquitectura, recórrelo durante el día.",
       "cost": "Paseo por espacio público, sin boleto de entrada.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Haz una pausa junto a la fuente y continúa por el barrio de Mexicaltzingo antes o después de comer.",
@@ -1670,14 +2137,21 @@
       "approach": "Desde el Jardín de San Francisco, sigue hacia el sur por el centro hasta el cruce de Colón y Leandro Valle.",
       "features": "La plaza creció como cruce comercial. Observa cómo se abren las calles alrededor de la fuente y cómo los locales ocupan esquinas de ángulos distintos.",
       "photoSpot": "Desde junto a la fuente, gira hasta que entren dos calles en el mismo encuadre para mostrar la forma del cruce.",
-      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios."
+      "visitNote": "Durante actos públicos, rodea los cierres por los pasos habilitados y evita bloquear las entradas de los edificios.",
+      "tagline": "Fuente y calles en abanico en un cruce tradicional",
+      "plan": "Dedica una vuelta corta a reconocer las bocacalles y luego decide si haces una parada para comer. Empieza en la fuente para ubicar el camino de vuelta.",
+      "faq": {
+        "question": "¿Necesito consumir para recorrer la plaza?",
+        "answer": "La plaza es pública y puedes recorrerla libremente. Los alimentos se pagan en cada establecimiento."
+      },
+      "practical": "En las esquinas con terrazas, mantén libre el paso entre mesas y banquetas."
     },
     "en": {
       "intro": "Plaza de las Nueve Esquinas retains the character of a traditional crossroads south of the historic center.",
       "story": "Pause by the fountain and continue through Mexicaltzingo before or after a meal.",
       "tip": "Pause by the fountain and continue through Mexicaltzingo before or after a meal.",
       "kind": "Public square",
-      "hours": "Visit during daylight to see the details around the square.",
+      "hours": "Outdoor walk through public space. Visit during daylight to see the architectural details.",
       "cost": "Public space with no ticket required.",
       "manager": "City of Guadalajara",
       "photo": "Pause by the fountain and continue through Mexicaltzingo before or after a meal.",
@@ -1691,19 +2165,29 @@
       "approach": "From Jardín de San Francisco, head south through downtown to Colón and Leandro Valle.",
       "features": "The square grew as a commercial crossroads. See how streets fan out around the fountain and how storefronts occupy corners at different angles.",
       "photoSpot": "Stand near the fountain and turn until two streets fit in the same frame, showing the shape of the crossroads.",
-      "visitNote": "During public events, use marked detours around closures and keep building entrances clear."
+      "visitNote": "During public events, use marked detours around closures and keep building entrances clear.",
+      "tagline": "A fountain and fan of streets at a traditional crossroads",
+      "plan": "Take a short loop to identify the streets that feed into the square, then decide whether to stop for a meal. Start at the fountain to locate your way back.",
+      "faq": {
+        "question": "Do I need to buy anything to walk around the square?",
+        "answer": "The square is public and free to walk around. Food is paid for at each establishment."
+      },
+      "practical": "Where restaurants have outdoor seating, keep the passage between tables and sidewalks clear."
     },
     "rating": null,
     "next": "san-francisco",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "15–30",
+    "googlePlaceId": "ChIJKUjq7PmxKIQRD9QorxF5QJk",
+    "postalCode": "44100"
   },
   {
     "slug": "mercado-corona",
     "name": "Mercado Corona",
     "group": "centro",
-    "address": "Av. Miguel Hidalgo y Costilla 601, Centro",
+    "address": "Av. Hidalgo y Calle Santa Mónica, Centro Histórico",
     "city": "Guadalajara",
-    "map": "https://maps.google.com/?cid=371921271030432443",
+    "map": "https://www.google.com/maps/search/?api=1&query=Mercado+Corona%2C+Av.+Hidalgo+y+Santa+M%C3%B3nica%2C+Guadalajara%2C+Jalisco",
     "geo": null,
     "photo": {
       "width": 1000,
@@ -1713,7 +2197,8 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/mercado-corona",
-      "https://guadalajara.gob.mx/"
+      "https://guadalajara.gob.mx/",
+      "https://siogdl.guadalajara.gob.mx/transparencia/fichaProcesoContratacion/1077"
     ],
     "es": {
       "intro": "El Mercado Corona funciona como mercado cotidiano a unas calles de la Catedral.",
@@ -1731,10 +2216,17 @@
       ],
       "stay": "Busca alojamiento en el Centro si quieres enlazar esta parada con el mercado y las plazas a pie.",
       "transit": "Desde el Mercado Libertad, sigue el trayecto peatonal hasta la dirección indicada. Para un segundo punto de partida, usa Guadalajara Centro (Líneas 2 y 3).",
-      "approach": "Desde Plaza Guadalajara, camina hacia Miguel Hidalgo y Costilla y elige un acceso del Mercado Corona en esa avenida.",
+      "approach": "Desde Plaza Guadalajara, sigue Avenida Hidalgo hasta el cruce con Santa Mónica y toma el acceso del Mercado Corona.",
       "features": "El mercado mantiene el comercio de abasto y la comida preparada en el corazón del centro. Recorre los pasillos antes de sentarte para distinguir el ritmo de compra del de las cocinas.",
       "photoSpot": "Fotografía la fachada desde la acera. Dentro, pide permiso antes de encuadrar un puesto o a las personas que lo atienden.",
-      "visitNote": "Recorre un nivel antes de elegir un puesto y acuerda el precio con el vendedor al comprar."
+      "visitNote": "Recorre un nivel antes de elegir un puesto y acuerda el precio con el vendedor al comprar.",
+      "tagline": "Puestos y cocinas en el corazón del centro histórico",
+      "plan": "Distingue los puestos de abasto de las cocinas y recorre un nivel antes de decidir dónde parar. Si vas a comer, compara el menú y pregunta el precio al pedir.",
+      "faq": {
+        "question": "¿Los puestos tienen un único horario?",
+        "answer": "Cada puesto organiza su servicio. Si vas por un desayuno o plato concreto, pregunta en la cocina que lo prepara antes de planear el resto del paseo."
+      },
+      "practical": "Detente a un lado de los pasillos para revisar compras, precios o direcciones."
     },
     "en": {
       "intro": "Mercado Corona serves as a working everyday market a few streets from the cathedral.",
@@ -1752,23 +2244,35 @@
       ],
       "stay": "Stay downtown if you want to link this stop with the market and squares on foot.",
       "transit": "From Mercado Libertad, follow walking directions to the listed address. Guadalajara Centro (Lines 2 and 3) is another starting point.",
-      "approach": "From Plaza Guadalajara, walk toward Miguel Hidalgo y Costilla and choose an entrance on that avenue.",
+      "approach": "From Plaza Guadalajara, follow Avenida Hidalgo to Santa Mónica and use the Mercado Corona entrance.",
       "features": "The market keeps everyday shopping and prepared food in the heart of downtown. Walk the aisles before sitting down to see how the shops and kitchens use the building differently.",
       "photoSpot": "Photograph the facade from the sidewalk. Indoors, ask before photographing a stall or the people who run it.",
-      "visitNote": "Walk one level before choosing a stall and confirm the price with the vendor when buying."
+      "visitNote": "Walk one level before choosing a stall and confirm the price with the vendor when buying.",
+      "tagline": "Food counters and shops in the heart of downtown",
+      "plan": "Distinguish grocery stalls from kitchens and walk one level before choosing where to stop. If you are eating, compare menus and ask the price when ordering.",
+      "faq": {
+        "question": "Do all the stalls follow one schedule?",
+        "answer": "Each stall sets its own service hours. If you want breakfast or a particular dish, ask the kitchen that serves it before planning the rest of your walk."
+      },
+      "practical": "Step to the side of aisles when checking purchases, prices or directions."
     },
     "rating": null,
     "next": "plaza-guadalajara",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "30–60",
+    "postalCode": "44100"
   },
   {
     "slug": "parque-alcalde",
     "name": "Parque Alcalde",
     "group": "norte",
-    "address": "Calle Jesús García 160, Guadalajara",
+    "address": "Calle Jesús García 700, Alcalde Barranquitas",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=4154568104396086609",
-    "geo": null,
+    "geo": {
+      "lat": 20.6902157,
+      "lon": -103.3505891
+    },
     "photo": {
       "width": 1000,
       "height": 561,
@@ -1798,7 +2302,14 @@
       "approach": "Desde La Normal, camina al acceso de Jesús García y elige el sendero junto al lago.",
       "features": "El parque se planeó a mediados del siglo XX para dar espacio al recreo familiar. La orilla del lago ofrece un recorrido más fácil de orientar que los caminos que se abren hacia otras áreas.",
       "photoSpot": "Busca un encuadre desde el sendero que incluya agua y árboles de la orilla opuesta; mantén distancia del borde.",
-      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados.",
+      "tagline": "Un paseo familiar en torno al lago urbano",
+      "plan": "Elige la orilla del lago como eje y define un punto de regreso al comenzar. Con niños, haz el circuito corto junto al agua y reserva tiempo para la vuelta.",
+      "faq": {
+        "question": "¿Por qué acceso conviene empezar desde La Normal?",
+        "answer": "Dirígete a Calle Jesús García y orienta el paseo hacia el lago después de entrar."
+      },
+      "practical": "Observa el lago desde el sendero y evita que el grupo se disperse hacia las orillas y ramales."
     },
     "en": {
       "intro": "Parque Alcalde’s lake and pathways make for a family outing north of downtown.",
@@ -1819,11 +2330,22 @@
       "approach": "From La Normal, walk to the Jesús García entrance and choose the path by the lake.",
       "features": "The park was planned in the mid-twentieth century for family recreation. Following the lakeshore makes it easier to stay oriented than taking the paths branching toward other areas.",
       "photoSpot": "From the path, frame the water and the trees on the opposite bank. Keep back from the edge.",
-      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths.",
+      "tagline": "A family walk around the city lake",
+      "plan": "Use the lakeshore as your main route and choose an outing boundary at the start. With children, do a short lakeside loop and allow time to return.",
+      "faq": {
+        "question": "Which entrance should I use from La Normal?",
+        "answer": "Head for Calle Jesús García and orient your walk toward the lake after entering."
+      },
+      "practical": "View the lake from the path and keep your group together where paths branch near the shore."
     },
     "rating": null,
     "next": "santuario-guadalupe",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "30–60",
+    "googlePlaceId": "ChIJl_8EsN2xKIQRUV2y2a39pzk",
+    "postalCode": "44270",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/parque-alcalde"
   },
   {
     "slug": "glorieta-minerva",
@@ -1832,7 +2354,10 @@
     "address": "Av. Vallarta y Av. Adolfo López Mateos, Guadalajara",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=24303136085402126",
-    "geo": null,
+    "geo": {
+      "lat": 20.6743943,
+      "lon": -103.3874128
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -1848,7 +2373,7 @@
       "story": "Contempla la glorieta desde la acera exterior y utiliza el zoom para ver la escultura entre el tránsito.",
       "tip": "Contempla la glorieta desde la acera exterior y utiliza el zoom para ver la escultura entre el tránsito.",
       "kind": "Monumento urbano",
-      "hours": "Visita de día desde las aceras exteriores.",
+      "hours": "Vista exterior desde las aceras. La luz diurna facilita ver los detalles del monumento.",
       "cost": "Vista desde la vía pública, sin boleto.",
       "manager": "Gobierno de Guadalajara, para el espacio público y su entorno",
       "photo": "Contempla la glorieta desde la acera exterior y utiliza el zoom para ver la escultura entre el tránsito.",
@@ -1862,14 +2387,21 @@
       "approach": "Desciende del transporte en el corredor Vallarta y elige una acera exterior con vista al monumento.",
       "features": "Inaugurada en 1956, la figura de Minerva combina casco, lanza y escudo en una composición que funciona como hito urbano a escala de avenida.",
       "photoSpot": "Usa el zoom desde la acera exterior para captar los atributos de la figura sin cruzar los carriles de la glorieta.",
-      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida."
+      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida.",
+      "tagline": "La figura de Minerva en el cruce de Vallarta y López Mateos",
+      "plan": "Compara el perfil de la figura desde dos puntos de las aceras exteriores. Si quieres completar la parada, dedica un segundo tramo a los Arcos sobre Vallarta.",
+      "faq": {
+        "question": "¿Hace falta cruzar la glorieta para ver la escultura?",
+        "answer": "La escultura se ve desde el perímetro de la glorieta. Usa el zoom para ver casco, escudo y lanza."
+      },
+      "practical": "Planea el lado de observación antes de llegar para evitar cruces innecesarios de las avenidas."
     },
     "en": {
       "intro": "The Minerva statue rises over a fountain where Vallarta and López Mateos meet.",
       "story": "View the roundabout from the outer sidewalk and use zoom to see the sculpture across the traffic.",
       "tip": "View the roundabout from the outer sidewalk and use zoom to see the sculpture across the traffic.",
       "kind": "City landmark",
-      "hours": "Visit in daylight from the surrounding sidewalks.",
+      "hours": "Exterior viewing from the sidewalks. Daylight makes the monument’s details easier to see.",
       "cost": "View from the public street with no ticket.",
       "manager": "City of Guadalajara, for the public space and its surroundings",
       "photo": "View the roundabout from the outer sidewalk and use zoom to see the sculpture across the traffic.",
@@ -1883,11 +2415,21 @@
       "approach": "Get off along the Vallarta corridor and choose an outer sidewalk with a view of the monument.",
       "features": "Unveiled in 1956, the figure of Minerva combines helmet, spear and shield in a composition designed to read at avenue scale.",
       "photoSpot": "Use zoom from the outer sidewalk to capture the statue’s attributes without crossing the roundabout lanes.",
-      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes."
+      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes.",
+      "tagline": "The Minerva figure at Vallarta and López Mateos",
+      "plan": "Compare the statue’s outline from two points on the outer sidewalks. To extend the stop, follow Vallarta to the Arches.",
+      "faq": {
+        "question": "Do I need to cross the roundabout to see the sculpture?",
+        "answer": "The statue is visible from the roundabout perimeter. Use zoom to see its helmet, shield and spear."
+      },
+      "practical": "Choose a viewing side before arriving to avoid unnecessary avenue crossings."
     },
     "rating": null,
     "next": "arcos",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "10–20",
+    "googlePlaceId": "ChIJrQDvZ_uxKIQRDmJM0ZJXVgA",
+    "postalCode": "44110"
   },
   {
     "slug": "arcos",
@@ -1916,7 +2458,7 @@
       "story": "Busca una vista frontal desde la acera y recorre el lateral sin detenerte en el carril de circulación.",
       "tip": "Busca una vista frontal desde la acera y recorre el lateral sin detenerte en el carril de circulación.",
       "kind": "Monumento urbano",
-      "hours": "Visita de día desde las aceras exteriores.",
+      "hours": "Vista exterior desde las aceras. La luz diurna facilita ver los detalles del monumento.",
       "cost": "Vista desde la vía pública, sin boleto.",
       "manager": "Gobierno de Guadalajara, para el espacio público y su entorno",
       "photo": "Busca una vista frontal desde la acera y recorre el lateral sin detenerte en el carril de circulación.",
@@ -1930,14 +2472,21 @@
       "approach": "Desde las aceras exteriores de la Minerva, sigue Avenida Vallarta por el corredor peatonal hasta los Arcos.",
       "features": "Aurelio Aceves proyectó este acceso monumental, inaugurado en 1942. Busca los azulejos y el escudo municipal para distinguir la decoración de cerca tras ver la simetría del conjunto.",
       "photoSpot": "Encuadra los dos vanos desde una acera de Vallarta. Para leer los azulejos, cambia a un encuadre cerrado desde el lateral.",
-      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida."
+      "visitNote": "La observación se hace desde la acera: cruza por los semáforos y mantente fuera de los carriles de la avenida.",
+      "tagline": "La puerta monumental de Vallarta y sus azulejos",
+      "plan": "Primero busca una vista con ambos vanos. Desde el costado, cambia a un encuadre cerrado para observar los azulejos y el escudo.",
+      "faq": {
+        "question": "¿Se pueden combinar con la Minerva caminando?",
+        "answer": "Sí, sigue las aceras de Avenida Vallarta y utiliza los cruces señalizados en el tramo de la glorieta."
+      },
+      "practical": "Reserva la toma general para la acera: el tránsito sigue pasando bajo el monumento."
     },
     "en": {
       "intro": "The Arches mark the former western entrance along Avenida Vallarta.",
       "story": "Find a front view from the sidewalk and walk along the side without stopping in the traffic lane.",
       "tip": "Find a front view from the sidewalk and walk along the side without stopping in the traffic lane.",
       "kind": "City landmark",
-      "hours": "Visit in daylight from the surrounding sidewalks.",
+      "hours": "Exterior viewing from the sidewalks. Daylight makes the monument’s details easier to see.",
       "cost": "View from the public street with no ticket.",
       "manager": "City of Guadalajara, for the public space and its surroundings",
       "photo": "Find a front view from the sidewalk and walk along the side without stopping in the traffic lane.",
@@ -1951,11 +2500,19 @@
       "approach": "From the outer sidewalks at Minerva, follow Avenida Vallarta on foot to the Arches.",
       "features": "Aurelio Aceves designed this monumental gateway, inaugurated in 1942. After taking in the symmetry, look for the tiles and municipal coat of arms.",
       "photoSpot": "Frame both openings from a Vallarta sidewalk. Switch to a close side view to pick out the tiles.",
-      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes."
+      "visitNote": "View the monument from the sidewalk. Use signalized crossings and stay out of the avenue’s traffic lanes.",
+      "tagline": "Vallarta’s monumental gateway and decorative tiles",
+      "plan": "First find a view that shows both openings. From the side, move to a tighter composition for the tiles and coat of arms.",
+      "faq": {
+        "question": "Can I pair the Arches with Minerva on foot?",
+        "answer": "Yes, follow the Avenida Vallarta sidewalks and use marked crossings around the roundabout."
+      },
+      "practical": "Take the wide shot from the sidewalk: traffic continues to pass through the monument."
     },
     "rating": null,
     "next": "glorieta-minerva",
-    "managementSource": "https://transparencia.guadalajara.gob.mx/sites/default/files/anexodependencias.pdf#page=45"
+    "managementSource": "https://transparencia.guadalajara.gob.mx/sites/default/files/anexodependencias.pdf#page=45",
+    "minutes": "10–20"
   },
   {
     "slug": "colomos",
@@ -1964,7 +2521,10 @@
     "address": "Calle El Chaco 3200, Providencia",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=7447379587739497157",
-    "geo": null,
+    "geo": {
+      "lat": 20.7048846,
+      "lon": -103.3910733
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -1994,7 +2554,14 @@
       "approach": "Usa el acceso de El Chaco y revisa el plano del bosque para elegir el ramal hacia el Jardín Japonés.",
       "features": "El Castillo recuerda el papel del lugar en la administración del agua. Compáralo con la escala íntima de los senderos y estanques del Jardín Japonés.",
       "photoSpot": "Desde un sendero autorizado, incorpora la orilla y el reflejo del jardín en el mismo encuadre; deja espacio para que otros pasen.",
-      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados.",
+      "tagline": "Senderos, agua y el Jardín Japonés al poniente de Guadalajara",
+      "plan": "Escoge uno o dos sectores en el plano del ingreso. Para un primer paseo haz del Jardín Japonés el punto de retorno, y añade el Castillo si te interesa la historia del agua.",
+      "faq": {
+        "question": "¿Qué combinación conviene para una visita corta?",
+        "answer": "Elige el sendero al Jardín Japonés desde El Chaco y vuelve por un ramal señalizado. Deja los recorridos largos del bosque para otra salida."
+      },
+      "practical": "Los senderos cambian de superficie y pendiente; lleva agua y reserva tiempo para volver al mismo acceso."
     },
     "en": {
       "intro": "Los Colomos combines wooded trails with a visit to the Japanese garden.",
@@ -2015,11 +2582,22 @@
       "approach": "Use the El Chaco entrance and check the park map for the trail toward the Japanese Garden.",
       "features": "The Castillo recalls the site’s role in water administration. Compare its proportions with the intimate paths and ponds of the Japanese Garden.",
       "photoSpot": "From an authorized path, include the bank and the garden’s reflection in one frame. Leave room for others to pass.",
-      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths.",
+      "tagline": "Trails, water and the Japanese Garden in western Guadalajara",
+      "plan": "Choose one or two areas on the entrance map. On a first visit, make the Japanese Garden your turnaround point and add the Castillo if you are interested in water history.",
+      "faq": {
+        "question": "What is a good combination for a short visit?",
+        "answer": "Take the path to the Japanese Garden from El Chaco and return on a marked branch. Save the longer forest walks for another outing."
+      },
+      "practical": "Trails vary in surface and grade. Bring water and leave time to return to the same entrance."
     },
     "rating": null,
     "next": null,
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "60–120",
+    "googlePlaceId": "ChIJo6IoB0yuKIQRxTK18kZoWmc",
+    "postalCode": "44630",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/bosque-los-colomos-bosque-pedagogico-del-agua"
   },
   {
     "slug": "parque-mirador",
@@ -2029,8 +2607,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=12602298592008682361",
     "geo": {
-      "lat": 20.74153889,
-      "lon": -103.31079722
+      "lat": 20.7401866,
+      "lon": -103.3103114
     },
     "photo": {
       "width": 1000,
@@ -2061,7 +2639,14 @@
       "approach": "Viaja hacia el extremo norte de Calzada Independencia y entra al parque urbano por el acceso indicado en el mapa.",
       "features": "La barranca permite leer la diferencia entre la meseta urbana y el valle excavado por el río. Alterna puntos de vista desde los balcones públicos para entender la profundidad del paisaje.",
       "photoSpot": "Fotografía desde detrás del barandal e incluye una ladera cercana delante del valle para mostrar la profundidad.",
-      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados.",
+      "tagline": "Balcones sobre la Barranca de Huentitán",
+      "plan": "Haz la visita en dos vistas desde arriba: una para abrir el panorama y otra para comparar la ladera próxima con el fondo del valle. Mantén el recorrido en los balcones del parque.",
+      "faq": {
+        "question": "¿La visita exige bajar a la barranca?",
+        "answer": "Puedes completar la visita desde los miradores del parque. Para este recorrido, vuelve por los senderos del recinto hasta la entrada."
+      },
+      "practical": "Quédate detrás de los barandales y evita acercarte a los bordes fuera de los miradores."
     },
     "en": {
       "intro": "The park overlooks Huentitán Canyon from the northern end of Calzada Independencia.",
@@ -2082,11 +2667,21 @@
       "approach": "Travel to the north end of Calzada Independencia and enter the city park at the entrance shown on the map.",
       "features": "The canyon reveals the contrast between the urban plateau and the river-cut valley. Compare views from the public terraces to get a sense of the landscape’s depth.",
       "photoSpot": "Photograph from behind the railing and include a near hillside in front of the valley to show depth.",
-      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths.",
+      "tagline": "Viewpoint terraces above Huentitán Canyon",
+      "plan": "Make two stops above the canyon: one for a wide panorama and another to compare the near hillside with the valley floor. Keep your route on the park’s viewpoints.",
+      "faq": {
+        "question": "Do I have to hike down into the canyon?",
+        "answer": "You can complete this visit from the park’s viewpoints. For this route, use the park paths to return to the entrance."
+      },
+      "practical": "Stay behind the railings and keep away from edges outside the viewpoints."
     },
     "rating": null,
     "next": "zoologico",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "35–60",
+    "googlePlaceId": "ChIJd_qS54qwKIQReTsVssxb5K4",
+    "hoursSource": "https://tequiero.guadalajara.gob.mx/lugares/parque-mirador-independencia"
   },
   {
     "slug": "zoologico",
@@ -2104,15 +2699,17 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/zoologico-guadalajara",
-      "https://www.zooguadalajara.com.mx/"
+      "https://www.zooguadalajara.com.mx/",
+      "https://www.zooguadalajara.com.mx/preguntas-frecuentes/",
+      "https://zooguadalajara.com.mx/boletos/"
     ],
     "es": {
       "intro": "El Zoológico Guadalajara ocupa un terreno amplio junto a la Barranca de Huentitán.",
       "story": "Elige primero los hábitats prioritarios y decide por separado si quieres actividades incluidas en paquetes específicos.",
       "tip": "Elige primero los hábitats prioritarios y decide por separado si quieres actividades incluidas en paquetes específicos.",
       "kind": "Zoológico",
-      "hours": "Consulta el horario de las salas o del recorrido del día.",
-      "cost": "Consulta las entradas y los paquetes en el sitio del operador.",
+      "hours": "Horario habitual: martes a domingo, 10:00–18:00. Consulta el horario que publica el operador para vacaciones.",
+      "cost": "Pase básico publicado: $135 MXN adultos y $95 MXN para niñas y niños de 3 a 11 años. Los pases con atracciones adicionales tienen precios propios.",
       "manager": "Zoológico Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -2121,19 +2718,26 @@
         "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
       ],
       "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
-      "approach": "Llega al acceso del zoológico en Paseo del Zoológico y consulta el plano antes de bajar hacia los recintos.",
+      "transit": "Desde San Juan de Dios, toma Mi Macro Calzada hacia el norte y baja en Zoológico. Frente a la estación está el acceso de Calzada Independencia 4510. Si vas en auto, el acceso principal con estacionamiento está en Paseo del Zoológico 600.",
+      "approach": "Entra por Calzada Independencia si llegas en Mi Macro, o por Paseo del Zoológico si vas en auto. Consulta el plano antes de bajar hacia los recintos.",
       "features": "La ubicación junto a la barranca da pendiente al recorrido. Agrupa los hábitats por sector y compara cómo el trazado y las barreras ordenan la observación desde cada sendero.",
       "photoSpot": "Desde los puntos habilitados, usa zoom para fotografiar animales y evita flash y golpes en los cristales.",
-      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados."
+      "visitNote": "Lleva agua y elige la distancia antes de empezar; deja margen para regresar al acceso por los senderos señalizados.",
+      "tagline": "Hábitats y senderos en pendiente al borde de la barranca",
+      "plan": "Decide si quieres una visita de dos sectores o una jornada con actividades complementarias. Empieza por el hábitat prioritario y reserva energía para el regreso en pendiente.",
+      "faq": {
+        "question": "¿Todos los paquetes del zoológico incluyen las mismas actividades?",
+        "answer": "Compara el contenido de cada pase con los espacios y actividades que quieres visitar antes de comprarlo."
+      },
+      "practical": "El operador indica entrada gratuita para menores de 3 años. Los adultos mayores pagan la tarifa infantil presentando INE o INAPAM."
     },
     "en": {
       "intro": "Guadalajara Zoo occupies an extensive site beside Huentitán Canyon.",
       "story": "Choose the habitats you most want to visit first and decide separately whether to add activities offered in specific packages.",
       "tip": "Choose the habitats you most want to visit first and decide separately whether to add activities offered in specific packages.",
       "kind": "Zoo",
-      "hours": "Check the hours for the galleries or tour on your visiting date.",
-      "cost": "Check tickets and packages on the operator’s website.",
+      "hours": "Regular hours: Tuesday to Sunday, 10:00–18:00. See the operator’s published dates for holiday hours.",
+      "cost": "Published basic pass: MXN 135 for adults and MXN 95 for children ages 3–11. Passes with additional attractions have separate prices.",
       "manager": "Guadalajara Zoo",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -2142,11 +2746,18 @@
         "Return to the entrance shown on the map before moving on to your next stop."
       ],
       "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
-      "approach": "Find the zoo entrance on Paseo del Zoológico and consult the map before heading down to the exhibits.",
+      "transit": "From San Juan de Dios, take northbound Mi Macro Calzada to Zoológico. The entrance at Calzada Independencia 4510 is opposite the station. If you are driving, use the main entrance with parking at Paseo del Zoológico 600.",
+      "approach": "Use Calzada Independencia if you arrive by Mi Macro, or Paseo del Zoológico if you are driving. Check the map before walking downhill toward the exhibits.",
       "features": "The canyon-side location gives the zoo a sloping layout. Group habitats by area and notice how paths and barriers shape the view from each route.",
       "photoSpot": "Use zoom from designated viewing points and avoid flash or tapping on the glass.",
-      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths."
+      "visitNote": "Bring water and choose your walking distance before setting off. Leave time to return to the entrance on marked paths.",
+      "tagline": "Animal habitats and sloping paths by the canyon",
+      "plan": "Decide whether you want a visit covering two areas or a day with add-on activities. Start with your priority habitat and allow energy for the uphill return.",
+      "faq": {
+        "question": "Do all zoo passes include the same activities?",
+        "answer": "Compare what each pass includes against the habitats and activities you want to visit before buying it."
+      },
+      "practical": "The operator lists free admission for children under 3. Older adults pay the child rate with INE or INAPAM identification."
     },
     "rating": {
       "value": 4.7,
@@ -2154,8 +2765,11 @@
       "month": "2026-11",
       "source": "https://dotryvisit.com/guadalajara/p/zoologico-guadalajara-sqsu"
     },
-    "next": "selva-magica",
-    "managementSource": "https://www.zooguadalajara.com.mx/"
+    "next": "parque-mirador",
+    "managementSource": "https://www.zooguadalajara.com.mx/",
+    "minutes": "150–240",
+    "hoursSource": "https://www.zooguadalajara.com.mx/preguntas-frecuentes/",
+    "admissionsSource": "https://zooguadalajara.com.mx/boletos/"
   },
   {
     "slug": "selva-magica",
@@ -2165,8 +2779,8 @@
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=5125021644267904879",
     "geo": {
-      "lat": 20.72373,
-      "lon": -103.31211
+      "lat": 20.7227147,
+      "lon": -103.3103151
     },
     "photo": {
       "width": 1000,
@@ -2179,50 +2793,70 @@
       "https://www.selvamagica.com.mx/"
     ],
     "es": {
-      "intro": "Selva Mágica reúne atracciones mecánicas en un parque con acceso propio junto al zoológico.",
-      "story": "Antes de elegir un pase, compara las restricciones de estatura con las atracciones que interesan al grupo.",
-      "tip": "Antes de elegir un pase, compara las restricciones de estatura con las atracciones que interesan al grupo.",
-      "kind": "Parque de diversiones",
-      "hours": "Lunes–Domingo: 10:00 – 18:00",
-      "cost": "Consulta las entradas y los paquetes en el sitio del operador.",
-      "manager": "Selva Mágica",
-      "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
+      "intro": "Selva Mágica fue un parque de atracciones en Huentitán, junto al Zoológico Guadalajara. El operador anunció el cierre del recinto. El zoológico conserva su acceso independiente.",
+      "story": "El parque abrió en la década de 1980. Las atracciones elevadas daban forma a su imagen y podían verse desde los corredores, que conectaban juegos de distintas escalas.",
+      "tip": "Dedica el tiempo de visita al zoológico o al Parque Mirador Independencia y consulta sus horarios por separado.",
+      "kind": "Antiguo parque de diversiones",
+      "hours": "Parque cerrado al público.",
+      "cost": "El parque ya no ofrece entradas ni pases.",
+      "manager": "Servicios Compartidos para el Entretenimiento, S.A. de C.V. (SECOEN), operador del parque hasta el cierre",
+      "photo": "La foto de cabecera muestra la entrada durante la etapa de funcionamiento. Para ver el lugar desde la calle, quédate en la acera de Paseo del Zoológico.",
       "route": [
-        "Empieza en Paseo del Zoológico 600, Guadalajara.",
-        "Antes de elegir un pase, compara las restricciones de estatura con las atracciones que interesan al grupo.",
-        "Regresa a la entrada señalada en el mapa antes de continuar al siguiente punto."
+        "El antiguo acceso de Selva Mágica está sobre Paseo del Zoológico. Para el zoológico, utiliza la entrada señalizada de ese recinto.",
+        "Dedica el tiempo de visita al zoológico o al Parque Mirador Independencia y consulta sus horarios por separado.",
+        "Para una salida a la barranca, el destino es Parque Mirador Independencia. Para ver los hábitats, selecciona Zoológico Guadalajara."
       ],
-      "stay": "Si también visitas el centro, busca una base con acceso a Mi Macro Calzada para separar ambos recorridos.",
-      "transit": "Desde el mercado, busca el servicio de Mi Macro Calzada rumbo al norte y selecciona la parada según el acceso indicado en el mapa.",
-      "approach": "Ve a la entrada de Selva Mágica sobre Paseo del Zoológico y comprueba qué atracciones incluye el pase de tu grupo.",
-      "features": "El parque abrió en la década de 1980. Su organización alterna atracciones altas, visibles desde los corredores, con juegos de menor escala; elige el circuito a partir de la estatura y ritmo del grupo.",
-      "photoSpot": "Encuadra las estructuras elevadas desde una zona de espera o desde el paseo. Guarda el equipo en las atracciones cuando te lo indique el operador.",
-      "visitNote": "Antes de elegir un pase, compara las restricciones de estatura con las atracciones que interesan al grupo."
+      "stay": "Si quieres combinar el Centro Histórico y Huentitán, elige una base con acceso a Calzada Independencia y dedica un bloque de la jornada a cada zona.",
+      "transit": "Desde Mercado Libertad puedes seguir Calzada Independencia hacia Huentitán. Si vas al zoológico, selecciona su acceso como destino.",
+      "approach": "El antiguo acceso de Selva Mágica está sobre Paseo del Zoológico. Para el zoológico, utiliza la entrada señalizada de ese recinto.",
+      "features": "Durante décadas, las atracciones mecánicas de Selva Mágica formaron parte del corredor recreativo de Huentitán. El parque funcionó con operador y entradas independientes del zoológico.",
+      "photoSpot": "La foto de cabecera muestra la entrada durante la etapa de funcionamiento. Para ver el lugar desde la calle, quédate en la acera de Paseo del Zoológico.",
+      "visitNote": "El antiguo parque permanece cerrado. Planifica los accesos y boletos de las otras paradas por separado.",
+      "tagline": "Historia del parque de atracciones y alternativas en Huentitán",
+      "plan": "Para una salida familiar en esta zona, elige el zoológico o los miradores de la barranca y organiza el recorrido por sus accesos propios.",
+      "faq": {
+        "question": "¿El cierre de Selva Mágica afecta al zoológico?",
+        "answer": "El Zoológico Guadalajara es un recinto independiente. Consulta su propia entrada, horarios y boletos."
+      },
+      "practical": "Para una salida a la barranca, el destino es Parque Mirador Independencia. Para ver los hábitats, selecciona Zoológico Guadalajara."
     },
     "en": {
-      "intro": "Selva Mágica is an amusement park with its own entrance next to the zoo.",
-      "story": "Before choosing a pass, compare height restrictions with the rides your group wants to try.",
-      "tip": "Before choosing a pass, compare height restrictions with the rides your group wants to try.",
-      "kind": "Amusement park",
-      "hours": "Mon–Sun: 10:00 – 18:00",
-      "cost": "Check tickets and packages on the operator’s website.",
-      "manager": "Selva Mágica",
-      "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
+      "intro": "Selva Mágica was an amusement park in Huentitán beside Guadalajara Zoo. Its operator announced the park’s closure. The zoo retains its separate entrance.",
+      "story": "The park opened in the 1980s. Its elevated rides shaped its skyline and could be seen from the paths linking attractions of different sizes.",
+      "tip": "Spend your visit at the zoo or Parque Mirador Independencia and check their hours separately.",
+      "kind": "Former amusement park",
+      "hours": "Park closed to the public.",
+      "cost": "The park no longer offers tickets or passes.",
+      "manager": "Servicios Compartidos para el Entretenimiento, S.A. de C.V. (SECOEN), the operator until closure",
+      "photo": "The lead photo shows the entrance when the park was operating. To see the location from the street, stay on the Paseo del Zoológico sidewalk.",
       "route": [
-        "Start at Paseo del Zoológico 600, Guadalajara.",
-        "Before choosing a pass, compare height restrictions with the rides your group wants to try.",
-        "Return to the entrance shown on the map before moving on to your next stop."
+        "The former Selva Mágica entrance is on Paseo del Zoológico. For the zoo, use its own signposted entrance.",
+        "Spend your visit at the zoo or Parque Mirador Independencia and check their hours separately.",
+        "For a canyon visit, choose Parque Mirador Independencia. To see the animal habitats, select Guadalajara Zoo."
       ],
-      "stay": "If you are also visiting downtown, stay near Mi Macro Calzada so you can make the two trips separately.",
-      "transit": "From the market, look for northbound Mi Macro Calzada service and select a stop for the entrance shown on the map.",
-      "approach": "Go to the Selva Mágica entrance on Paseo del Zoológico and check which rides your group’s pass includes.",
-      "features": "The park opened in the 1980s. High rides visible from the paths alternate with smaller-scale attractions. Plan the circuit around your group’s height requirements and pace.",
-      "photoSpot": "Frame elevated structures from a waiting area or walkway. Stow your equipment on rides whenever staff ask you to.",
-      "visitNote": "Before choosing a pass, compare height restrictions with the rides your group wants to try."
+      "stay": "To combine the historic center and Huentitán, choose a base with access to Calzada Independencia and set aside a separate part of the day for each area.",
+      "transit": "From Mercado Libertad, follow Calzada Independencia toward Huentitán. If you are going to the zoo, select its entrance as your destination.",
+      "approach": "The former Selva Mágica entrance is on Paseo del Zoológico. For the zoo, use its own signposted entrance.",
+      "features": "For decades, Selva Mágica’s rides formed part of Huentitán’s recreation corridor. The park had a separate operator and admission from the zoo.",
+      "photoSpot": "The lead photo shows the entrance when the park was operating. To see the location from the street, stay on the Paseo del Zoológico sidewalk.",
+      "visitNote": "The former park remains closed. Plan access and tickets for the other stops separately.",
+      "tagline": "The former amusement park and alternatives in Huentitán",
+      "plan": "For a family outing in this area, choose the zoo or the canyon viewpoints and plan your route around their own entrances.",
+      "faq": {
+        "question": "Does the Selva Mágica closure affect the zoo?",
+        "answer": "Guadalajara Zoo is a separate site. Use its own entrance, hours and tickets."
+      },
+      "practical": "For a canyon visit, choose Parque Mirador Independencia. To see the animal habitats, select Guadalajara Zoo."
     },
     "rating": null,
     "next": "zoologico",
-    "managementSource": "https://www.selvamagica.com.mx/"
+    "managementSource": "https://www.selvamagica.com.mx/",
+    "minutes": null,
+    "googlePlaceId": "ChIJzy_lV_iwKIQRb9_GLAi8H0c",
+    "postalCode": "44390",
+    "hoursSource": "https://www.selvamagica.com.mx/",
+    "closed": true,
+    "admissionsSource": "https://www.selvamagica.com.mx/"
   },
   {
     "slug": "basilica-zapopan",
@@ -2231,7 +2865,10 @@
     "address": "Calle Eva Briseño 152, Centro",
     "city": "Zapopan",
     "map": "https://maps.google.com/?cid=10244105099034225821",
-    "geo": null,
+    "geo": {
+      "lat": 20.7212971,
+      "lon": -103.392227
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -2260,7 +2897,14 @@
       "approach": "Desde Zapopan Centro, sigue el andador 20 de Noviembre hasta el atrio de la Basílica.",
       "features": "El santuario franciscano comenzó a levantarse en el siglo XVII. Recorre los bordes del atrio para apreciar cómo el espacio recibe a los fieles de la Romería y conduce a la portada.",
       "photoSpot": "Desde el borde del atrio, encuadra la fachada con espacio para mostrar la explanada y deja libre el paso al templo.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "El atrio y la tradición franciscana de la Romería",
+      "plan": "Llega por el andador hacia el atrio para entender la escala del conjunto. Compara la fachada desde el extremo de la explanada con lo que ves al acercarte a sus puertas.",
+      "faq": {
+        "question": "¿Puedo combinar la Basílica y el MAZ en la misma salida?",
+        "answer": "Sí. El MAZ queda sobre el Andador 20 de Noviembre, cerca del atrio. Consulta por separado el horario del museo y las celebraciones del templo."
+      },
+      "practical": "En la Romería y otras celebraciones deja más tiempo para llegar y sigue el itinerario peatonal habilitado."
     },
     "en": {
       "intro": "The Basilica of Zapopan houses the Marian image at the center of the annual Romería pilgrimage.",
@@ -2281,11 +2925,21 @@
       "approach": "From Zapopan Centro, follow the 20 de Noviembre pedestrian street to the basilica’s forecourt.",
       "features": "Construction of the Franciscan sanctuary began in the seventeenth century. Walk along the edges of the forecourt to see how it gathers Romería pilgrims and leads them to the entrance.",
       "photoSpot": "From the edge of the forecourt, leave enough room in the frame to show the open space and keep the entrance route clear.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "The forecourt and the Franciscan Romería tradition",
+      "plan": "Approach along the pedestrian street toward the forecourt to take in the scale of the ensemble. Compare the facade from the far edge of the square with the view near the doors.",
+      "faq": {
+        "question": "Can I visit the basilica and MAZ on the same outing?",
+        "answer": "Yes. MAZ is on the 20 de Noviembre walkway, near the forecourt. Check museum hours and church services separately."
+      },
+      "practical": "During the Romería and other celebrations, allow more time to arrive and follow the designated pedestrian route."
     },
     "rating": null,
     "next": "museo-zapopan",
-    "managementSource": "https://tequiero.guadalajara.gob.mx/lugares/la-basilica-de-nuestra-senora-de-zapopan"
+    "managementSource": "https://tequiero.guadalajara.gob.mx/lugares/la-basilica-de-nuestra-senora-de-zapopan",
+    "minutes": "25–45",
+    "googlePlaceId": "ChIJt_CfpbqvKIQRneyz3U9fKo4",
+    "postalCode": "44250"
   },
   {
     "slug": "museo-zapopan",
@@ -2294,7 +2948,10 @@
     "address": "Andador 20 de Noviembre 166, Centro",
     "city": "Zapopan",
     "map": "https://maps.google.com/?cid=6820373061750585233",
-    "geo": null,
+    "geo": {
+      "lat": 20.7203245,
+      "lon": -103.3897956
+    },
     "photo": {
       "width": 1000,
       "height": 640,
@@ -2303,15 +2960,16 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-de-arte-de-zapopan",
-      "https://www.zapopan.gob.mx/"
+      "https://www.zapopan.gob.mx/",
+      "https://maz.zapopan.gob.mx/visita/"
     ],
     "es": {
       "intro": "El MAZ presenta arte contemporáneo a pocos pasos de la Basílica de Zapopan.",
       "story": "Consulta qué salas están abiertas y presta atención a los textos de sala para entrar en cada propuesta.",
       "tip": "Consulta qué salas están abiertas y presta atención a los textos de sala para entrar en cada propuesta.",
       "kind": "Recinto cultural",
-      "hours": "Lunes: Cerrado · Martes–Miércoles: 10:00 – 18:00 · Jueves: 10:00 – 22:00 · Viernes–Domingo: 10:00 – 18:00",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Martes a domingo, 10:00–18:00. Jueves, 10:00–22:00. Último acceso a las 17:30 y, el jueves, a las 21:30.",
+      "cost": "Entrada libre.",
       "manager": "Gobierno de Zapopan",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -2324,15 +2982,22 @@
       "approach": "Desde el atrio de la Basílica, vuelve al andador 20 de Noviembre y busca el acceso del MAZ antes de continuar hacia la estación.",
       "features": "El museo municipal abrió en 2002 con un edificio de María Emilia Orendáin y Enrique Toussaint. Compara su volumen contemporáneo con los edificios históricos del andador y deja tiempo para leer las cédulas de sala.",
       "photoSpot": "Desde el andador, un encuadre oblicuo muestra los volúmenes del museo. Consulta en recepción las reglas de foto de la muestra vigente.",
-      "visitNote": "Consulta qué salas están abiertas y presta atención a los textos de sala para entrar en cada propuesta."
+      "visitNote": "Consulta qué salas están abiertas y presta atención a los textos de sala para entrar en cada propuesta.",
+      "tagline": "Arte contemporáneo junto al andador del centro de Zapopan",
+      "plan": "Mira el programa del MAZ antes de elegir las salas y deja tiempo para las obras que requieren lectura o permanencia. A la salida compara el edificio con el conjunto de la Basílica.",
+      "faq": {
+        "question": "¿El boleto del MAZ cubre EstaciónMAZ?",
+        "answer": "El acceso es libre en ambos espacios. Visita el MAZ en Andador 20 de Noviembre y EstaciónMAZ en su propia sede sobre Avenida Hidalgo."
+      },
+      "practical": "Distingue los horarios de las dos sedes al planear una visita que combine ambas."
     },
     "en": {
       "intro": "MAZ presents contemporary art a short walk from the Basilica of Zapopan.",
       "story": "Check which galleries are open and read the wall texts for context on each exhibition.",
       "tip": "Check which galleries are open and read the wall texts for context on each exhibition.",
       "kind": "Cultural venue",
-      "hours": "Mon: Closed · Tue–Wed: 10:00 – 18:00 · Thu: 10:00 – 22:00 · Fri–Sun: 10:00 – 18:00",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Tuesday to Sunday, 10:00–18:00. Thursday, 10:00–22:00. Last entry at 17:30, or 21:30 on Thursdays.",
+      "cost": "Free admission.",
       "manager": "Municipality of Zapopan",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -2345,11 +3010,23 @@
       "approach": "From the basilica forecourt, return to the 20 de Noviembre walkway and find MAZ before continuing toward the station.",
       "features": "The municipal museum opened in 2002 in a building by María Emilia Orendáin and Enrique Toussaint. Compare its contemporary volume with the historic buildings along the walkway and allow time for the gallery labels.",
       "photoSpot": "From the walkway, an angled shot shows the museum’s volumes. Ask reception about photography rules for the current exhibition.",
-      "visitNote": "Check which galleries are open and read the wall texts for context on each exhibition."
+      "visitNote": "Check which galleries are open and read the wall texts for context on each exhibition.",
+      "tagline": "Contemporary art beside central Zapopan’s pedestrian walkway",
+      "plan": "Read the MAZ program before choosing galleries and allow time for works that reward reading or staying in place. On leaving, compare the building with the basilica ensemble.",
+      "faq": {
+        "question": "Does a MAZ ticket cover EstaciónMAZ?",
+        "answer": "Both spaces offer free admission. Visit MAZ on Andador 20 de Noviembre and EstaciónMAZ at its own venue on Avenida Hidalgo."
+      },
+      "practical": "Check each location’s hours separately if you plan to visit both."
     },
     "rating": null,
     "next": "basilica-zapopan",
-    "managementSource": "https://www.zapopan.gob.mx/"
+    "managementSource": "https://www.zapopan.gob.mx/",
+    "minutes": "45–75",
+    "googlePlaceId": "ChIJG2WWgrCvKIQRkXdJ7SnVpl4",
+    "postalCode": "45100",
+    "hoursSource": "https://maz.zapopan.gob.mx/visita/",
+    "admissionsSource": "https://maz.zapopan.gob.mx/visita/"
   },
   {
     "slug": "estadio-jalisco",
@@ -2358,7 +3035,10 @@
     "address": "Calle Siete Colinas 1772, Independencia",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=8641569319474379749",
-    "geo": null,
+    "geo": {
+      "lat": 20.7049947,
+      "lon": -103.3281769
+    },
     "photo": {
       "width": 1000,
       "height": 750,
@@ -2388,7 +3068,14 @@
       "approach": "Desde Calzada Independencia, traza el último tramo por el barrio hasta la puerta indicada en el boleto.",
       "features": "Inaugurado en 1960, el recinto nació para responder a la demanda de los clásicos tapatíos y recibió partidos mundialistas. Desde la grada, observa cómo los anillos rodean el campo y ubica tu salida antes del final.",
       "photoSpot": "Para una toma amplia, fotografía desde tu localidad antes del inicio si lo permiten las reglas del evento. Mantén libres los pasillos de grada.",
-      "visitNote": "En día de partido, identifica la puerta de tu boleto antes de llegar a las calles que rodean el estadio."
+      "visitNote": "En día de partido, identifica la puerta de tu boleto antes de llegar a las calles que rodean el estadio.",
+      "tagline": "Las gradas del recinto mundialista de la Independencia",
+      "plan": "Para un partido, utiliza el tiempo de margen para llegar a la puerta impresa en el boleto y ubicar la grada. Para un paseo exterior, basta recorrer el frente desde las aceras del barrio.",
+      "faq": {
+        "question": "¿Dónde me conviene quedar si voy con un grupo?",
+        "answer": "Pacta un punto exterior cercano a la puerta de tu boleto antes del partido. Deja libres los accesos y las filas de control."
+      },
+      "practical": "El tiempo sugerido es el margen de llegada; la duración del evento y los artículos admitidos los fija el organizador."
     },
     "en": {
       "intro": "Estadio Jalisco is a historic football venue in Guadalajara and hosted World Cup matches.",
@@ -2409,20 +3096,33 @@
       "approach": "From Calzada Independencia, plan the last stretch through the neighborhood to the gate named on your ticket.",
       "features": "Opened in 1960, the venue was built to meet demand for Guadalajara derbies and went on to host World Cup matches. From your seat, look at how the tiers wrap around the pitch and locate your exit before the end.",
       "photoSpot": "For a wide shot, photograph from your seat before kickoff if event rules allow it. Keep the seating aisles clear.",
-      "visitNote": "On match day, identify the gate printed on your ticket before reaching the streets around the stadium."
+      "visitNote": "On match day, identify the gate printed on your ticket before reaching the streets around the stadium.",
+      "tagline": "The stands of the World Cup venue in the Independencia neighborhood",
+      "plan": "On match day, use your arrival buffer to reach the gate printed on your ticket and locate your section. For an exterior stop, walk along the front from neighborhood sidewalks.",
+      "faq": {
+        "question": "Where should I meet my group?",
+        "answer": "Choose an outside meeting point near the gate on your ticket before the match. Keep entrances and screening queues clear."
+      },
+      "practical": "The suggested time is an arrival buffer. The organizer sets event duration and the rules for items you may bring."
     },
     "rating": null,
     "next": null,
-    "managementSource": "https://estadiojalisco.com.mx/"
+    "managementSource": "https://estadiojalisco.com.mx/",
+    "minutes": "30–60",
+    "googlePlaceId": "ChIJ1TwI4bCxKIQR5Tsv1YIF7Xc",
+    "postalCode": "44290"
   },
   {
     "slug": "san-felipe",
     "name": "Templo de San Felipe Neri",
     "group": "centro",
-    "address": "Calle San Felipe y Calle Pino Suárez, Centro",
+    "address": "Calle San Felipe 544, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=8268827960536653706",
-    "geo": null,
+    "geo": {
+      "lat": 20.6797425,
+      "lon": -103.3510675
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -2431,14 +3131,15 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/parroquia-de-san-felipe-neri",
-      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+      "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+      "https://www.arquidiocesisgdl.org/horario.php"
     ],
     "es": {
       "intro": "El templo de San Felipe Neri aporta una portada barroca al corredor religioso del centro.",
       "story": "Detente en el lado opuesto de la calle para abarcar la torre y la portada en una misma vista.",
       "tip": "Detente en el lado opuesto de la calle para abarcar la torre y la portada en una misma vista.",
       "kind": "Templo en uso",
-      "hours": "Lunes: 10:00–14:00, 16:00–18:00 · Martes: 16:00–18:00, 22:00–24:00 · Miércoles: 0:00–14:00 · Jueves–Viernes: 10:00–14:00, 16:00–18:00 · Sábado: 10:00–14:00, 16:00–19:00 · Domingo: 10:00–14:00, 16:00–18:00",
+      "hours": "Misas dominicales a las 07:30, 09:00, 12:00, 18:00 y 19:00. Organiza la visita interior en torno a los servicios.",
       "cost": "El recorrido exterior se hace desde la vía pública.",
       "manager": "Arquidiócesis de Guadalajara, a través de la comunidad local del templo",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
@@ -2452,14 +3153,21 @@
       "approach": "Desde Paseo Alcalde, camina por Calle San Felipe hacia Pino Suárez y detente frente a la portada.",
       "features": "El templo del siglo XVIII nació con la Congregación del Oratorio. Su planta de cruz latina contrasta con una portada de apariencia retablística: mira cómo se superponen las figuras en el frente.",
       "photoSpot": "Fotografía desde la acera de enfrente para enmarcar torre y portada, y haz un segundo encuadre de las tallas de cantera.",
-      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas."
+      "visitNote": "Durante la misa, quédate en la zona destinada a los visitantes y deja libres los pasillos y las puertas.",
+      "tagline": "Una portada de cantera con composición de retablo",
+      "plan": "Observa el conjunto desde la esquina y después sigue la portada de abajo arriba. Compara cómo se organizan las tallas con la forma de la torre.",
+      "faq": {
+        "question": "¿Dónde se aprecia mejor la fachada completa?",
+        "answer": "Desde la acera opuesta en el entorno de San Felipe y Pino Suárez, donde puedes separar visualmente la torre de los edificios vecinos."
+      },
+      "practical": "En horarios de culto, observa la fachada sin ocupar el paso de entrada."
     },
     "en": {
       "intro": "San Felipe Neri adds a Baroque doorway to downtown Guadalajara’s religious architecture.",
       "story": "Pause on the opposite side of the street to take in the tower and doorway together.",
       "tip": "Pause on the opposite side of the street to take in the tower and doorway together.",
       "kind": "Active place of worship",
-      "hours": "Mon: 10:00–14:00, 16:00–18:00 · Tue: 16:00–18:00, 22:00–24:00 · Wed: 0:00–14:00 · Thu–Fri: 10:00–14:00, 16:00–18:00 · Sat: 10:00–14:00, 16:00–19:00 · Sun: 10:00–14:00, 16:00–18:00",
+      "hours": "Sunday Mass at 07:30, 09:00, 12:00, 18:00 and 19:00. Plan interior sightseeing around services.",
       "cost": "View the exterior from the public street.",
       "manager": "Archdiocese of Guadalajara through the local church community",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
@@ -2473,11 +3181,22 @@
       "approach": "From Paseo Alcalde, walk along Calle San Felipe toward Pino Suárez and stop opposite the facade.",
       "features": "The eighteenth-century church originated with the Congregation of the Oratory. Its Latin-cross plan contrasts with an altarpiece-like facade. Look at how figures are stacked on the front.",
       "photoSpot": "Photograph from the opposite sidewalk to frame the tower and doorway, then take a closer view of the stone carvings.",
-      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear."
+      "visitNote": "During Mass, stay in the area set aside for visitors and leave aisles and doors clear.",
+      "tagline": "A carved stone facade composed like an altarpiece",
+      "plan": "View the ensemble from the corner and then trace the facade from bottom to top. Compare the layout of the carvings with the shape of the tower.",
+      "faq": {
+        "question": "Where can I best see the whole facade?",
+        "answer": "From the opposite sidewalk near San Felipe and Pino Suárez, where you can see the tower apart from neighboring buildings."
+      },
+      "practical": "During services, view the facade without blocking the approach to the entrance."
     },
     "rating": null,
     "next": "santa-monica",
-    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25"
+    "managementSource": "https://arquidiocesisgdl.org/boletin/Boletin%20Diciembre2021.pdf#page=25",
+    "minutes": "15–25",
+    "googlePlaceId": "ChIJ-dte8eSxKIQRit-aUDjHwHI",
+    "postalCode": "44200",
+    "hoursSource": "https://www.arquidiocesisgdl.org/horario.php"
   },
   {
     "slug": "biblioteca-iberoamericana",
@@ -2486,7 +3205,10 @@
     "address": "Calle Colón y Calle Pedro Moreno, Centro",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=15633498065751273448",
-    "geo": null,
+    "geo": {
+      "lat": 20.6757141,
+      "lon": -103.3485716
+    },
     "photo": {
       "width": 1000,
       "height": 667,
@@ -2495,15 +3217,17 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/biblioteca-iberoamericana-octavio-paz",
-      "https://www.udg.mx/"
+      "https://www.udg.mx/",
+      "https://www.youtube.com/watch?v=ix_169-83_w",
+      "https://bibliotecaiberoamericana.udg.mx/"
     ],
     "es": {
       "intro": "La Biblioteca Iberoamericana aprovecha el edificio histórico de Santo Tomás para sus colecciones y salas de lectura.",
       "story": "Comienza por la fachada y consulta las normas de acceso si quieres usar las salas de lectura.",
       "tip": "Comienza por la fachada y consulta las normas de acceso si quieres usar las salas de lectura.",
       "kind": "Recinto cultural",
-      "hours": "Consulta el horario de las salas o del recorrido del día.",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "hours": "Lunes a viernes, 08:00–20:00; sábado, 09:00–17:00, según la Universidad de Guadalajara.",
+      "cost": "Consulta las condiciones de uso de las salas y los servicios en el mostrador de la biblioteca.",
       "manager": "Universidad de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -2516,15 +3240,22 @@
       "approach": "Desde la Catedral, sigue hacia Calle Pedro Moreno y busca la portada en la esquina con Colón.",
       "features": "La historia del edificio se relaciona con la Real Universidad, inaugurada en 1792. La biblioteca abrió en 1991: compara la portada histórica con la función actual de las salas de lectura.",
       "photoSpot": "Desde la esquina opuesta, encuadra la portada de cantera. Dentro, prioriza el silencio y sigue las reglas de fotografía de la biblioteca.",
-      "visitNote": "Comienza por la fachada y consulta las normas de acceso si quieres usar las salas de lectura."
+      "visitNote": "Comienza por la fachada y consulta las normas de acceso si quieres usar las salas de lectura.",
+      "tagline": "La antigua universidad y la biblioteca de Plaza Universidad",
+      "plan": "Haz una pausa frente a la portada y relaciona el edificio con la plaza. Si vas a consultar una colección, deja tiempo aparte para registrarte o hablar con el personal.",
+      "faq": {
+        "question": "¿Necesito organizar la visita de otra forma si quiero consultar libros?",
+        "answer": "Empieza por el mostrador de la biblioteca y pregunta por la sala o el servicio que necesitas. La parada exterior se hace desde la plaza."
+      },
+      "practical": "Mantén el volumen bajo cerca de las salas de lectura y consulta las reglas antes de fotografiar dentro."
     },
     "en": {
       "intro": "The Ibero-American Library uses the historic Santo Tomás building for its collections and reading rooms.",
       "story": "Start with the facade and check access rules if you want to use the reading rooms.",
       "tip": "Start with the facade and check access rules if you want to use the reading rooms.",
       "kind": "Cultural venue",
-      "hours": "Check the hours for the galleries or tour on your visiting date.",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "hours": "Monday to Friday, 08:00–20:00; Saturday, 09:00–17:00, according to the University of Guadalajara.",
+      "cost": "Ask the library desk about reading-room access and service conditions.",
       "manager": "University of Guadalajara",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -2537,11 +3268,23 @@
       "approach": "From the cathedral, head toward Calle Pedro Moreno and find the entrance at the corner with Colón.",
       "features": "The building is linked to the Royal University, inaugurated in 1792. The library opened in 1991. Compare the historic entrance with the present use of the reading rooms.",
       "photoSpot": "From the opposite corner, frame the stone entrance. Inside, keep noise down and follow the library’s photography rules.",
-      "visitNote": "Start with the facade and check access rules if you want to use the reading rooms."
+      "visitNote": "Start with the facade and check access rules if you want to use the reading rooms.",
+      "tagline": "The former university and library at Plaza Universidad",
+      "plan": "Pause at the doorway and see how the building relates to the square. If you plan to use a collection, allow separate time to register or speak with staff.",
+      "faq": {
+        "question": "Should I plan differently if I want to consult books?",
+        "answer": "Start at the library desk and ask for the reading room or service you need. You can view the exterior from the square."
+      },
+      "practical": "Keep voices low near reading rooms and check the rules before taking photographs indoors."
     },
     "rating": null,
     "next": "nueve-esquinas",
-    "managementSource": "https://www.udg.mx/"
+    "managementSource": "https://www.udg.mx/",
+    "minutes": "20–40",
+    "googlePlaceId": "ChIJYZ0nlfqxKIQR6G_cNalX9dg",
+    "postalCode": "44100",
+    "hoursSource": "https://www.youtube.com/watch?v=ix_169-83_w",
+    "admissionsSource": "https://bibliotecaiberoamericana.udg.mx/"
   },
   {
     "slug": "museo-raul",
@@ -2550,7 +3293,10 @@
     "address": "Av. Mariano Otero 375, Moderna",
     "city": "Guadalajara",
     "map": "https://maps.google.com/?cid=6648044667035081966",
-    "geo": null,
+    "geo": {
+      "lat": 20.6658525,
+      "lon": -103.3702092
+    },
     "photo": {
       "width": 1000,
       "height": 668,
@@ -2559,7 +3305,8 @@
     },
     "sources": [
       "https://tequiero.guadalajara.gob.mx/lugares/museo-raul-anguiano-mura",
-      "https://guadalajara.gob.mx/"
+      "https://guadalajara.gob.mx/",
+      "https://sic.cultura.gob.mx/ficha.php?estado_id=14&municipio_id=39&table=museo&table_id=306"
     ],
     "es": {
       "intro": "El MURA presenta exposiciones de artes visuales en el barrio de la Moderna.",
@@ -2567,7 +3314,7 @@
       "tip": "Consulta la exposición en curso y dedica tiempo a comparar las obras y sus cédulas en cada sala.",
       "kind": "Recinto cultural",
       "hours": "Lunes: Cerrado · Martes–Sábado: 10:00 – 17:00 · Domingo: 10:00 – 15:00",
-      "cost": "Consulta la tarifa del recinto y las condiciones para visitas guiadas.",
+      "cost": "Entrada libre.",
       "manager": "Gobierno de Guadalajara",
       "photo": "Toma la primera foto desde el espacio público frente al acceso. En el interior, sigue las indicaciones del recinto.",
       "route": [
@@ -2580,7 +3327,14 @@
       "approach": "Dirígete al barrio de la Moderna y ubica el acceso de Avenida Mariano Otero antes de combinar el museo con Americana.",
       "features": "El MURA abrió en 2003 y conserva obra de Raúl Anguiano junto con la Colección Ciudad Guadalajara. Empieza por identificar qué parte del acervo está expuesta y compara las técnicas presentes en la muestra.",
       "photoSpot": "Toma la fachada desde la acera de Mariano Otero. Dentro, pregunta qué piezas o instalaciones de la exposición pueden fotografiarse.",
-      "visitNote": "Consulta la exposición en curso y dedica tiempo a comparar las obras y sus cédulas en cada sala."
+      "visitNote": "Consulta la exposición en curso y dedica tiempo a comparar las obras y sus cédulas en cada sala.",
+      "tagline": "Raúl Anguiano y exposiciones de arte en el barrio de la Moderna",
+      "plan": "Consulta el programa y elige una exposición como eje. Dentro, compara el manejo de los materiales entre dos obras antes de seguir hacia la siguiente sala.",
+      "faq": {
+        "question": "¿Todas las salas muestran obra de Raúl Anguiano?",
+        "answer": "El museo conserva obra de Anguiano y también monta exposiciones de otros artistas. Consulta la programación para elegir las salas de tu visita."
+      },
+      "practical": "Si una sala tiene una instalación, sigue el recorrido indicado antes de acercarte a las piezas."
     },
     "en": {
       "intro": "MURA presents visual arts exhibitions in the Moderna neighborhood.",
@@ -2588,7 +3342,7 @@
       "tip": "Check the current exhibition and spend time comparing the works and their labels in each gallery.",
       "kind": "Cultural venue",
       "hours": "Mon: Closed · Tue–Sat: 10:00 – 17:00 · Sun: 10:00 – 15:00",
-      "cost": "Check the venue’s admission fee and guided-tour terms.",
+      "cost": "Free admission.",
       "manager": "City of Guadalajara",
       "photo": "Take your first photo from the public space facing the entrance. Indoors, follow the venue’s photography rules.",
       "route": [
@@ -2601,10 +3355,22 @@
       "approach": "Head to the Moderna neighborhood and locate the Avenida Mariano Otero entrance before pairing the museum with Americana.",
       "features": "MURA opened in 2003 and holds work by Raúl Anguiano alongside the Ciudad Guadalajara collection. Start by identifying which part of the collection is on view and compare the techniques shown.",
       "photoSpot": "Photograph the facade from the Mariano Otero sidewalk. Inside, ask which works or installations may be photographed.",
-      "visitNote": "Check the current exhibition and spend time comparing the works and their labels in each gallery."
+      "visitNote": "Check the current exhibition and spend time comparing the works and their labels in each gallery.",
+      "tagline": "Raúl Anguiano and art exhibitions in the Moderna neighborhood",
+      "plan": "Check the program and choose one exhibition as your focus. Inside, compare how two works use their materials before moving to the next gallery.",
+      "faq": {
+        "question": "Do all galleries show work by Raúl Anguiano?",
+        "answer": "The museum holds work by Anguiano and also presents exhibitions by other artists. Check the program to choose the galleries for your visit."
+      },
+      "practical": "If a gallery contains an installation, follow the marked route before approaching the work."
     },
     "rating": null,
     "next": "expiatorio",
-    "managementSource": "https://guadalajara.gob.mx/"
+    "managementSource": "https://guadalajara.gob.mx/",
+    "minutes": "45–75",
+    "googlePlaceId": "ChIJwR8tdgiuKIQR7lyO3WaZQlw",
+    "postalCode": "44190",
+    "hoursSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&municipio_id=39&table=museo&table_id=306",
+    "admissionsSource": "https://sic.cultura.gob.mx/ficha.php?estado_id=14&municipio_id=39&table=museo&table_id=306"
   }
 ]

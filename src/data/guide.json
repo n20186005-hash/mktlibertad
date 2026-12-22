@@ -80,7 +80,7 @@
         ],
         [
           "¿Hay entrada gratuita o una tarifa fija?",
-          "Esta guía no ha verificado una tarifa vigente de acceso ni cargos de servicios. Consulta en el lugar cualquier cobro aplicable y confirma los precios de compras y comida antes de pagar."
+          "Visit México indica que la entrada al mercado es gratuita. Puedes recorrerlo por tu cuenta; compras y comida se pagan a cada puesto. El recorrido guiado de Viator es opcional y de pago, no una entrada al mercado. Consulta localmente los cargos de servicios."
         ],
         [
           "¿Qué transporte puedo consultar?",
@@ -172,7 +172,7 @@
         ],
         [
           "Is entry free or is there a fixed fee?",
-          "This guide has not verified a current admission fee or service charges. Ask locally about any applicable charge and confirm shopping and food prices before paying."
+          "Visit Mexico lists free admission to the market. You can explore independently; pay individual stalls for purchases and food. The paid Viator walking tour is optional and is not a market admission ticket. Ask locally about service charges."
         ],
         [
           "Which transport source should I use?",
@@ -186,6 +186,11 @@
     }
   },
   "sources": [
+    {
+      "url": "https://visitmexico.com/es/recomendacion/destino/90/18113/esmercado-libertadenmercado-libertad",
+      "es": "Visit México: entrada gratuita al Mercado Libertad",
+      "en": "Visit Mexico: free admission to Mercado Libertad"
+    },
     {
       "url": "https://tequiero.guadalajara.gob.mx/lugares/mercado-san-juan-de-dios",
       "es": "Turismo del Gobierno de Guadalajara: mercado, tres niveles y horario publicado",

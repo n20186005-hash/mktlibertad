@@ -1,9 +1,9 @@
 {
   "locales": {
     "es": {
-      "title": "Mercado San Juan de Dios (Libertad), Guadalajara | Horarios y mapa",
-      "description": "Mercado Libertad o San Juan de Dios, Guadalajara: horarios con fuentes, dirección y mapa, comida y artesanías, arquitectura de Zohn y transporte. Guía independiente.",
-      "intro": "Mercado Libertad, conocido como San Juan de Dios, es un mercado de Guadalajara. Distingue el horario general publicado de la atención de cada local antes de organizar compras o comida.",
+      "title": "Mercado San Juan de Dios, Guadalajara | Horarios, pisos y comida",
+      "description": "Cómo recorrer el Mercado Libertad en Guadalajara: qué hay en cada piso, dónde comer, cómo llegar, horarios y una ruta a pie desde el Centro Histórico.",
+      "intro": "En tu primera visita al Mercado Libertad, empieza por los dulces y las artesanías de planta baja, sube a las fondas para comer y deja el nivel superior para compras concretas. Reserva entre 60 y 90 minutos para dar una vuelta y sentarte a comer. La entrada por tu cuenta es gratuita. Si vienes desde la Catedral o vas al Museo Cabañas, puedes incluir el mercado en el mismo paseo.",
       "nav": [
         "Visita",
         "Historia",
@@ -14,88 +14,175 @@
         "Mapa"
       ],
       "sections": [
-        [
-          "visita",
-          "Horarios, puestos y visita",
-          "Google Maps muestra lunes a domingo 08:00–20:00 en la ficha consultada el 20 de octubre de 2026. El portal de Turismo del Gobierno de Guadalajara publica 10:00–20:00 los siete días, consultado en la misma fecha. Las fuentes difieren en la apertura: confirma el horario para el día de tu visita. Ninguna franja confirma que todos los locales, comedores o niveles atiendan todo ese tiempo; pregunta al puesto concreto por su descanso y último servicio."
-        ],
-        [
-          "compras",
-          "Qué buscar en los tres niveles",
-          "El portal municipal describe tres niveles con artesanías, ropa, calzado, electrónica y comida. Esa descripción no es un directorio actualizado ni una distribución fija de productos por piso. Pregunta por el local y la ruta interior en el acceso que esté habilitado."
-        ],
-        [
-          "comida",
-          "Qué comer y qué comprar en San Juan de Dios",
-          "El portal turístico municipal menciona tortas ahogadas, birria, tacos y jugos naturales, junto a artesanías, ropa, calzado y electrónica. Son ejemplos de la oferta descrita, no garantía de un platillo o producto disponible hoy. Compara precios y consulta ingredientes directamente; no hay una lista de restaurantes recomendados o inventario de tiendas en esta guía."
-        ],
-        [
-          "historia",
-          "Historia y arquitectura: fechas con contexto",
-          "La página turística municipal sitúa la inauguración en 1958. El decreto del INBAL describe la obra de Alejandro Zohn Rosenthal como realizada en 1959; son atribuciones distintas, no una fecha única de finalización verificada. La lista del INBAL registra el 4 de abril de 2005 como fecha de publicación de la declaratoria de Monumento Artístico."
-        ],
-        [
-          "arquitectura",
-          "Mirar el edificio sin confundirlo con un plano actual",
-          "INBAL destaca las cubiertas de paraboloides hiperbólicos y el uso de concreto aparente y ladrillo de barro vidriado. Los planos y fotografías históricos ayudan a reconocer el edificio, pero no demuestran que una escalera, pasarela o acceso concreto esté abierto hoy."
-        ],
-        [
-          "transporte",
-          "Llegar a San Juan de Dios",
-          "Consulta la red y los avisos de SITEUR para ubicar la estación San Juan de Dios de la Línea 2. Verifica antes del viaje tarifa, servicio y acceso apropiado. La ubicación de una estación no garantiza un trayecto sin escalones ni que todas sus salidas estén abiertas. Para taxi o transporte privado, acuerda un punto legal de descenso; el pin no es una entrada confirmada."
-        ],
-        [
-          "aeropuerto",
-          "Desde el aeropuerto y en Mi Macro Calzada",
-          "SITEUR incluye Mercado San Juan de Dios entre los puntos conectados por Mi Macro Calzada. Para salir del Aeropuerto Internacional de Guadalajara (GDL), GAP publica opciones como taxis autorizados, shuttle y transporte público. Consulta al operador la parada, conexiones y tarifa de tu viaje antes de salir; no se promete un shuttle directo al mercado ni un tiempo fijo de traslado."
-        ],
-        [
-          "servicios",
-          "Comida, pagos y necesidades de acceso",
-          "Pregunta al vendedor el precio total, forma de pago y condiciones antes de pedir. Si tienes alergias, consulta ingredientes y posible contacto cruzado; esta guía no certifica higiene ni ausencia de alérgenos. Consulta en el lugar la disponibilidad, ubicación y coste de baños, estacionamiento o asistencia: no hay un inventario actual verificado en esta guía."
-        ],
-        [
-          "cerca",
-          "Continuar por el Centro Histórico",
-          "La guía municipal de barrios incluye en el Centro Histórico Museo Cabañas, Plaza Tapatía, Teatro Degollado y Catedral Metropolitana, además del Mercado Libertad. Son lugares distintos para investigar si quieres ampliar la visita. Comprueba para cada destino su ubicación, entrada habilitada, horario y posible tarifa; no se afirma una ruta peatonal continua, acceso conjunto o apertura simultánea."
-        ],
-        [
-          "convivencia",
-          "Recorrer un mercado en funcionamiento",
-          "Deja libres los pasillos y zonas de trabajo, respeta las indicaciones del lugar y pide permiso antes de fotografiar personas o puestos de cerca. Ajusta la duración de la visita a tus intereses y al horario confirmado de los comercios; no hay un tiempo de recorrido obligatorio."
-        ]
+        {
+          "id": "historia",
+          "title": "Por qué visitar el Mercado Libertad",
+          "paragraphs": [
+            "En San Juan de Dios puedes comparar dulces y artesanías, comer en una fonda y ver la arquitectura de Alejandro Zohn Rosenthal en el mismo edificio. El patio ayuda a orientarte entre los pasillos: al llegar, memoriza el lado por el que entraste y vuelve a ese punto cuando quieras cambiar de zona.",
+            "Turismo municipal sitúa la inauguración en 1958. El decreto publicado en el Diario Oficial fecha la obra de Zohn en 1959. El 4 de abril de 2005 se publicó la declaratoria de Monumento Artístico."
+          ],
+          "items": [
+            {
+              "id": "arquitectura",
+              "title": "Mira las cubiertas desde el patio",
+              "text": "Desde un punto donde no estorbes el paso, fíjate en las cubiertas de concreto con forma de silla de montar, los paraboloides hiperbólicos que destaca el INBAL. Busca también el ladrillo de barro vidriado. Las fotos históricas de la galería sirven para reconocer el conjunto. Usa la señalización del día para elegir escaleras y pasarelas."
+            }
+          ]
+        },
+        {
+          "id": "compras",
+          "title": "Qué ver en los tres niveles",
+          "paragraphs": [
+            "La ficha de la Secretaría de Cultura distingue tres zonas comerciales. Úsala para elegir por dónde empezar. Si llegas por un puente o un acceso elevado, pide primero que te indiquen en qué nivel estás y cómo llegar al giro que buscas."
+          ],
+          "items": [
+            {
+              "title": "1. Planta baja o primer nivel: comestibles y artesanías",
+              "text": "Busca los pasillos de frutas, dulces típicos y artesanías. Para llevar algo pequeño, compara bordados o dulces de dos locales antes de decidir. Pregunta si el precio es por pieza, por caja o por peso. Si solo buscas un recuerdo, puedes resolver la visita de compras en este nivel."
+            },
+            {
+              "title": "2. Segundo nivel: fondas y comida preparada",
+              "text": "Pregunta por el área de fondas y recorre primero un tramo de mostradores. Mira los platos y precios antes de sentarte. Si viajas con otra persona y quieren platos de puestos distintos, pregunta dónde pueden sentarse y si la mesa corresponde a un local."
+            },
+            {
+              "title": "3. Tercer nivel: ropa y mercancía de importación",
+              "text": "Sube si buscas ropa o electrónica. Pregunta por el producto exacto, prueba lo que puedas en el mostrador y confirma las condiciones de cambio antes de pagar. Si tu prioridad es comer o ver el edificio, dedica ese tiempo al patio o a la fonda."
+            }
+          ]
+        },
+        {
+          "id": "comida",
+          "title": "Qué comer y cómo pedir en una fonda",
+          "paragraphs": [
+            "Entre los platos que señala Turismo de Guadalajara están la torta ahogada, la birria y los tacos. La torta ahogada se sirve bañada en salsa: pregunta «¿La salsa pica? ¿Me puede poner el chile aparte?». Para birria, pregunta «¿De qué carne es?» y si el consomé y las tortillas vienen con la orden. En los tacos, confirma si el precio de la pizarra es por taco o por orden.",
+            "Antes de sentarte, pregunta «¿Cuánto sale con bebida?» y si pagas al pedir o al terminar. Un jugo puede pedirse por separado. Si compartes una orden para probar más de un plato, pregunta qué tamaño tiene. Para una compra de despensa o un regalo, baja después por dulces típicos y pide que te expliquen cómo guardarlos o empacarlos para el viaje.",
+            "Si tienes alguna restricción alimentaria, menciona el ingrediente concreto y pregunta cómo se prepara el plato, incluido si comparten plancha, cuchillos o recipientes. Si el puesto no puede responderte, revisa otra opción."
+          ],
+          "items": []
+        },
+        {
+          "id": "cerca",
+          "title": "Ruta por el mercado y el Centro Histórico",
+          "paragraphs": [],
+          "items": [
+            {
+              "title": "Una mañana con comida en el mercado",
+              "text": "Entra a media mañana y ubica el patio. Da una vuelta por frutas, dulces y artesanías. Sube a las fondas para comer y vuelve por el producto que más te interesó. Añade el tercer nivel si vas a comparar ropa o electrónica. Si tienes que volver a la estación, pregunta por la salida a Calzada Independencia antes de cambiar de piso."
+            },
+            {
+              "title": "Medio día desde la Catedral, con opción de museo",
+              "text": "Empieza en la Catedral y cruza Plaza de la Liberación hacia el Teatro Degollado. Rodea el teatro para tomar el Paseo Hospicio hacia Plaza Tapatía. Desde ese corredor, busca el cruce habilitado hacia el mercado en el entorno de Calzada Independencia. Si tu prioridad son los murales de Orozco, comprueba primero el acceso del Museo Cabañas y visita el museo antes de comer. Si está cerrado, recorre la plaza y sigue al mercado. La visita al museo lleva su propio horario y, cuando corresponde, su propia entrada."
+            }
+          ]
+        },
+        {
+          "id": "visita",
+          "title": "Horario y mejor momento para ir",
+          "paragraphs": [
+            "Google Maps muestra lunes a domingo 08:00–20:00 en la ficha consultada el 20 de octubre de 2026. El portal de Turismo del Gobierno de Guadalajara publica 10:00–20:00 los siete días, consultado en la misma fecha. Las fuentes difieren en la apertura: confirma el horario para el día de tu visita. Ninguna franja confirma que todos los locales, comedores o niveles atiendan todo ese tiempo; pregunta al puesto concreto por su descanso y último servicio.",
+            "Para comprar y comer en una misma vuelta, empieza a media mañana, después de las 10:00, y deja la fonda para la hora de la comida. Si quieres desayunar antes de las 10:00 o llegar cerca del cierre, confirma primero con el puesto que te interesa. En festivos, verifica por separado el mercado, el museo y el servicio de transporte si los vas a combinar."
+          ],
+          "items": []
+        },
+        {
+          "id": "transporte",
+          "title": "Cómo llegar y por dónde entrar",
+          "paragraphs": [
+            "En tren ligero, baja en San Juan de Dios, Línea 2. Al salir, busca el lado del mercado hacia Calzada Independencia Sur y avenida Javier Mina. Turismo municipal usa la Calzada como referencia. El pin del mercado señala Dionisio Rodríguez 52. Desde el lado de Museo Cabañas, oriéntate por Calle Cabañas hacia Dionisio Rodríguez. Sigue las indicaciones hacia un acceso habilitado y usa los cruces peatonales señalizados.",
+            "En Mi Macro Calzada, busca la parada San Juan de Dios y comprueba el sentido para el regreso. Si llegas desde el Centro a pie, el Paseo Hospicio y Plaza Tapatía son referencias más útiles que intentar alcanzar el pin en línea recta. Para taxi o transporte privado, da el nombre completo del mercado y acuerda un punto legal de descenso a nivel de calle."
+          ],
+          "items": [
+            {
+              "id": "aeropuerto",
+              "title": "Desde el Aeropuerto Internacional de Guadalajara (GDL)",
+              "text": "GAP publica opciones de taxi autorizado, shuttle y transporte público. Consulta al operador por el destino de la ruta, los transbordos y el coste. Si llegas con maletas, te puede convenir dejar el equipaje en el alojamiento antes de entrar a los pasillos."
+            }
+          ]
+        },
+        {
+          "id": "servicios",
+          "title": "Presupuesto, pagos y acceso",
+          "paragraphs": [
+            "Visit México publica entrada gratuita. Para presupuestar una visita por tu cuenta, separa transporte, comida y compras. Como ejemplo de reparto, si apartas $250 MXN para el mercado, puedes fijar un tope de $150 para comida y bebida y reservar hasta $100 para un recuerdo. Son límites elegidos para organizar el gasto. Consulta el menú y los precios del día antes de comprar.",
+            "Lleva algunos billetes chicos en pesos mexicanos y pregunta si el local acepta tarjeta antes de pedir. Si compras por peso, confirma la unidad y el total. Para un artículo de mayor valor, pregunta por comprobante, cambios y garantía antes de pagar.",
+            "Si necesitas un recorrido sin escalones, pregunta desde la entrada hasta tu destino concreto, por ejemplo la fonda, el baño o la salida de regreso. La ficha de Google Maps señala una entrada accesible en silla de ruedas. Confirma en el mercado la continuidad del trayecto y consulta allí por baños, estacionamiento y posibles cargos."
+          ],
+          "items": []
+        },
+        {
+          "id": "duracion",
+          "title": "Cuánto tiempo dedicarle",
+          "paragraphs": [
+            "Con 30–45 minutos, escoge un objetivo: comprar dulces y ver el patio, o ir directo a una fonda. Con 60–90 minutos puedes recorrer la planta baja y sentarte a comer. Deja hasta dos horas si quieres comparar compras en los tres niveles y guardar margen para localizar pasillos, hacer fila y volver a tu salida.",
+            "Para combinar el mercado, el paseo por Plaza Tapatía y el interior de Cabañas, reserva medio día. Si solo tienes un rato entre otras visitas, conserva el mercado y un tramo de la plaza. Los tiempos son estimaciones para organizarte y dependen de las paradas que elijas."
+          ],
+          "items": []
+        },
+        {
+          "id": "convivencia",
+          "title": "Cuándo vale la pena incluirlo en tu ruta",
+          "paragraphs": [
+            "Inclúyelo si quieres probar comida tapatía, comprar un recuerdo o ver cómo conviven fondas y comercios en el edificio de Zohn. Si tu visita gira en torno a los murales de Cabañas, organiza primero ese horario y usa el mercado como parada para comer.",
+            "Con niños o con poco tiempo para caminar, elige un nivel y acuerda un punto de encuentro fácil de nombrar, como el acceso por el que entraron. Deja libres los pasillos y zonas de trabajo. Pide permiso antes de fotografiar a personas o puestos de cerca."
+          ],
+          "items": []
+        }
       ],
       "faq": [
         [
-          "¿Mercado Libertad y San Juan de Dios son el mismo mercado?",
-          "Sí. El portal turístico municipal presenta Mercado Libertad como el mercado mejor conocido como San Juan de Dios, en Guadalajara."
+          "¿Qué nombre pongo en el mapa o le digo al taxista?",
+          "Usa «Mercado Libertad (San Juan de Dios), Guadalajara». Si buscas solo «San Juan de Dios», la búsqueda puede llevarte a la estación, al barrio o al templo. Acuerda el punto de descenso con el conductor."
         ],
         [
-          "¿Cuál es el horario del Mercado Libertad?",
-          "Las fuentes difieren: Google Maps muestra lunes a domingo 08:00–20:00 y Turismo de Guadalajara publica 10:00–20:00 los siete días, consultados el 20 de octubre de 2026. Confirma el día de tu visita y el horario del local concreto; no son una garantía para todos los puestos o niveles."
+          "¿Abre los domingos?",
+          "Turismo de Guadalajara publica 10:00–20:00 los siete días, incluido el domingo. Si vas por una fonda o un local concreto, confirma con él que atienda ese domingo y hasta qué hora toma pedidos."
         ],
         [
-          "¿Cada piso o puesto abre a la misma hora?",
-          "No se ha verificado un horario único para todos los puestos o niveles. Confirma directamente con el vendedor o la administración, especialmente para comida, festivos y último servicio."
+          "¿Necesito comprar una entrada o reservar mesa?",
+          "Visit México indica que la entrada al mercado es gratuita. Puedes llegar por tu cuenta y pedir en la fonda que elijas. Si vas en grupo, pregunta en el mostrador si pueden sentarlos juntos."
         ],
         [
-          "¿Hay entrada gratuita o una tarifa fija?",
-          "Visit México indica que la entrada al mercado es gratuita. Puedes recorrerlo por tu cuenta; compras y comida se pagan a cada puesto. El recorrido guiado de Viator es opcional y de pago, no una entrada al mercado. Consulta localmente los cargos de servicios."
+          "¿En qué piso están los dulces si entro por una pasarela?",
+          "Pide indicaciones para la planta baja o primer nivel. Si entraste por un acceso elevado, pregunta también por la escalera o el paso habilitado antes de seguir a otros pasillos."
         ],
         [
-          "¿Qué transporte puedo consultar?",
-          "SITEUR es la fuente del operador para la Línea 2 y la estación San Juan de Dios. Consulta su red y avisos vigentes; no se garantiza una salida concreta, tiempo de caminata ni acceso sin escalones."
+          "¿Puedo pedir una torta ahogada sin mucho picante?",
+          "Pregunta por la salsa que baña el pan y por el chile por separado. En el mostrador puedes decir «¿Puede ponerle poco chile o servirlo aparte?»."
         ],
         [
-          "¿Es una web oficial del mercado?",
-          "No. Es una guía independiente: no vende entradas, no recibe reservas y no representa a comerciantes ni autoridades."
+          "¿Qué opciones puedo buscar si no como carne?",
+          "Pregunta por tacos o quesadillas con un relleno disponible y confirma si llevan caldo de carne o manteca. Si buscas algo para llevar, revisa frutas o dulces y pregunta por ingredientes como leche o gelatina."
+        ],
+        [
+          "¿Puedo pagar a dos puestos con una sola cuenta?",
+          "Confirma con cada puesto cómo cobra. Si compras la comida y la bebida en locales distintos, cuenta con hacer dos pagos y pregunta si puedes llevar la bebida a la mesa."
+        ],
+        [
+          "¿Qué diferencia hay entre el Mercado Libertad y el Museo Cabañas?",
+          "El primero reúne puestos y fondas. El museo ocupa el antiguo Hospicio Cabañas y alberga murales de José Clemente Orozco. Si quieres ver la capilla, comprueba las horas de ingreso del museo antes de salir."
+        ],
+        [
+          "¿Cómo distingo las paradas del tren y de Mi Macro?",
+          "San Juan de Dios aparece en la Línea 2 del tren ligero y también en Mi Macro Calzada. Al buscar el regreso en el mapa de SITEUR, selecciona la red que corresponda y revisa el sentido hacia tu destino."
+        ],
+        [
+          "¿Qué hago si no puedo subir escaleras?",
+          "Pregunta en un acceso a nivel de calle qué zonas puedes alcanzar y por dónde se vuelve a la salida. Si no hay un recorrido adecuado hacia las fondas, confirma si algún puesto accesible ofrece comida para llevar."
+        ],
+        [
+          "¿Conviene ir si llueve?",
+          "Concentra la visita en los pasillos cubiertos y deja el paseo largo por Plaza Tapatía para cuando mejore el tiempo. El trayecto desde la estación y los cruces pueden quedar al aire libre."
+        ],
+        [
+          "¿Qué cubre el recorrido de pago que termina en el mercado?",
+          "Es una visita guiada del Centro Histórico que pasa por Museo Cabañas y termina en el Mercado Libertad. Si quieres almorzar con el grupo, revisa la variante que incluye comida y comprueba punto de encuentro, idioma y condiciones en tu fecha."
         ]
       ]
     },
     "en": {
-      "title": "San Juan de Dios Market (Mercado Libertad), Guadalajara | Hours and map",
-      "description": "Visit Mercado Libertad, Guadalajara’s San Juan de Dios Market: sourced hours, address and map, food and crafts, Zohn architecture and transport. Independent guide.",
-      "intro": "Mercado Libertad, better known as San Juan de Dios, is a Guadalajara market. Separate the published market schedule from each business’s opening hours when planning shopping or a meal.",
+      "title": "San Juan de Dios Market, Guadalajara | Hours, floors and food",
+      "description": "Plan a visit to Guadalajara’s Mercado Libertad: what to find on each floor, how to order food, opening hours, transit and a walk from the Historic Centre.",
+      "intro": "On your first visit to Mercado Libertad, start at ground level for sweets and crafts, go up to the fondas for a meal, and save the top floor for specific shopping. Allow 60–90 minutes to browse and sit down to eat. Independent entry is free. The market fits into a walk from the Cathedral or a visit to Museo Cabañas.",
       "nav": [
         "Visit",
         "History",
@@ -106,81 +193,168 @@
         "Map"
       ],
       "sections": [
-        [
-          "visita",
-          "Opening hours and individual businesses",
-          "Google Maps lists Monday–Sunday 08:00–20:00 for the place, checked on 20 October 2026. Guadalajara municipal tourism publishes 10:00–20:00 every day, checked on the same date. The sources differ on opening time: confirm the schedule for your visiting date. Neither schedule establishes that all stalls, dining businesses or levels operate throughout that period; ask the particular trader about closing days and last service."
-        ],
-        [
-          "compras",
-          "What to look for across the three levels",
-          "The municipal tourism page describes three levels with crafts, clothing, shoes, electronics and food. This is not a current shop directory or a fixed floor-by-floor product plan. Ask for the business and interior route at an entrance that is operating."
-        ],
-        [
-          "comida",
-          "Food, crafts and shopping at San Juan de Dios",
-          "Municipal tourism mentions tortas ahogadas, birria, tacos and fresh juices, alongside crafts, clothing, shoes and electronics. These are examples of the described offer, not a promise that a dish or product is available today. Compare prices and ask about ingredients directly; this guide does not provide a recommended restaurant list or current store inventory."
-        ],
-        [
-          "historia",
-          "History and architecture: dates in context",
-          "The municipal tourism page dates the inauguration to 1958. The INBAL decree describes Alejandro Zohn Rosenthal’s work as carried out in 1959; these are separate source attributions rather than a single verified completion date. INBAL’s list records 4 April 2005 as the publication date of the Artistic Monument declaration."
-        ],
-        [
-          "arquitectura",
-          "Reading the building, not assuming today’s access",
-          "INBAL highlights hyperbolic-paraboloid roofs, exposed concrete and glazed clay brick. Historical plans and photographs help identify the architecture but do not establish that any particular stairway, footbridge or entrance is open today."
-        ],
-        [
-          "transporte",
-          "Getting to San Juan de Dios",
-          "Use SITEUR’s network and service notices to locate San Juan de Dios station on Line 2. Check the fare, service and suitable access before travelling. A station’s location does not guarantee a step-free route or that all exits are open. Agree a legal drop-off point for a taxi or private vehicle; a map pin is not a confirmed entrance."
-        ],
-        [
-          "aeropuerto",
-          "From the airport and by Mi Macro Calzada",
-          "SITEUR includes Mercado San Juan de Dios among the places connected by Mi Macro Calzada. For leaving Guadalajara International Airport (GDL), GAP publishes options including authorised taxis, shuttle and public transport. Check your stop, connections and fare with the operator before departure; a direct market shuttle or fixed journey time is not promised."
-        ],
-        [
-          "servicios",
-          "Food, payment and access needs",
-          "Ask the trader for the total price, accepted payment and terms before ordering. Discuss ingredients and cross-contact if you have allergies; this guide does not certify hygiene or allergen-free food. Ask locally about availability, location and charges for toilets, parking or assistance: this guide has no verified current facilities inventory."
-        ],
-        [
-          "cerca",
-          "Exploring the Historic Centre",
-          "The municipal neighbourhood guide includes Museo Cabañas, Plaza Tapatía, Teatro Degollado and Catedral Metropolitana in the Historic Centre, alongside Mercado Libertad. These are separate places to research if extending your visit. Check each destination’s location, operating entrance, hours and possible fee; a continuous walking route, combined admission or simultaneous opening is not established here."
-        ],
-        [
-          "convivencia",
-          "Visiting a working market",
-          "Keep aisles and working areas clear, follow local instructions and ask permission before photographing people or stalls at close range. Adapt your visit to your interests and confirmed business hours; there is no required tour duration."
-        ]
+        {
+          "id": "historia",
+          "title": "Why visit Mercado Libertad?",
+          "paragraphs": [
+            "San Juan de Dios brings sweets, crafts, small eating counters and Alejandro Zohn Rosenthal’s architecture under one roof. Use the courtyard as a landmark between aisles. When you arrive, take note of which side you came in on so you can use it to reorient yourself as you move between sections.",
+            "Guadalajara’s tourism office dates the inauguration to 1958. The decree published in the Federal Official Gazette dates Zohn’s work to 1959. The Artistic Monument declaration was published on 4 April 2005."
+          ],
+          "items": [
+            {
+              "id": "arquitectura",
+              "title": "Look up at the roofs from the courtyard",
+              "text": "From a spot clear of foot traffic, look for the saddle-shaped concrete roofs, which INBAL identifies as hyperbolic paraboloids, and the glazed clay brick. The dated photos in the gallery help you recognise the building. Follow current signs for stairways and walkways."
+            }
+          ]
+        },
+        {
+          "id": "compras",
+          "title": "What to see on the three levels",
+          "paragraphs": [
+            "Mexico’s culture ministry describes three broad trading areas. Use them to choose where to start. If you come in by an elevated walkway, ask which level you are on and how to reach the area you want."
+          ],
+          "items": [
+            {
+              "title": "1. Ground level or first level: groceries and crafts",
+              "text": "Look for the fruit, traditional sweets and craft aisles. If you want something small to take home, compare embroidered goods or sweets at two stalls. Ask whether the price is per piece, per box or by weight. This level is enough for a short souvenir stop."
+            },
+            {
+              "title": "2. Second level: fondas and prepared food",
+              "text": "Ask for the fondas, the market’s small eateries, and walk past a few counters before choosing a seat. Look at both the dishes and the posted prices. If your group wants food from different stalls, ask where you can sit and whether the table belongs to one counter."
+            },
+            {
+              "title": "3. Third level: clothing and imported goods",
+              "text": "Head up if you are shopping for clothing or electronics. Ask for the specific item, test what you can at the counter and check exchange terms before paying. If you mainly came for the food or architecture, spend the extra time at the courtyard or the fondas."
+            }
+          ]
+        },
+        {
+          "id": "comida",
+          "title": "What to eat and how to order",
+          "paragraphs": [
+            "Guadalajara tourism lists tortas ahogadas, birria and tacos among the market dishes. A torta ahogada is a sandwich served drenched in sauce. Ask “¿La salsa pica?” to check the heat and “¿Me puede poner el chile aparte?” to ask for chilli on the side. For birria, ask “¿De qué carne es?” and check whether the broth and tortillas come with the order. With tacos, check whether the board shows a price per taco or for a serving.",
+            "Before taking a seat, ask “¿Cuánto sale con bebida?” for the price with a drink and check when to pay. You can order fresh juice separately. Ask about portion size if sharing lets you try more than one dish. For a gift to take home, go downstairs for traditional sweets and ask how to store or pack them for the journey.",
+            "If you have a dietary restriction, name the specific ingredient and ask how the dish is prepared, including whether the stall shares a griddle, utensils or containers. Try another counter if the seller cannot answer."
+          ],
+          "items": []
+        },
+        {
+          "id": "cerca",
+          "title": "A market and Historic Centre itinerary",
+          "paragraphs": [],
+          "items": [
+            {
+              "title": "A morning visit with lunch at the market",
+              "text": "Arrive in mid-morning and locate the courtyard. Browse the fruit, sweets and craft aisles. Go upstairs for lunch and return to the goods that caught your eye. Add the top floor for clothing or electronics. If you need to get back to the station, ask for the Calzada Independencia exit before changing levels."
+            },
+            {
+              "title": "Half a day from the Cathedral, with a museum option",
+              "text": "Start at the Cathedral and cross Plaza de la Liberación towards Teatro Degollado. Go around the theatre to follow Paseo Hospicio into Plaza Tapatía. From the promenade, look for the signed crossing towards the market near Calzada Independencia. If the Orozco murals are your priority, check Museo Cabañas access and visit before lunch. If it is closed, walk through the plaza and continue to the market. The museum has its own opening hours and admission arrangements."
+            }
+          ]
+        },
+        {
+          "id": "visita",
+          "title": "Opening hours and when to visit",
+          "paragraphs": [
+            "Google Maps lists Monday–Sunday 08:00–20:00 for the place, checked on 20 October 2026. Guadalajara municipal tourism publishes 10:00–20:00 every day, checked on the same date. The sources differ on opening time: confirm the schedule for your visiting date. Neither schedule establishes that all stalls, dining businesses or levels operate throughout that period; ask the particular trader about closing days and last service.",
+            "For shopping and lunch in one visit, start in mid-morning after 10:00 and save the fondas for lunchtime. If you want breakfast before 10:00 or plan to arrive close to closing, check with the stall first. On public holidays, verify the market, museum and transit schedules separately if your plans include all three."
+          ],
+          "items": []
+        },
+        {
+          "id": "transporte",
+          "title": "Getting to the market and finding an entrance",
+          "paragraphs": [
+            "Take the light rail to San Juan de Dios on Line 2. At street level, look for the market side of Calzada Independencia Sur near Avenida Javier Mina. Municipal tourism uses the Calzada as its reference. The market pin uses Dionisio Rodríguez 52. From the Museo Cabañas side, use Calle Cabañas and Dionisio Rodríguez to orient yourself. Follow local signs to an open entrance and use marked pedestrian crossings.",
+            "On Mi Macro Calzada, look for the San Juan de Dios stop and check your direction for the return trip. When walking from the centre, use Paseo Hospicio and Plaza Tapatía as landmarks. For a taxi or private vehicle, give the full market name and agree on a legal street-level drop-off point."
+          ],
+          "items": [
+            {
+              "id": "aeropuerto",
+              "title": "From Guadalajara International Airport (GDL)",
+              "text": "GAP lists authorised taxis, shuttle services and public transport. Check the destination, connections and fare with the operator. If you have luggage, consider dropping it at your accommodation before heading into the market aisles."
+            }
+          ]
+        },
+        {
+          "id": "servicios",
+          "title": "Budget, payments and access",
+          "paragraphs": [
+            "Visit Mexico lists free entry. For an independent visit, budget separately for transport, food and shopping. For example, if you set aside MXN 250 for the market, you could cap food and drink at MXN 150 and keep up to MXN 100 for a souvenir. Those figures are self-imposed spending limits. Check the day’s menus and stall prices before buying.",
+            "Bring some small Mexican peso notes and ask whether the stall takes cards before ordering. For goods sold by weight, confirm the unit and total. If you are buying something expensive, ask about a receipt, exchanges and the warranty before paying.",
+            "If you need a step-free visit, ask about the whole route from the entrance to the place you want to reach, such as an eatery, toilet or return exit. Google Maps marks a wheelchair-accessible entrance. Ask at the market for a suitable route, the location of toilets and parking, and any service charges."
+          ],
+          "items": []
+        },
+        {
+          "id": "duracion",
+          "title": "How much time to allow",
+          "paragraphs": [
+            "With 30–45 minutes, pick one goal: sweets and a look at the courtyard, or a direct visit to the fondas. With 60–90 minutes, you can browse the ground level and sit down for food. Allow up to two hours if you plan to compare purchases across all three levels and want time to find stalls, queue and get back to your exit.",
+            "Set aside half a day for the market, the walk through Plaza Tapatía and a visit inside Cabañas. If you only have a gap between other plans, keep the market and a short stretch of the plaza. These are planning estimates and depend on the stops you choose."
+          ],
+          "items": []
+        },
+        {
+          "id": "convivencia",
+          "title": "When the market is worth adding to your day",
+          "paragraphs": [
+            "Make time for it if you want to try Guadalajara dishes, pick up a souvenir or see how the food and trading areas fit into Zohn’s building. If the Cabañas murals are the main reason for your visit, plan around the museum’s hours and use the market as your meal stop.",
+            "With children or limited walking time, choose one level and agree on an easy-to-name meeting point, such as the entrance you used. Keep aisles and working areas clear and ask permission before taking close-up photos of people or stalls."
+          ],
+          "items": []
+        }
       ],
       "faq": [
         [
-          "Are Mercado Libertad and San Juan de Dios the same market?",
-          "Yes. Municipal tourism describes Mercado Libertad as the market better known as San Juan de Dios, in Guadalajara."
+          "What name should I use in Maps or with a taxi driver?",
+          "Use “Mercado Libertad (San Juan de Dios), Guadalajara.” Searching only for San Juan de Dios can bring up the station, the neighbourhood or the church. Agree on a drop-off point with your driver."
         ],
         [
-          "What are Mercado Libertad’s opening hours?",
-          "The sources differ: Google Maps lists Monday–Sunday 08:00–20:00, while Guadalajara municipal tourism publishes 10:00–20:00 every day, both checked on 20 October 2026. Confirm your visiting date and the particular business’s hours; neither is a guarantee for all stalls or levels."
+          "Is the market open on Sundays?",
+          "Guadalajara municipal tourism lists 10:00–20:00 every day, including Sunday. If you are coming for a specific eatery or shop, check whether it is trading that Sunday and when it stops taking orders."
         ],
         [
-          "Does every level or stall keep the same hours?",
-          "A single schedule for all stalls or levels has not been verified. Check directly with the trader or administration, especially for food, holidays and last service."
+          "Do I need a ticket or a table reservation?",
+          "Visit Mexico lists free market entry. You can arrive independently and order at the counter you choose. If you are with a group, ask whether the stall can seat you together."
         ],
         [
-          "Is entry free or is there a fixed fee?",
-          "Visit Mexico lists free admission to the market. You can explore independently; pay individual stalls for purchases and food. The paid Viator walking tour is optional and is not a market admission ticket. Ask locally about service charges."
+          "Which floor has sweets if I arrive by a walkway?",
+          "Ask for ground level, called planta baja or primer nivel. If you entered from a walkway above street level, ask which stairway or passage is open before wandering into the aisles."
         ],
         [
-          "Which transport source should I use?",
-          "SITEUR is the operator source for Line 2 and San Juan de Dios station. Check its current network and notices; a particular exit, walking time or step-free route is not guaranteed."
+          "Can I order a milder torta ahogada?",
+          "Ask about the sauce on the bread and whether the chilli can come separately. Try “¿Puede ponerle poco chile o servirlo aparte?” for a little chilli or chilli on the side."
         ],
         [
-          "Is this the official market website?",
-          "No. This independent guide does not sell tickets, take reservations or represent traders or authorities."
+          "What can I look for if I do not eat meat?",
+          "Ask about tacos or quesadillas with an available filling and check whether it contains meat stock or lard. For something to take with you, look at fruit or sweets and ask about ingredients such as milk or gelatin."
+        ],
+        [
+          "Can two stalls put my order on one bill?",
+          "Ask each stall how it charges. If you buy food and a drink from different sellers, plan on paying separately and check whether you can bring the drink to the table."
+        ],
+        [
+          "How does the market differ from Museo Cabañas?",
+          "The market is where you will find stalls and fondas. The museum occupies the former Hospicio Cabañas and houses murals by José Clemente Orozco. Check museum admission hours before setting out if you want to see the chapel."
+        ],
+        [
+          "How do I distinguish the light rail station from the Mi Macro stop?",
+          "San Juan de Dios is a name on both light rail Line 2 and Mi Macro Calzada. When planning your return, use the matching network on the SITEUR map and check the direction towards your destination."
+        ],
+        [
+          "What if I cannot use stairs?",
+          "Ask at a street-level entrance which areas you can reach and how to get back to the exit. If there is no suitable route to the fondas, ask whether an accessible stall offers takeaway."
+        ],
+        [
+          "Is the market a good option in the rain?",
+          "Spend your time in the covered market aisles and save a longer Plaza Tapatía walk for a break in the weather. The walk from transit and the street crossings can be exposed."
+        ],
+        [
+          "Can I browse first and return for a purchase later?",
+          "Yes. Save the stall number or a nearby landmark and ask what time the seller finishes. The aisles look similar, particularly when you go up a level and come back down."
         ]
       ]
     }
@@ -197,14 +371,14 @@
       "en": "Visit Mexico: free admission to Mercado Libertad"
     },
     {
-      "url": "https://inba.gob.mx/multimedia/transparencia/inmuebles/19/19-ARCH-19_mercado_libertad.pdf",
-      "es": "INBAL: decreto del Mercado Libertad y obra de Alejandro Zohn",
-      "en": "INBAL: Mercado Libertad decree and Alejandro Zohn’s work"
+      "url": "https://www.dof.gob.mx/abrirPDF.php?anio=2005&archivo=04042005-MAT.pdf&repo=repositorio%2F#page=83",
+      "es": "Diario Oficial de la Federación: decreto del Mercado Libertad",
+      "en": "Federal Official Gazette: Mercado Libertad decree"
     },
     {
-      "url": "https://inba.gob.mx/ESites/inmueblesdeclaradosmonumentosartisticos",
-      "es": "INBAL: inmuebles declarados Monumentos Artísticos y fecha de publicación",
-      "en": "INBAL: declared Artistic Monuments and publication dates"
+      "url": "https://munarq.inba.gob.mx/paginas/muestras/2011/zohn/boletin_zohn.pdf#page=2",
+      "es": "INBAL: arquitectura de Alejandro Zohn y declaratoria del mercado",
+      "en": "INBAL: Alejandro Zohn’s architecture and the market’s monument declaration"
     },
     {
       "url": "https://www.siteur.gob.mx/index.php/sistemas-de-transporte/mi-tren",
@@ -225,6 +399,26 @@
       "url": "https://tequiero.guadalajara.gob.mx/planea-tu-viaje/explora/guia-de-barrios",
       "es": "Turismo Guadalajara: lugares del Centro Histórico",
       "en": "Guadalajara tourism: Historic Centre places"
+    },
+    {
+      "url": "https://mexicoescultura.com/recinto/65723/mercado-libertad.html",
+      "es": "Secretaría de Cultura: distribución de los tres niveles",
+      "en": "Mexico’s culture ministry: trading areas by level"
+    },
+    {
+      "url": "https://tequiero.guadalajara.gob.mx/lugares/plaza-tapatia",
+      "es": "Turismo Guadalajara: Plaza Tapatía entre el Teatro Degollado y Cabañas",
+      "en": "Guadalajara tourism: Plaza Tapatía between Teatro Degollado and Cabañas"
+    },
+    {
+      "url": "https://tequiero.guadalajara.gob.mx/lugares/escultura-del-escudo-de-armas-de-guadalajara",
+      "es": "Turismo Guadalajara: Paseo Hospicio desde el Teatro Degollado",
+      "en": "Guadalajara tourism: Paseo Hospicio from Teatro Degollado"
+    },
+    {
+      "url": "https://museocabanas.jalisco.gob.mx/",
+      "es": "Museo Cabañas: horario, dirección y visita",
+      "en": "Museo Cabañas: hours, address and visitor information"
     }
   ],
   "photos": [
